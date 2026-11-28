@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:06:00.574Z",
+ "generated_at": "2026-11-28T22:01:21.654Z",
  "order": [
   "finance",
   "credit",
@@ -6782,6 +6782,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-aca-acca-qualified-or-metals-mining-experience-required-at-chemanager-international-4495379718": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
   }
  }
 }

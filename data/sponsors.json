@@ -832,6 +832,11 @@
    "register_name": "Logica Ltd t/a CGI",
    "match": "trading name"
   },
+  "CHEManager International": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CIBC": {
    "licensed": false,
    "register_name": null,

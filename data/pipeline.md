@@ -1874,5 +1874,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/management-consultant-finance-transformation/ | via ScotJobsNet | Management Consultant – Finance Transformation | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/financial-analyst-inpost-uk-offices-finance-edinburgh-office/ | via ScotJobsNet | Financial Analyst InPost UK Offices Finance Edinburgh Office | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/interim-accountant/ | via ScotJobsNet | Interim Accountant | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-aca-acca-qualified-or-metals-mining-experience-required-at-chemanager-international-4495379718 | CHEManager International | Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required) | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 
 ## Processed
