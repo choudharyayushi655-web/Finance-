@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:41:10.780Z",
+ "generated_at": "2026-11-28T21:06:00.574Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 225,
+   "matching": 228,
    "picks": [
     {
      "title": "Entry Level Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 106,
+   "matching": 109,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -218,8 +218,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 31,
+   "matching": 32,
    "picks": [
+    {
+     "title": "Investment Operations Analyst",
+     "company": "London LGPS CIV Limited",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-11-27",
+     "url": "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-london-lgps-civ-limited-4495330963",
+     "score": 22,
+     "why": [
+      "Investment Operations"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Assistant Fund Accountant",
      "company": "Langham Hall",
@@ -227,18 +239,6 @@
      "posted": "2026-11-24",
      "url": "https://www.linkedin.com/jobs/view/assistant-fund-accountant-at-langham-hall-4493007443",
      "score": 20,
-     "why": [
-      "Fund Accountant"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Trainee Fund Accountant",
-     "company": "Aztec Group",
-     "location": "Southampton",
-     "posted": "2026-11-25",
-     "url": "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1176",
-     "score": 19,
      "why": [
       "Fund Accountant"
      ],
@@ -2373,11 +2373,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/real-estate-investment-analyst-european-investor-london-at-edgworth-partners-4487243131": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/private-credit-investment-operations-at-macquarie-group-4488253089": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -4487,11 +4482,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-private-equity-at-rothstein-recruitment-4492452372": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-aries-global-4486385283": {
    "id": "investment",
@@ -6722,6 +6712,76 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-gkn-aerospace-4495345523": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-hays-4495365830": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-new-avenues-4496039386": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/western-europe-nam-public-sector-credit-officer-at-citi-4495395146": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-benelux-financial-institutions-group-fig-fintech-associate-london-at-jpmorganchase-4488137665": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-london-lgps-civ-limited-4495330963": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 22
+  },
+  "https://www.reed.co.uk/jobs/western-europe-nam-public-sector-credit-officer-citi/57621730": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://scotjobsnet.co.uk/job/management-consultant-finance-transformation/": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/financial-analyst-inpost-uk-offices-finance-edinburgh-office/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/interim-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

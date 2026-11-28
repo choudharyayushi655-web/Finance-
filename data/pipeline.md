@@ -1860,4 +1860,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-vml-4495819858 | VML | Junior Commercial Analyst | London Area, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57619703 | Next Best Move | Finance Business Partner | West London, London | posted: 2026-11-27 | note: via Reed
 
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918 | Sainsbury's | 0215 Trading Assistant - Shift | Aylesbury, Buckinghamshire, United Kingdom | posted: 2026-11-28
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-gkn-aerospace-4495345523 | GKN Aerospace | Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-hays-4495365830 | Hays | Finance Business Partner | Crawley, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943 | Sony Europe | SGA and FP&A Expert | Weybridge, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-new-avenues-4496039386 | New Avenues | Finance Business Partner | Croydon, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/western-europe-nam-public-sector-credit-officer-at-citi-4495395146 | Citi | Western Europe/NAM Public Sector Credit Officer | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518 | Deutsche Bank | Risk Officer – Wealth Management Structured Credit | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093 | Barclay Simpson | Operational Risk Associate | London Area, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-benelux-financial-institutions-group-fig-fintech-associate-london-at-jpmorganchase-4488137665 | JPMorganChase | Investment Banking - Benelux Financial Institutions Group (FIG) / FinTech - Associate - London | Greater London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-operations-analyst-at-london-lgps-civ-limited-4495330963 | London LGPS CIV Limited | Investment Operations Analyst | London, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/western-europe-nam-public-sector-credit-officer-citi/57621730 | eFinancialCareers | Western Europe/NAM Public Sector Credit Officer - Citi | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/management-consultant-finance-transformation/ | via ScotJobsNet | Management Consultant – Finance Transformation | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/financial-analyst-inpost-uk-offices-finance-edinburgh-office/ | via ScotJobsNet | Financial Analyst InPost UK Offices Finance Edinburgh Office | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/interim-accountant/ | via ScotJobsNet | Interim Accountant | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
+
 ## Processed

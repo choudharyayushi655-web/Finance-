@@ -4022,6 +4022,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Sony Europe": {
+   "licensed": true,
+   "register_name": "Sony Europe Limited",
+   "match": "exact"
+  },
   "Sopra Steria": {
    "licensed": true,
    "register_name": "Sopra Steria Limited",
