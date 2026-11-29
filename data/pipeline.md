@@ -1884,5 +1884,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/recently-qualified-accountant-at-hays-4495613327 | Hays | Recently Qualified Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/r2r-accountant/ | via ScotJobsNet | R2R Accountant | Perth Kinross, Scotland | posted: 2026-11-29 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/logistics-management-accountant/ | via ScotJobsNet | Logistics Management Accountant | West Lothian, Scotland | posted: 2026-11-29 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424 | Notting Hill Genesis | Finance Business Partner - Service Charges | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-commercial-analyst-at-targetjobs-uk-4495613495 | targetjobs UK | Graduate Commercial Analyst | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/european-graduate-programme-finance-at-targetjobs-uk-4495605886 | targetjobs UK | European Graduate Programme - Finance | Rotherham, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed

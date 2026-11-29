@@ -3127,6 +3127,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Notting Hill Genesis": {
+   "licensed": true,
+   "register_name": "Notting Hill Genesis",
+   "match": "exact"
+  },
   "Nottingham Building Society": {
    "licensed": true,
    "register_name": "Nottingham Building Society",
