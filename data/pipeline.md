@@ -1879,5 +1879,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-ivc-evidensia-4460981986 | IVC Evidensia | Management Accountant, Integrations – Global Business Services - Fixed Term Contract | Bristol, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/interim-finance-business-partner-fp-a-analyst/57621035 | Axon Moore Group Ltd | Interim Finance Business Partner / FP&A Analyst | Bradford, West Yorkshire | posted: 2026-11-28 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-accountant/57615296 | Consula Group LTD | Finance Accountant | Greater Manchester, Lancashire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573 | targetjobs UK | Corporate Graduate - ETF Capital Markets & Product | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed

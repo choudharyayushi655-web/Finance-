@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:16:30.003Z",
+ "generated_at": "2026-11-29T03:26:51.564Z",
  "order": [
   "finance",
   "credit",
@@ -4943,11 +4943,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/group-international-fp-a-analyst-at-magmas-4493261803": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/investment-operations-associate-reconciliations-corporate-actions-wealth-management-at-jj-search-limited-4492864083": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -6797,6 +6792,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 13
   }
  }
 }
