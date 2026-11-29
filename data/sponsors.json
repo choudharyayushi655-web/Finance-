@@ -1,5 +1,5 @@
 {
- "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-11-22 from https://assets.publishing.service.gov.uk/media/6afed3a5d367b3459e423f65/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-19.csv",
+ "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv",
  "note": "A licence does not mean a given role will sponsor; check the advert.",
  "firms": {
   "10x Banking": {
@@ -1003,9 +1003,9 @@
    "match": "prefix"
   },
   "Centalion": {
-   "licensed": false,
-   "register_name": null,
-   "match": "none"
+   "licensed": true,
+   "register_name": "CENTALION UK LIMITED",
+   "match": "exact"
   },
   "Centre People Appointments": {
    "licensed": true,
@@ -1188,6 +1188,11 @@
    "match": "none"
   },
   "Conrad Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Consula Group LTD": {
    "licensed": false,
    "register_name": null,
    "match": "none"
