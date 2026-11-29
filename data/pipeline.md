@@ -1881,5 +1881,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/finance-accountant/57615296 | Consula Group LTD | Finance Accountant | Greater Manchester, Lancashire | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573 | targetjobs UK | Corporate Graduate - ETF Capital Markets & Product | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4496066555 | Goodman Masson | Finance Business Partner | London, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/recently-qualified-accountant-at-hays-4495613327 | Hays | Recently Qualified Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/r2r-accountant/ | via ScotJobsNet | R2R Accountant | Perth Kinross, Scotland | posted: 2026-11-29 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/logistics-management-accountant/ | via ScotJobsNet | Logistics Management Accountant | West Lothian, Scotland | posted: 2026-11-29 | note: via ScotJobsNet
 
 ## Processed
