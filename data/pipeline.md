@@ -1942,4 +1942,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/interim-group-financial-controller-127819373 | Rutherford Cross | Interim Group Financial Controller | Glasgow Area, Scotland | posted: 2026-11-30 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127819367 | Blue Arrow Ltd. Edinburgh | Quantity Surveyor | West Lothian, Scotland | posted: 2026-11-30 | note: via S1Jobs
 
+- [ ] https://wellington.wd5.myworkdayjobs.com/external/job/London-United-Kingdom/EMEA-Emerging-Market-Debt-Trader_R94597-1 | Wellington Management | EMEA Emerging Market Debt Trader | London, United Kingdom | posted: 2026-11-30
+
 ## Processed

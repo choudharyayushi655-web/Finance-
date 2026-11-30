@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:45:28.918Z",
+ "generated_at": "2026-11-30T19:52:40.284Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 105,
+   "matching": 106,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -6987,6 +6987,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://wellington.wd5.myworkdayjobs.com/external/job/London-United-Kingdom/EMEA-Emerging-Market-Debt-Trader_R94597-1": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
