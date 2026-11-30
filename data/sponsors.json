@@ -87,6 +87,11 @@
    "register_name": "ASSA ABLOY Ltd",
    "match": "exact"
   },
+  "AUSTIN MATLEY": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AVEVA": {
    "licensed": true,
    "register_name": "AVEVA Solutions Ltd",
@@ -268,6 +273,11 @@
    "match": "none"
   },
   "Anderson Knight": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Anne Corder Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1232,6 +1242,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Corriculo Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Coventry University": {
    "licensed": true,
    "register_name": "Coventry University",
@@ -1306,6 +1321,11 @@
    "licensed": true,
    "register_name": "DE BEERS UK LIMITED",
    "match": "exact"
+  },
+  "Debenhams Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Deliveroo": {
    "licensed": true,
@@ -1552,6 +1572,11 @@
    "register_name": "Fairbanks Environmental Limited",
    "match": "exact"
   },
+  "Farrer Barnes Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Fauna & Flora": {
    "licensed": true,
    "register_name": "Fauna & Flora International",
@@ -1603,6 +1628,11 @@
    "match": "none"
   },
   "Flex": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Fleximize": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2651,6 +2681,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "MLC Partners": {
+   "licensed": true,
+   "register_name": "MLC PARTNERS LTD",
+   "match": "exact"
   },
   "MM recruitment": {
    "licensed": false,
@@ -4192,6 +4227,11 @@
    "register_name": "Synthesia Limited",
    "match": "exact"
   },
+  "Sysco": {
+   "licensed": true,
+   "register_name": "Sysco GB Ltd",
+   "match": "exact"
+  },
   "T. Rowe Price": {
    "licensed": true,
    "register_name": "T Rowe Price  International Ltd",
@@ -4258,6 +4298,11 @@
    "match": "none"
   },
   "TVF Media": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Tailored Search Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"

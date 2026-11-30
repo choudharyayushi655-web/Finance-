@@ -1897,4 +1897,32 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/ | EY | Abogado/a Corporate M&A (Valencia)
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Strategy-Analyst-Graduate_R999265 | Capital One UK | Strategy Analyst Graduate | 2 Locations | posted: 2026-11-30
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811909 | JPMorgan Chase | EMEA Equity Research – Oil & Gas: Oil Services and Exploration & Production Sector – Analyst or Associate | LONDON, LONDON, United Kingdom | posted: 2026-11-30
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-marks-sattin-4494532405 | Marks Sattin | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-anne-corder-recruitment-4496345011 | Anne Corder Recruitment | Financial Planning Analyst | Peterborough, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/revenue-pricing-analyst-at-investigo-4496327771 | Investigo | Revenue & Pricing Analyst | Leicester, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-associate-at-sysco-4496313946 | Sysco | Finance Associate | England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-camino-search-4494513954 | Camino Search | Junior Finance Business Partner | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-monzo-4495924728 | Monzo | Credit Analyst | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-risk-analyst-graduate-at-swiss-re-4495903436 | Swiss Re | Quantitative Risk Analyst - Graduate | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-alternatives-at-lgps-central-4495914919 | LGPS Central | Investment Analyst - Alternatives | Wolverhampton, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-secondaries-2-3-years-at-pearse-partners-4495926675 | Pearse Partners | Private Equity Secondaries (2-3 Years) | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/wmam-fig-m-a-associate-at-alvarez-marsal-4494512877 | Alvarez & Marsal | WMAM FIG M&A - Associate | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-associate-mid-market-at-pearse-partners-4495918992 | Pearse Partners | Private Equity Associate (Mid-Market) | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-global-private-equity-secondaries-fund-at-greenwich-partners-4496334271 | Greenwich Partners | Investment Associate - Global Private Equity Secondaries Fund | Greater London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-controller-at-tailored-search-recruitment-4494514944 | Tailored Search Recruitment | Assistant Financial Controller | Birmingham, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-management-accountant-at-fleximize-4494510898 | Fleximize | Group Management Accountant | Ipswich, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-debenhams-group-4495931319 | Debenhams Group | Management Accountant | Manchester, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-austin-matley-4496334469 | AUSTIN MATLEY | Management Accountant | Portsmouth, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-keepmoat-4495919968 | Keepmoat | Assistant Management Accountant | Leeds, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-planning-analyst/57623815 | Reed | Financial Planning Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57624080 | STONEMONT PARTNERS LIMITED | FP&A Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/strategy-consultant-workstream-ownership-qualitative-research-ai-prototyping/57623700 | Corriculo Ltd | Strategy Consultant, Workstream Ownership, Qualitative Research, AI Prototyping | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-dsg-accountant-early-years/57623681 | MLC Partners | Interim DSG Accountant - Early Years | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57624097 | Farrer Barnes Limited | Management Accountant | Tunbridge Wells, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-management-accountant/57623977 | Broster Buchanan | Group Management Accountant | Leeds, West Yorkshire | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/finance-systems-accountant/ | via ScotJobsNet | Finance Systems Accountant | Midlothian, Scotland | posted: 2026-11-30 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/transaction-risk-analyst/ | via ScotJobsNet | Transaction Risk Analyst | Aberdeenshire, Scotland | posted: 2026-11-30 | note: via ScotJobsNet
+
 ## Processed

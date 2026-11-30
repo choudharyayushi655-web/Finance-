@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 990 firms checked, 500 matched, 490 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 999 firms checked, 502 matched, 497 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (490)
+## Not found (497)
 
 - 93 MGMT
 - AAA Global
@@ -17,6 +17,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - AMS Public Sector Resourcing
 - ASC Connections Ltd
 - ASDA
+- AUSTIN MATLEY
 - Abacus Consulting
 - Abound
 - Accenture (alias not on current register (accenture song brand uk limited))
@@ -38,6 +39,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Altum Consulting
 - Ampa - Legal & Professional Services
 - Anderson Knight
+- Anne Corder Recruitment
 - Annonymous
 - Anonymous Company Profile
 - Apollo Global Management, Inc.
@@ -134,6 +136,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cooper Parry Finance Recruitment
 - Core3
 - Cornell Search
+- Corriculo Ltd
 - Crossing Hurdles
 - Culina
 - Cumberland Farms UK
@@ -141,6 +144,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - DJH
 - Dana Incorporated
 - Datalink Recruitment
+- Debenhams Group
 - Destination Sport
 - Deutsche Asset Management
 - Deutsche Bank
@@ -167,11 +171,13 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Executive Talent Solutions
 - F5
 - FT Recruitment Group
+- Farrer Barnes Limited
 - Financial Divisions
 - Financial Technology Partners / FT Partners
 - Finatal
 - Fletcher George Recruitment Ltd
 - Flex
+- Fleximize
 - Foodbuy Group
 - Forge Talent
 - Front Row Recruitment
@@ -427,6 +433,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TRP Recruitment ltd
 - TUI
 - TVF Media
+- Tailored Search Recruitment
 - Talan
 - Talent Guardian
 - Talentedge
