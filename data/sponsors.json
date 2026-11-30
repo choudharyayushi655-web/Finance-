@@ -257,6 +257,11 @@
    "register_name": "Alvarez & Marsal Europe, LLP",
    "match": "exact"
   },
+  "Amakor Capital": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ambition Europe Limited": {
    "licensed": true,
    "register_name": "Ambition Europe Limited",
@@ -383,6 +388,11 @@
    "match": "alias"
   },
   "Arup": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Ascent Recruitment Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -716,6 +726,11 @@
    "licensed": true,
    "register_name": "Bloomberg LP",
    "match": "exact"
+  },
+  "Blue Arrow Ltd. Edinburgh": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "BlueCrest Capital": {
    "licensed": true,
@@ -1437,6 +1452,11 @@
    "register_name": "Eaton Ltd",
    "match": "exact"
   },
+  "Eaton Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Eaton Syalon Ltd": {
    "licensed": false,
    "register_name": null,
@@ -1718,6 +1738,11 @@
    "match": "exact"
   },
   "Futures": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "G-Research": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3657,6 +3682,11 @@
    "register_name": "Radius Systems Limited",
    "match": "prefix"
   },
+  "Radley Green": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ramsey Portia": {
    "licensed": false,
    "register_name": null,
@@ -4651,6 +4681,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Venn Group": {
+   "licensed": true,
+   "register_name": "Venn Partners LLP",
+   "match": "prefix"
   },
   "Ventula Consulting": {
    "licensed": false,

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 999 firms checked, 502 matched, 497 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1006 firms checked, 503 matched, 503 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (497)
+## Not found (503)
 
 - 93 MGMT
 - AAA Global
@@ -37,6 +37,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Allianz Commercial
 - Allianz Trade in UK & Ireland
 - Altum Consulting
+- Amakor Capital
 - Ampa - Legal & Professional Services
 - Anderson Knight
 - Anne Corder Recruitment
@@ -50,6 +51,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Arkesden Partners
 - Armstrong Watson
 - Arup
+- Ascent Recruitment Limited
 - Ashdown Group
 - Aster Group
 - Aster Group UK
@@ -76,6 +78,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Blockchain.com
 - Blood Cancer UK
 - Bloom Money
+- Blue Arrow Ltd. Edinburgh
 - Boutique investment bank
 - BrewDog
 - Brewer Morris
@@ -155,6 +158,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Dŵr Cymru Welsh Water
 - EA First
 - EFG Private Banking
+- Eaton Recruitment
 - Eaton Syalon Ltd
 - Echo
 - Eden Scott
@@ -185,6 +189,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Frontier Agriculture
 - FryerMiles
 - Futures
+- G-Research
 - GH Resourcing limited
 - GIC
 - GP Fund Solutions
@@ -370,6 +375,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Quantum Search Group
 - RG Consultancy Ltd
 - RJC Group
+- Radley Green
 - Ramsey Portia
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
@@ -504,7 +510,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (67)
+## Matched automatically by close name; worth a glance (68)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -571,5 +577,6 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - United Infrastructure Ltd → United Infrastructure Management Limited (prefix)
 - Universal Music Group → Universal Music Operations Ltd (prefix)
 - Universal Music Group UK → Universal Music Operations Ltd (prefix)
+- Venn Group → Venn Partners LLP (prefix)
 - WHEATLEY GROUP → Wheatley Software Solutions Limited (prefix)
 - We Do Group → WE DO CARE (LONDON) LTD (prefix)

@@ -1925,4 +1925,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/finance-systems-accountant/ | via ScotJobsNet | Finance Systems Accountant | Midlothian, Scotland | posted: 2026-11-30 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/transaction-risk-analyst/ | via ScotJobsNet | Transaction Risk Analyst | Aberdeenshire, Scotland | posted: 2026-11-30 | note: via ScotJobsNet
 
+- [ ] https://job-boards.eu.greenhouse.io/winton/jobs/4990113101 | Winton | Quantitative Researcher, Chinese Futures | Hong Kong; London, United Kingdom; Shanghai, China | posted: 2026-11-30
+- [ ] https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/78439 | Next | Junior Stock Accountant | London, London, United Kingdom | posted: 2026-11-30
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-radley-green-4496354420 | Radley Green | FP&A Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-%E2%80%93-fundamental-equity-research-at-g-research-4411887086 | G-Research | Quantitative Researcher – Fundamental Equity Research | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-listed-online-internet-coverage-global-at-greenwich-partners-4496317889 | Greenwich Partners | Equity Research Associate, Listed Online/ Internet Coverage, Global | Greater London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fig-m-a-associate-at-alvarez-marsal-4496347253 | Alvarez & Marsal | FIG M&A - Associate | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-with-private-equity-experience-london-based-candidates-at-amakor-capital-4496346167 | Amakor Capital | Research Analyst with Private Equity Experience - London based Candidates | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-consumer-health-m-a-at-eaton-recruitment-4494541422 | Eaton Recruitment | Associate - Consumer Health - M&A | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296 | Ascent Recruitment Limited | Management Accountant | Stockport, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-ivy-rock-partners-4496336474 | Ivy Rock Partners | Management Accountant | Surrey, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/entry-level-assistant-accountant-at-westminster-commercial-finance-4496339702 | Westminster Commercial Finance | Entry-Level Assistant Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/project-finance-structured-finance-analyst/57624277 | People First | Project Finance / Structured Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/branch-accountant/57624938 | Venn Group | Branch Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant-pe-backed-retail-group/57624881 | Altum Consulting | Assistant Accountant - PE Backed Retail Group | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/interim-group-financial-controller-127819373 | Rutherford Cross | Interim Group Financial Controller | Glasgow Area, Scotland | posted: 2026-11-30 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127819367 | Blue Arrow Ltd. Edinburgh | Quantity Surveyor | West Lothian, Scotland | posted: 2026-11-30 | note: via S1Jobs
+
 ## Processed
