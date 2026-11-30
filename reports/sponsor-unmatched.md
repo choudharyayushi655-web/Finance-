@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 986 firms checked, 500 matched, 486 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 990 firms checked, 500 matched, 490 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (486)
+## Not found (490)
 
 - 93 MGMT
 - AAA Global
@@ -61,6 +61,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BNP Paribas Personal Finance
 - BOC UK & Ireland
 - BOLDSCIENCE
+- BRD Search Limited
 - Baker Charles
 - Barbara Houghton Associates Limited
 - Bear Consulting (UK) Ltd
@@ -84,6 +85,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bruin
 - Bruntwood SciTech
 - Buckley Prichard
+- Bucks and Berks Recruitment
 - Burman Recruitment
 - Butler Rose
 - CAMMACH BRYANT LIMITED
@@ -294,6 +296,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Mason Blake
 - Matched Group
 - McGinnis Loy Associates Ltd
+- Media Geeks Recruitment
 - Medlock Partners
 - Medlock Partners Limited
 - Meraki Talent
@@ -332,6 +335,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Office Angels Limited
 - Oliver Smith Recruitment
 - Orla Rose Associates
+- Otto James Consulting
 - PA Consulting
 - PARALLEL RECRUITMENT LTD
 - PER

@@ -1887,5 +1887,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424 | Notting Hill Genesis | Finance Business Partner - Service Charges | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-commercial-analyst-at-targetjobs-uk-4495613495 | targetjobs UK | Graduate Commercial Analyst | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/european-graduate-programme-finance-at-targetjobs-uk-4495605886 | targetjobs UK | European Graduate Programme - Finance | Rotherham, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57621671 | Hays Specialist Recruitment Limited | Finance Business Partner | Crawley, West Sussex | posted: 2026-11-29 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57622274 | Cedar | Assistant Management Accountant | London | posted: 2026-11-29 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-management-accountant/57620695 | Otto James Consulting | Group Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57620284 | Bucks and Berks Recruitment | Assistant Management Accountant | Windsor, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant-media/57618840 | Media Geeks Recruitment | Management Accountant - Media | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57619757 | SF Partners | Assistant Management Accountant | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57618880 | BRD Search Limited | Part Qualified Management Accountant | Berkshire | note: via Reed
 
 ## Processed

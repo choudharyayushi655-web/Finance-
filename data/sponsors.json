@@ -542,6 +542,11 @@
    "register_name": "BP plc",
    "match": "alias"
   },
+  "BRD Search Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BT Group": {
    "licensed": true,
    "register_name": "BT Group",
@@ -793,6 +798,11 @@
    "match": "none"
   },
   "Buckley Prichard": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Bucks and Berks Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2802,6 +2812,11 @@
    "register_name": "Mears Group PLC",
    "match": "exact"
   },
+  "Media Geeks Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "MediaKind": {
    "licensed": true,
    "register_name": "MediaKind Systems UK Limited",
@@ -3248,6 +3263,11 @@
    "match": "prefix"
   },
   "Orla Rose Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Otto James Consulting": {
    "licensed": false,
    "register_name": null,
    "match": "none"
