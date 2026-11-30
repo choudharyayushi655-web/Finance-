@@ -1895,4 +1895,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57619757 | SF Partners | Assistant Management Accountant | Birmingham, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57618880 | BRD Search Limited | Part Qualified Management Accountant | Berkshire | note: via Reed
 
+- [ ] https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/ | EY | Abogado/a Corporate M&A (Valencia)
+
 ## Processed
