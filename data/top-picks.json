@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:25:37.541Z",
+ "generated_at": "2026-12-01T05:20:22.072Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 210,
+   "matching": 211,
    "picks": [
     {
      "title": "Entry Level Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 99,
+   "matching": 100,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 49,
+   "matching": 50,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -4489,11 +4489,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-tiptopjob-4492754676": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/credit-research-analyst-at-efg-private-banking-4492747249": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4853,11 +4848,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/investment-operations-associate-reconciliations-corporate-actions-wealth-management-at-jj-search-limited-4492864083": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 12
   },
   "https://lloyds.wd3.myworkdayjobs.com/lloyds-of-london/job/Lloyds-UK-London/Solvency-Reporting-Accountant_R5345": {
    "id": "finance",
@@ -5348,11 +5338,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/m-a-advisor-at-vero-recruitment-4493769757": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-financial-sponsors-m-a-at-dartmouth-partners-4494039238": {
    "id": "investment",
@@ -6354,11 +6339,6 @@
    "cv": "Credit CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/buy-side-equity-research-analyst-global-equities-major-asset-management-firm-at-greenwich-partners-4495595427": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 31
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-destination-sport-4493879690": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7090,6 +7070,46 @@
    "score": 4
   },
   "https://www.s1jobs.com/job/assistant-accountant-127819414": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/credit-research-analyst-ig-corporates-at-fidelity-international-4496515050": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-b-braun-group-4495974754": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-abacus-careers-4496367194": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-platinum-recruitment-group-ltd-4494562144": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/commercial-finance-analyst-ftc/57627069": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 24
+  },
+  "https://www.reed.co.uk/jobs/finance-analyst/57627025": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://scotjobsnet.co.uk/job/construction-accountant/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8

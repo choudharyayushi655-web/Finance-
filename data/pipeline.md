@@ -1965,5 +1965,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/accountant-xero-127819426 | S1Jobs | Accountant Xero | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/financial-controller-127819420 | S1Jobs | Financial Controller | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/assistant-accountant-127819414 | S1Jobs | Assistant Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-ig-corporates-at-fidelity-international-4496515050 | Fidelity International | Credit Research Analyst- IG Corporates | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-b-braun-group-4495974754 | B. Braun Group | Assistant Management Accountant | Sheffield, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-abacus-careers-4496367194 | Abacus Careers | Management Accountant | Belfast Metropolitan Area | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-platinum-recruitment-group-ltd-4494562144 | Platinum Recruitment Group Ltd | Management Accountant | Manchester Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486 | ZIGUP | Management Accountant | Darlington, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst-ftc/57627069 | Appcastenterprise | Commercial Finance Analyst FTC | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57627025 | Appcastenterprise | Finance Analyst | Northampton, Northamptonshire | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/construction-accountant/ | via ScotJobsNet | Construction Accountant | Lanarkshire, Scotland | posted: 2026-12-01 | note: via ScotJobsNet
 
 ## Processed

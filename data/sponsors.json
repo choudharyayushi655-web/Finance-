@@ -102,6 +102,11 @@
    "register_name": "AXA UK Plc",
    "match": "exact"
   },
+  "Abacus Careers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Abacus Consulting": {
    "licensed": false,
    "register_name": null,
@@ -3567,6 +3572,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Platinum Recruitment Group Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Pleo": {
    "licensed": true,
    "register_name": "Pleo Technologies Limited",
@@ -4966,6 +4976,11 @@
    "licensed": true,
    "register_name": "Yorkshire Building Society",
    "match": "exact"
+  },
+  "ZIGUP": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Zachary Daniels": {
    "licensed": false,
