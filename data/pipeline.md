@@ -1974,4 +1974,44 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57627025 | Appcastenterprise | Finance Analyst | Northampton, Northamptonshire | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/construction-accountant/ | via ScotJobsNet | Construction Accountant | Lanarkshire, Scotland | posted: 2026-12-01 | note: via ScotJobsNet
 
+- [ ] https://lbg.wd3.myworkdayjobs.com/lbg_careers/job/Cardiff/Financial-Risk-Analyst_166927-1 | Lloyds Banking Group | Financial Risk Analyst | Cardiff · Bristol · Edinburgh · Birmingham · Halifax · Leeds | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812813 | JPMorgan Chase | EMEA Equity Flow Derivatives Product Control – Associate | LONDON, LONDON, United Kingdom | posted: 2026-12-01
+- [ ] https://jobs.royallondon.com/job/Cost-Accountant/15136-en_GB | Royal London | Cost Accountant | Alderley Edge, United Kingdom | posted: 2026-12-01
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801638468&domain=morganstanley.com | Morgan Stanley | Investment Banking Division - Media & Communications - Associate/Senior Analyst | London, United Kingdom | posted: 2026-12-01
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-ascent-recruitment-limited-4497052878 | Ascent Recruitment Limited | Commercial Finance Analyst | Manchester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-analyst-at-ncr-atleos-4496292344 | NCR Atleos | Graduate Finance Analyst | Dundee, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-inchcape-plc-4494864260 | Inchcape plc | Group FP&A Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-lagard%C3%A8re-travel-retail-4494840332 | Lagardère Travel Retail | Commercial Finance Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-crosstalent-4496778495 | CrossTalent | Credit Analyst | United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-risk-at-targetjobs-uk-4496613740 | targetjobs UK | Graduate - Risk | Manchester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-diversejobsmatter-4496754283 | DiverseJobsMatter | Risk Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-lgps-central-4474286072 | LGPS Central | Investment Analyst | Wolverhampton, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679 | JPMorganChase | EMEA Equity Research - Oil & Gas: Oil Services and Exploration & Production Sector - Analyst or Associate | Greater London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-venture-recruitment-partners-4496599848 | Venture Recruitment Partners | Financial Planning Analyst | Fareham, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-asset-management-4496711930 | BNP Paribas Asset Management | Financial Controller – Enhanced Debt (Loan Asset Management) | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-4496767576 | BNP Paribas | Financial Controller – Enhanced Debt (Loan Asset Management) | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lgh-hotels-management-ltd-4496756672 | LGH Hotels Management Ltd | Management Accountant | West Drayton, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-pineapple-recruitment-ltd-4496720978 | Pineapple Recruitment Ltd | Management Accountant | Worcestershire, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-splendid-hospitality-group-4497024091 | Splendid Hospitality Group | Management Accountant | Watford, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-atg-auction-technology-group-4494885408 | ATG (Auction Technology Group) | Graduate FP&A Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/media-communications-investment-banking-analyst-ldn-global-advisory-at-rothschild-co-4496771720 | Rothschild & Co | Media & Communications Investment Banking, Analyst, LDN, Global Advisory | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-graduate-at-targetjobs-uk-4496607914 | targetjobs UK | Financial Planning Graduate | Leeds, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57628701 | Spencer Clarke Group | Finance Analyst | North London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57631703 | Stellantis &You | Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-risk-associate-consultant/57629632 | Ashe Consulting | Group Risk Associate Consultant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/emea-emerging-market-debt-trader-wellington-management-company-llp/57629984 | eFinancialCareers | EMEA Emerging Market Debt Trader - Wellington Management Company, LLP | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner-fundraising/57632563 | Next Best Move | Finance Business Partner - Fundraising | West London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-finance-business-partner/57632264 | Elevation Recruitment Group | Assistant Finance Business Partner | Sheffield, South Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57632883 | SNG (Sovereign Network Group) | Management Accountant | Basingstoke, Hampshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57629801 | Resourcery Group | Management Accountant | Warrington, Cheshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57628651 | Dot Partners | Management Accountant | Preston, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-trainee-finance-broker/57629694 | Charles and Dean Limited | Graduate Trainee Finance Broker | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-finance-broker/57630418 | ACS Recruitment Solutions Ltd | Graduate Finance Broker | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-assistant/57630861 | Huntress | Treasury Assistant | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/financial-planning-support-assistant-127821371 | Office Angels Limited | Financial Planning Support Assistant | North Ayrshire, Scotland | posted: 2026-12-01 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127821578 | Peace Recruitment | Assistant Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-01 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127821330 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-accountant-127821318 | S1Jobs | Financial Accountant | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/snr-finance-analyst-2/ | via ScotJobsNet | Snr Finance Analyst | Aberdeenshire, Scotland | posted: 2026-12-01 | note: via ScotJobsNet
+
 ## Processed

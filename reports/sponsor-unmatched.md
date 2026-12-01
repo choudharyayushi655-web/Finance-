@@ -1,15 +1,16 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1017 firms checked, 508 matched, 509 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1033 firms checked, 513 matched, 520 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (509)
+## Not found (520)
 
 - 93 MGMT
 - AAA Global
 - ACCA Careers
 - ACL Partners
+- ACS Recruitment Solutions Ltd
 - AD Finance
 - ADAPRO TALENT PARTNERS LTD
 - AEJ Consulting Ltd
@@ -17,6 +18,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - AMS Public Sector Resourcing
 - ASC Connections Ltd
 - ASDA
+- ATG
 - AUSTIN MATLEY
 - Abacus Careers
 - Abacus Consulting
@@ -54,6 +56,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Arup
 - Ascent Recruitment Limited
 - Ashdown Group
+- Ashe Consulting
 - Aster Group
 - Aster Group UK
 - Atkinson Moss
@@ -143,6 +146,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Core3
 - Cornell Search
 - Corriculo Ltd
+- CrossTalent
 - Crossing Hurdles
 - Culina
 - Cumberland Farms UK
@@ -156,8 +160,10 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Deutsche Bank
 - Dignity Group
 - Distinct Recruitment
+- DiverseJobsMatter
 - Dojo
 - Doncaster Racecourse and Exhibition Centre
+- Dot Partners
 - Dŵr Cymru Welsh Water
 - EA First
 - EFG Private Banking
@@ -240,6 +246,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hometree
 - Hoop Recruitment
 - Howden, A Chart Industries Company
+- Huntress
 - IAG Transform
 - IMC Trading
 - IN2 Consult
@@ -277,6 +284,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Knights
 - Kraft Heinz
 - L3Harris Technologies
+- Lagardère Travel Retail
 - Landbay
 - Language Matters
 - Larbey Evans
@@ -333,6 +341,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Motorway
 - Murphy
 - NC Associates
+- NCR Atleos
 - Natixis Corporate & Investment Banking
 - New Avenues
 - Newlon Housing Trust
@@ -367,6 +376,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pearse Portfolio
 - Pertemps Network Group
 - Pertemps Scotland
+- Pineapple Recruitment Ltd
 - Platinum Recruitment Group
 - Platinum Recruitment Group Ltd
 - Point One - Hedge Fund Talent
@@ -429,6 +439,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - South West Water
 - Sowena Group
 - Spectacled Bear AI
+- Spencer Clarke Group
 - Standard Life plc
 - Stanford Real Estate Partners
 - Strand Hill
@@ -516,7 +527,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (69)
+## Matched automatically by close name; worth a glance (70)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -545,6 +556,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Holland & Barrett → Holland & Barrett Retail Limited (prefix)
 - ICF → ICF Consulting Services Limited (prefix)
 - Ikarus Capital → Ikarus Capital Advisory (prefix)
+- Inchcape plc → Inchcape Management (Services) Limited (prefix)
 - Janus Henderson → JANUS HENDERSON ADMINISTRATION UK LIMITED (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
 - Kroo → Kroo Bank Ltd (prefix)

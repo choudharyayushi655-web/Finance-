@@ -37,6 +37,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ACS Recruitment Solutions Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AD Finance": {
    "licensed": false,
    "register_name": null,
@@ -86,6 +91,11 @@
    "licensed": true,
    "register_name": "ASSA ABLOY Ltd",
    "match": "exact"
+  },
+  "ATG": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "AUSTIN MATLEY": {
    "licensed": false,
@@ -408,6 +418,11 @@
    "match": "exact"
   },
   "Ashdown Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Ashe Consulting": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1087,6 +1102,11 @@
    "register_name": "Charles Hurst Limited",
    "match": "exact"
   },
+  "Charles and Dean Limited": {
+   "licensed": true,
+   "register_name": "Charles and Dean Limited",
+   "match": "exact"
+  },
   "Checkatrade": {
    "licensed": false,
    "register_name": null,
@@ -1292,6 +1312,11 @@
    "register_name": "Creative Artists Agency UK Ltd",
    "match": "exact"
   },
+  "CrossTalent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Crossing Hurdles": {
    "licensed": false,
    "register_name": null,
@@ -1412,12 +1437,22 @@
    "register_name": null,
    "match": "none"
   },
+  "DiverseJobsMatter": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Dojo": {
    "licensed": false,
    "register_name": null,
    "match": "none"
   },
   "Doncaster Racecourse and Exhibition Centre": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Dot Partners": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2187,6 +2222,11 @@
    "register_name": "HUNTER BOND LIMITED",
    "match": "exact"
   },
+  "Huntress": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "IAG Transform": {
    "licensed": false,
    "register_name": null,
@@ -2271,6 +2311,11 @@
    "licensed": true,
    "register_name": "InPost UK Limited",
    "match": "exact"
+  },
+  "Inchcape plc": {
+   "licensed": true,
+   "register_name": "Inchcape Management (Services) Limited",
+   "match": "prefix"
   },
   "Informa": {
    "licensed": true,
@@ -2537,6 +2582,11 @@
    "register_name": "Lego Digital Play Limited",
    "match": "exact"
   },
+  "LGH Hotels Management Ltd": {
+   "licensed": true,
+   "register_name": "LGH Hotels Management Limited",
+   "match": "exact"
+  },
   "LGPS Central": {
    "licensed": true,
    "register_name": "LGPS Central Limited",
@@ -2551,6 +2601,11 @@
    "licensed": true,
    "register_name": "London Stock Exchange Group plc",
    "match": "alias"
+  },
+  "Lagardère Travel Retail": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Landbay": {
    "licensed": false,
@@ -3142,6 +3197,11 @@
    "register_name": null,
    "match": "none"
   },
+  "NCR Atleos": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "NET-A-PORTER": {
    "licensed": true,
    "register_name": "NET-A-PORTER GROUP Ltd",
@@ -3561,6 +3621,11 @@
    "licensed": true,
    "register_name": "Pilgrims Group Ltd",
    "match": "exact"
+  },
+  "Pineapple Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "PingPong Payments": {
    "licensed": true,
@@ -4197,9 +4262,19 @@
    "register_name": "Spectrum Brands (UK) Limited",
    "match": "exact"
   },
+  "Spencer Clarke Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sphere Digital Recruitment": {
    "licensed": true,
    "register_name": "Sphere Digital Recruitment Limited",
+   "match": "exact"
+  },
+  "Splendid Hospitality Group": {
+   "licensed": true,
+   "register_name": "Splendid Hospitality Group LLP",
    "match": "exact"
   },
   "Squarepoint Capital": {
@@ -4231,6 +4306,11 @@
    "licensed": true,
    "register_name": "State Street Bank and Trust Company",
    "match": "alias"
+  },
+  "Stellantis &You": {
+   "licensed": true,
+   "register_name": "Stellantis &You UK Limited",
+   "match": "exact"
   },
   "StepStone Group": {
    "licensed": true,
