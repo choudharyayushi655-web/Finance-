@@ -497,6 +497,11 @@
    "register_name": "B. Braun Medical UK Ltd",
    "match": "prefix"
   },
+  "B. Braun Medical Limited": {
+   "licensed": true,
+   "register_name": "B. Braun Medical UK Ltd",
+   "match": "exact"
+  },
   "BAE Systems": {
    "licensed": true,
    "register_name": "BAE Systems Plc",
@@ -571,6 +576,11 @@
    "licensed": true,
    "register_name": "BT Group",
    "match": "exact"
+  },
+  "BTG Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Babcock International Group": {
    "licensed": true,
@@ -661,6 +671,11 @@
    "licensed": true,
    "register_name": "Joh. Berenberg, Gossler & Co. KG, London Branch",
    "match": "alias"
+  },
+  "Berkeley Croft": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Berkeley Research Group": {
    "licensed": true,
@@ -1937,6 +1952,11 @@
    "register_name": null,
    "match": "none"
   },
+  "HSBC": {
+   "licensed": true,
+   "register_name": "HSBC Holdings plc",
+   "match": "exact"
+  },
   "HSBC Innovation Banking": {
    "licensed": false,
    "register_name": null,
@@ -2747,6 +2767,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Macildowie Recruitment and Retention": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Mackie Myers": {
    "licensed": false,
    "register_name": null,
@@ -2771,6 +2796,11 @@
    "licensed": true,
    "register_name": "MAN CORPORATION LIMITED",
    "match": "alias"
+  },
+  "Manpower": {
+   "licensed": true,
+   "register_name": "Manpower UK Limited",
+   "match": "exact"
   },
   "ManpowerGroup Talent Solutions": {
    "licensed": false,
@@ -3236,6 +3266,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "OCR Alpha": {
+   "licensed": true,
+   "register_name": "OCR Alpha",
+   "match": "exact"
   },
   "OCS": {
    "licensed": true,
@@ -4571,6 +4606,11 @@
    "licensed": true,
    "register_name": "Trinity House",
    "match": "exact"
+  },
+  "Triple Point": {
+   "licensed": true,
+   "register_name": "Triple Point Servco Limited",
+   "match": "prefix"
   },
   "TrueLayer": {
    "licensed": true,

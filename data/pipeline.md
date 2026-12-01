@@ -1943,5 +1943,27 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127819367 | Blue Arrow Ltd. Edinburgh | Quantity Surveyor | West Lothian, Scotland | posted: 2026-11-30 | note: via S1Jobs
 
 - [ ] https://wellington.wd5.myworkdayjobs.com/external/job/London-United-Kingdom/EMEA-Emerging-Market-Debt-Trader_R94597-1 | Wellington Management | EMEA Emerging Market Debt Trader | London, United Kingdom | posted: 2026-11-30
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290 | HSBC | Credit Analyst | Birmingham, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-grade-credit-analyst-european-global-corporates-at-berkeley-croft-4496371426 | Berkeley Croft | Investment Grade Credit Analyst - European/Global Corporates | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-brock-decker-4496356663 | Brock & Decker | Investment Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-investment-analyst-associate-european-investor-london-at-edgworth-partners-4496390485 | Edgworth Partners | Real Estate Investment Analyst/Associate, European Investor, London | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-associate-greece-cyprus-coverage-at-bank-of-america-4496500107 | Bank of America | Investment Banking Analyst/ Associate - Greece & Cyprus Coverage | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-macro-hedge-fund-at-ocr-alpha-4496381646 | OCR Alpha | Fund Accountant, Macro Hedge Fund | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-financial-accountant-at-triple-point-4496350759 | Triple Point | Equity Financial Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084 | CityGrad | Graduate Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-analyst-at-vistry-group-4494561389 | Vistry Group | Assistant Finance Analyst | Stratford, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/mandarin-speaking-finance-analyst-financial-reporting-accounting/57625879 | People First | Mandarin speaking Finance Analyst (Financial Reporting & Accounting) | London | posted: 2026-11-30 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57626426 | Manpower | Finance Analyst | Northampton, Northamptonshire | posted: 2026-11-30 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/credit-market-liquidity-risk-analyst-consulting/57625761 | Robert Walters | Credit/Market/Liquidity Risk Analyst - Consulting | London | posted: 2026-11-30 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/associate-index-exotic-trader-equity-derivatives-trading-equity-derivatives-citic-securities-international-company-limited/57626799 | eFinancialCareers | Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/junior-quant-equity-derivatives-citic-securities-international-company-limited/57626816 | eFinancialCareers | Junior Quant, Equity Derivatives - CITIC Securities International Company Limited | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57625751 | RG Consultancy Ltd | Assistant Accountant | Halifax, West Yorkshire | posted: 2026-11-30 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57625731 | B. Braun Medical Limited | Assistant Management Accountant | Sheffield, South Yorkshire | posted: 2026-11-30 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57626173 | BTG Recruitment | Management Accountant | Nottingham, Nottinghamshire | posted: 2026-11-30 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57625113 | Macildowie Recruitment and Retention | Management Accountant | Northampton, Northamptonshire | posted: 2026-11-30 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57625625 | Mitchell Adam | Assistant Management Accountant | Birmingham, West Midlands (County) | posted: 2026-11-30 | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-xero-127819426 | S1Jobs | Accountant Xero | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-controller-127819420 | S1Jobs | Financial Controller | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127819414 | S1Jobs | Assistant Accountant | Scotland | note: via S1Jobs
 
 ## Processed

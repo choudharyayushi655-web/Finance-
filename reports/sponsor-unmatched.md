@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1006 firms checked, 503 matched, 503 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1014 firms checked, 508 matched, 506 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (503)
+## Not found (506)
 
 - 93 MGMT
 - AAA Global
@@ -66,11 +66,13 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BOC UK & Ireland
 - BOLDSCIENCE
 - BRD Search Limited
+- BTG Recruitment
 - Baker Charles
 - Barbara Houghton Associates Limited
 - Bear Consulting (UK) Ltd
 - Believ
 - Belmont Search Ltd
+- Berkeley Croft
 - Better Placed
 - Bield Housing Association
 - BioticNRG
@@ -294,6 +296,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - MM recruitment
 - MacGregor Black
 - Maceo Search Limited
+- Macildowie Recruitment and Retention
 - Mackie Myers
 - Macquarie Group
 - ManpowerGroup Talent Solutions
@@ -510,7 +513,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (68)
+## Matched automatically by close name; worth a glance (69)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -574,6 +577,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Dune Group → Dune Advisors Limited (prefix)
 - The Hyde Group → Hyde Global Ltd (prefix)
 - The ONE Group Ltd → One Retail Group Limited (prefix)
+- Triple Point → Triple Point Servco Limited (prefix)
 - United Infrastructure Ltd → United Infrastructure Management Limited (prefix)
 - Universal Music Group → Universal Music Operations Ltd (prefix)
 - Universal Music Group UK → Universal Music Operations Ltd (prefix)

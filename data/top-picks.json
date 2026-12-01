@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:52:40.284Z",
+ "generated_at": "2026-12-01T02:25:37.541Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 221,
+   "matching": 210,
    "picks": [
     {
      "title": "Entry Level Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 106,
+   "matching": 99,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -73,15 +73,16 @@
      "sponsor": true
     },
     {
-     "title": "Credit Risk Analyst - Bruin",
-     "company": "eFinancialCareers",
+     "title": "Credit/Market/Liquidity Risk Analyst - Consulting",
+     "company": "Robert Walters",
      "location": "London",
-     "posted": "2026-11-25",
-     "url": "https://www.reed.co.uk/jobs/credit-risk-analyst-bruin/57613485",
+     "posted": "2026-11-30",
+     "url": "https://www.reed.co.uk/jobs/credit-market-liquidity-risk-analyst-consulting/57625761",
      "score": 24,
      "why": [
-      "Credit Risk",
-      "Risk Analyst"
+      "Credit",
+      "Risk Analyst",
+      "Liquidity Risk"
      ],
      "sponsor": true
     }
@@ -90,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 50,
+   "matching": 49,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -122,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 69,
+   "matching": 66,
    "picks": [
     {
      "title": "Investment Banking Analyst, M&A - Citi",
@@ -170,14 +171,14 @@
      "sponsor": true
     },
     {
-     "title": "Commercial Strategy Associate",
-     "company": "IG Group",
-     "location": "City of London - United Kingdom",
-     "posted": "2026-11-17",
-     "url": "https://ig.wd103.myworkdayjobs.com/EXT_IG/job/City-of-London---United-Kingdom/Commercial-Strategy-Associate_R_17859",
-     "score": 15,
+     "title": "Credit/Market/Liquidity Risk Analyst - Consulting",
+     "company": "Robert Walters",
+     "location": "London",
+     "posted": "2026-11-30",
+     "url": "https://www.reed.co.uk/jobs/credit-market-liquidity-risk-analyst-consulting/57625761",
+     "score": 16,
      "why": [
-      "Strategy Associate"
+      "Consulting"
      ],
      "sponsor": true
     }
@@ -186,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 25,
+   "matching": 22,
    "picks": [
     {
      "title": "Investment Analyst - Real Estate",
@@ -218,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 29,
+   "matching": 28,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -4088,11 +4089,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/project-finance-credit-analyst-at-carr-lyons-search-selection-4490899676": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/research-analyst-credit-investments-group-at-ubs-4491870349": {
    "id": "equity",
    "cv": "Equity CV",
@@ -4122,11 +4118,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-researcher-%E2%80%93-systematic-equity-long-short-at-octavius-finance-4491862063": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-healthcare-at-baird-4491887050": {
    "id": "investment",
@@ -6992,6 +6983,116 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/investment-grade-credit-analyst-european-global-corporates-at-berkeley-croft-4496371426": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-brock-decker-4496356663": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/real-estate-investment-analyst-associate-european-investor-london-at-edgworth-partners-4496390485": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 23
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-associate-greece-cyprus-coverage-at-bank-of-america-4496500107": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/fund-accountant-macro-hedge-fund-at-ocr-alpha-4496381646": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/equity-financial-accountant-at-triple-point-4496350759": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/assistant-finance-analyst-at-vistry-group-4494561389": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/mandarin-speaking-finance-analyst-financial-reporting-accounting/57625879": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 26
+  },
+  "https://www.reed.co.uk/jobs/finance-analyst/57626426": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.reed.co.uk/jobs/credit-market-liquidity-risk-analyst-consulting/57625761": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 24
+  },
+  "https://www.reed.co.uk/jobs/associate-index-exotic-trader-equity-derivatives-trading-equity-derivatives-citic-securities-international-company-limited/57626799": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/junior-quant-equity-derivatives-citic-securities-international-company-limited/57626816": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/assistant-accountant/57625751": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57625731": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57626173": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57625113": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57625625": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.s1jobs.com/job/accountant-xero-127819426": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/financial-controller-127819420": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/assistant-accountant-127819414": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
