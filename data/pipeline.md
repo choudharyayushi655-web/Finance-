@@ -2016,4 +2016,42 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-fig-at-liberty-bridge-partners-4497028999 | Liberty Bridge Partners | Investment Banking Analyst - FIG | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-analyst-at-sharp-consultancy-4496707169 | Sharp Consultancy | Mergers and Acquisitions Analyst | Manchester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 
+- [ ] https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002 | Rothesay (Graduates) | 2027 Graduate Programme - Quantitative Credit Risk Trader | London | posted: 2026-12-02
+- [ ] https://jobs.smartrecruiters.com/InformaGroupPlc/744000164797829-vat-accountant | Informa | VAT Accountant | Colchester, England, United Kingdom
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547 | Zebra Technologies | Financial Analyst II (FP&A & Commercial Finance) | Bourne End, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lhh-4495189733 | LHH | Financial Planning Analyst | Stoke-On-Trent, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-rebates-channel-finance-at-zebra-technologies-4495402548 | Zebra Technologies | Financial Analyst (Rebates & Channel Finance) | Bourne End, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-atari-4497670195 | Atari | FP&A Analyst | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-investigo-4497632404 | Investigo | Finance Business Partner | Northamptonshire, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-commercial-banking-2lod-at-healy-hunt-4497660728 | Healy Hunt | Credit Analyst, Commercial banking (2LOD) | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-hsbc-4497644334 | HSBC | Analyst, Utilities and Renewbles - Equity Research | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-cloud-capital-4496649535 | Cloud Capital | Investment Associate | Greater London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/aim-research-analyst-at-quilter-cheviot-4487011380 | Quilter Cheviot | AIM Research Analyst | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-fintech-coverage-global-investment-bank-central-london-at-greenwich-partners-4497678273 | Greenwich Partners | Equity Research Associate, FinTech coverage, Global Investment Bank - Central London | Greater London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/experienced-analyst-portfolio-valuations-at-lincoln-international-4497291075 | Lincoln International | Experienced Analyst, Portfolio Valuations | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-oil-gas-at-hays-4495176252 | Hays | Corporate Finance (Oil & Gas) | City Of London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-fund-finance-accountant-at-camden-recruitment-partners-4497666374 | Camden Recruitment Partners | Investment Fund Finance Accountant | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-accountant-at-equifind-4497642027 | Equifind | Portfolio Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-93-mgmt-4497624631 | 93 MGMT | Operations Associate | Private Credit | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lhh-4495183213 | LHH | Management Accountant | Royal Sutton Coldfield, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-speedy-hire-4495170727 | Speedy Hire | Management Accountant | St Helens, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-distinct-b-corp-4497614979 | Distinct | B Corp | Assistant Management Accountant | Leeds, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-group-energy-people-costs-at-morrisons-4495188573 | Morrisons | Accountant - Group Energy & People Costs | Bradford, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-perigus-energy-4496691152 | Perigus Energy | Commercial Analyst | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-network-plus-4497647160 | Network Plus | Finance Graduate | Worsley, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-analyst/57640888 | Tate Milton Keynes | Financial Analyst | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57640345 | Agility | Commercial Finance Analyst | Salford, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57641856 | We Do Group | Finance Analyst | Woking, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57642456 | Wade Macdonald | Commercial Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-business-partner/57642283 | Accountable Recruitment | Commercial Finance Business Partner | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/corporate-finance-oil-gas/57639743 | Hays Specialist Recruitment Limited | Corporate Finance (Oil & Gas) | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-accountant/57640628 | Equifind Group | Portfolio Accountant | Glasgow, Lanarkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/international-financial-accountant/57640934 | The Search Core | International Financial Accountant | Bracknell, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/project-accountant/57640687 | Reed | Project Accountant | Swindon, Wiltshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-accountant/57642557 | Halliday Marx | Group Accountant | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127828711 | Morgan Hunt Group Limited | Quantity Surveyor | City of Edinburgh, Scotland | posted: 2026-12-02 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127828629 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/business-risk-analyst-operational/ | via ScotJobsNet | Business Risk Analyst (Operational) | Aberdeenshire, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/reporting-accountant/ | via ScotJobsNet | Reporting Accountant | Glasgow, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
+
 ## Processed

@@ -447,6 +447,11 @@
    "register_name": "AstraZeneca UK Limited",
    "match": "alias"
   },
+  "Atari": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Atkinson Moss": {
    "licensed": false,
    "register_name": null,
@@ -977,6 +982,11 @@
    "register_name": "Cambridgeshire & Peterborough NHS Foundation Trust",
    "match": "exact"
   },
+  "Camden Recruitment Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Cameron Kennedy": {
    "licensed": true,
    "register_name": "CKR CONSULTANTS LTD T/A CAMERON KENNEDY",
@@ -1191,6 +1201,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Cloud Capital": {
+   "licensed": true,
+   "register_name": "Cloud Capital LLP",
+   "match": "exact"
   },
   "Cobalt": {
    "licensed": true,
@@ -2122,6 +2137,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Healy Hunt": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Heap & Co": {
    "licensed": false,
    "register_name": null,
@@ -2591,6 +2611,11 @@
    "licensed": true,
    "register_name": "LGPS Central Limited",
    "match": "exact"
+  },
+  "LHH": {
+   "licensed": true,
+   "register_name": "LHH Investments Ltd",
+   "match": "prefix"
   },
   "LHH Recruitment Solutions": {
    "licensed": true,
@@ -3147,6 +3172,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Morgan Hunt Group Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Morgan Hunt Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -3235,6 +3265,11 @@
   "Natixis Investment Managers": {
    "licensed": true,
    "register_name": "Natixis Investment Managers UK LImited",
+   "match": "exact"
+  },
+  "Network Plus": {
+   "licensed": true,
+   "register_name": "Network Plus Ltd",
    "match": "exact"
   },
   "Network Rail": {
@@ -3777,6 +3812,11 @@
    "register_name": "Quilter Business Services Ltd",
    "match": "alias"
   },
+  "Quilter Cheviot": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "RBC": {
    "licensed": true,
    "register_name": "RBC Group",
@@ -4267,6 +4307,11 @@
    "register_name": "Spectrum Brands (UK) Limited",
    "match": "exact"
   },
+  "Speedy Hire": {
+   "licensed": true,
+   "register_name": "Speedy Hire PLC",
+   "match": "exact"
+  },
   "Spencer Clarke Group": {
    "licensed": false,
    "register_name": null,
@@ -4512,6 +4557,11 @@
    "register_name": "Tarmac Trading Limited",
    "match": "exact"
   },
+  "Tate Milton Keynes": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Telent Technology Services Ltd": {
    "licensed": true,
    "register_name": "Telent Technology Services Limited",
@@ -4598,6 +4648,11 @@
    "match": "prefix"
   },
   "The Scottish National Investment Bank": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "The Search Core": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5076,6 +5131,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Zebra Technologies": {
+   "licensed": true,
+   "register_name": "Zebra Technologies Europe Limited",
+   "match": "exact"
   },
   "Zego": {
    "licensed": false,

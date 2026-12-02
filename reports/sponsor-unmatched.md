@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1034 firms checked, 513 matched, 521 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1046 firms checked, 518 matched, 528 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (521)
+## Not found (528)
 
 - 93 MGMT
 - AAA Global
@@ -59,6 +59,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ashe Consulting
 - Aster Group
 - Aster Group UK
+- Atari
 - Atkinson Moss
 - Atlassian Williams F1 Team
 - Atom Bank
@@ -112,6 +113,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - COREcruitment Ltd
 - CVC Marathon
 - Calastone
+- Camden Recruitment Partners
 - Camino Search
 - Candidate Source - TEAM
 - Capital Outsourcing Group Ltd
@@ -235,6 +237,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hawke Search
 - Hays Specialist Recruitment Limited
 - Headstar
+- Healy Hunt
 - Heap & Co
 - Heap & Co - Accountancy & Finance Recruitment Specialists
 - HelloFresh
@@ -337,6 +340,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Monmouthshire Building Society
 - Montpellier Resourcing
 - Moore Walker Partners
+- Morgan Hunt Group Limited
 - Morgan Hunt Recruitment
 - Morgan Law
 - Motorway
@@ -389,6 +393,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Qh4 Consulting
 - Quanex
 - Quantum Search Group
+- Quilter Cheviot
 - RG Consultancy Ltd
 - RJC Group
 - Radley Green
@@ -462,6 +467,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Talentedge
 - Talk Staff
 - Tandem Search
+- Tate Milton Keynes
 - Tether.io
 - The Automobile Association
 - The Global Institute for Health and Human Rights
@@ -469,6 +475,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Newt in Somerset
 - The Niche Partnership
 - The Scottish National Investment Bank
+- The Search Core
 - ThinkMarkets
 - Thrive Childcare and Education
 - Thunes
@@ -528,7 +535,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (70)
+## Matched automatically by close name; worth a glance (71)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -561,6 +568,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Janus Henderson → JANUS HENDERSON ADMINISTRATION UK LIMITED (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
 - Kroo → Kroo Bank Ltd (prefix)
+- LHH → LHH Investments Ltd (prefix)
 - Ledger → Ledger Technologies UK LTD (prefix)
 - Lightfoot → Lightfoot Advisors (prefix)
 - MediaKind → MediaKind Systems UK Limited (prefix)
