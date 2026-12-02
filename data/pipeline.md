@@ -2054,4 +2054,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/business-risk-analyst-operational/ | via ScotJobsNet | Business Risk Analyst (Operational) | Aberdeenshire, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/reporting-accountant/ | via ScotJobsNet | Reporting Accountant | Glasgow, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
 
+- [ ] https://marex.breezy.hr/p/d634d8cbc70f01-product-control-analyst-marex-solutions-12-month-ftc | Marex | Product Control Analyst: Marex Solutions (12 month FTC) | London, GB, United Kingdom | posted: 2026-12-02
+- [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127828913 | CONTRACT SCOTLAND LIMITED | Managing Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-02 | note: via S1Jobs
+
 ## Processed
