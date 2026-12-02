@@ -2013,5 +2013,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/assistant-management-accountant-127821330 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/financial-accountant-127821318 | S1Jobs | Financial Accountant | Scotland | note: via S1Jobs
 - [ ] https://scotjobsnet.co.uk/job/snr-finance-analyst-2/ | via ScotJobsNet | Snr Finance Analyst | Aberdeenshire, Scotland | posted: 2026-12-01 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-fig-at-liberty-bridge-partners-4497028999 | Liberty Bridge Partners | Investment Banking Analyst - FIG | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-analyst-at-sharp-consultancy-4496707169 | Sharp Consultancy | Mergers and Acquisitions Analyst | Manchester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed

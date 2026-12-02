@@ -2672,6 +2672,11 @@
    "register_name": "Liberis Ltd",
    "match": "alias"
   },
+  "Liberty Bridge Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lightfoot": {
    "licensed": true,
    "register_name": "Lightfoot Advisors",
