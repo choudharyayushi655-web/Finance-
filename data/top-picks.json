@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:03:04.567Z",
+ "generated_at": "2026-12-03T21:58:58.960Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 208,
+   "matching": 212,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 100,
+   "matching": 101,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 27,
+   "matching": 28,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -233,11 +233,11 @@
      "sponsor": true
     },
     {
-     "title": "Assistant Fund Accountant",
-     "company": "Langham Hall",
+     "title": "Private Credit Fund Accountant - Hedge Fund",
+     "company": "Black Swan Group",
      "location": "London Area, United Kingdom",
-     "posted": "2026-11-24",
-     "url": "https://www.linkedin.com/jobs/view/assistant-fund-accountant-at-langham-hall-4493007443",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008",
      "score": 18,
      "why": [
       "Fund Accountant"
@@ -2843,11 +2843,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/asset-management-%E2%80%93-investment-operations-middle-office-fund-administration-fund-accounting-associate-%E2%80%93-12-month-ftc-cash-equities-private-equity-strong-possibility-to-permanent-at-martis-search-4482484116": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 36
-  },
   "https://www.linkedin.com/jobs/view/portfolio-accountant-at-carter-jonas-4477094233": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4663,11 +4658,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/financial-advisory-graduate-programme-at-targetjobs-uk-4492802186": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57598009": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5578,11 +5568,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-pertemps-network-group-4493020989": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/2027-graduate-talent-program-global-banking-dcm-london-at-ubs-4494183116": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -6087,11 +6072,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-infrassocs-4495286010": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/m-a-associate-at-sixth-street-4495031567": {
    "id": "investment",
@@ -7537,6 +7517,41 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Financial-Analyst_JR016788": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Finance-Business-Partner---6-month-FTC_R1211": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/junior-finance-analyst-at-bauer-media-group-4495407662": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/m-a-associate-tmt-at-robertson-wright-4498234734": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fund-accounting-specialist-at-deutsche-asset-management-4498156085": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 9
   }
  }
 }

@@ -2088,4 +2088,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/client-accountant-retail/57648050 | Finspire Talent Limited | Client Accountant - Retail | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57644677 | Gifford and Partners | Management Accountant | Leeds, West Yorkshire | posted: 2026-12-02 | note: via Reed
 
+- [ ] https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Financial-Analyst_JR016788 | Rothschild & Co | Financial Analyst | London | posted: 2026-12-03
+- [ ] https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Finance-Business-Partner---6-month-FTC_R1211 | Aztec Group | Finance Business Partner - 6 month FTC | Southampton · London · St Helier | posted: 2026-12-01
+- [ ] https://www.linkedin.com/jobs/view/junior-finance-analyst-at-bauer-media-group-4495407662 | Bauer Media Group | Junior Finance Analyst | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413 | targetjobs UK | Graduate Risk & Assurance Analyst (AI & Digital Controls), IT & Digital, Warwick | Warwick, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-associate-tmt-at-robertson-wright-4498234734 | Robertson Wright | M&A Associate - TMT | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008 | Black Swan Group | Private Credit Fund Accountant - Hedge Fund | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-specialist-at-deutsche-asset-management-4498156085 | Deutsche Asset Management | Fund Accounting Specialist | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+
 ## Processed

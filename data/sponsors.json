@@ -667,6 +667,11 @@
    "register_name": "Bath and North East Somerset Council",
    "match": "exact"
   },
+  "Bauer Media Group": {
+   "licensed": true,
+   "register_name": "Bauer Media Outdoor International Limited",
+   "match": "prefix"
+  },
   "Beamery": {
    "licensed": true,
    "register_name": "Beamery Ltd",
