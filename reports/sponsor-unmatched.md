@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1046 firms checked, 518 matched, 528 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1057 firms checked, 520 matched, 537 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (528)
+## Not found (537)
 
 - 93 MGMT
 - AAA Global
@@ -145,6 +145,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Consula Group LTD
 - Consumer Additions and Consumer Exec
 - Cooper Parry Finance Recruitment
+- Copello Global
 - Core3
 - Cornell Search
 - Corriculo Ltd
@@ -190,6 +191,8 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Financial Divisions
 - Financial Technology Partners / FT Partners
 - Finatal
+- Finspire Talent Limited
+- Fitch Solutions
 - Fletcher George Recruitment Ltd
 - Flex
 - Fleximize
@@ -200,6 +203,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Frontier Agriculture
 - FryerMiles
 - Futures
+- G's Group
 - G-Research
 - GH Resourcing limited
 - GIC
@@ -210,6 +214,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Gen II Fund Services
 - Get Recruited
 - Gibson Recruitment Limited
+- Gifford and Partners
 - Gleeson Recruitment Group
 - Global Accounting Network
 - Goodlord
@@ -374,6 +379,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Paddle (alias not on current register (paddle com market limited))
 - Palatine Talent
 - Paragon Alpha - Hedge Fund Talent Business
+- Parkside Recruitment
 - Pave Bank
 - Pavilion Recruitment Solutions
 - Payhawk
@@ -416,6 +422,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Rutherford Briant
 - Rutherford Cross
 - S1Jobs
+- SCG Connected
 - SD Business Management
 - SENSIBAL RECRUITMENT LTD
 - SF Partners
@@ -429,6 +436,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Samworth Brothers
 - Sanctuary Graduates & Apprentices
 - Satispay
+- Scanlans Property Management
 - Scottish public sector
 - Scout Global
 - Seccl
@@ -468,6 +476,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Talk Staff
 - Tandem Search
 - Tate Milton Keynes
+- Tate Recruitment
 - Tether.io
 - The Automobile Association
 - The Global Institute for Health and Human Rights
@@ -535,7 +544,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (71)
+## Matched automatically by close name; worth a glance (72)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -557,6 +566,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - EQT Group → EQT Partners Limited (prefix)
 - Element Materials Technology → ELEMENT MATERIALS TECHNOLOGY SHARED SERVICES LIMITED (prefix)
 - Form3 → Form3 Technology Limited (prefix)
+- GP Bullhound → GP Bullhound Corporate Finance Ltd (prefix)
 - Griffin → Griffin Bank Ltd (prefix)
 - Harmonic Finance™ → Harmonic Finance & Operations (prefix)
 - Heitman → Heitman Financial UK LLC (prefix)

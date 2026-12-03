@@ -1302,6 +1302,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Copello Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Core3": {
    "licensed": false,
    "register_name": null,
@@ -1702,10 +1707,20 @@
    "register_name": null,
    "match": "none"
   },
+  "Finspire Talent Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Fitch Ratings": {
    "licensed": true,
    "register_name": "Fitch Ratings Limited",
    "match": "exact"
+  },
+  "Fitch Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Flagstone": {
    "licensed": true,
@@ -1812,6 +1827,11 @@
    "register_name": null,
    "match": "none"
   },
+  "G's Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "G-Research": {
    "licensed": false,
    "register_name": null,
@@ -1831,6 +1851,11 @@
    "licensed": true,
    "register_name": "GKN Aerospace Services",
    "match": "exact"
+  },
+  "GP Bullhound": {
+   "licensed": true,
+   "register_name": "GP Bullhound Corporate Finance Ltd",
+   "match": "prefix"
   },
   "GP Fund Solutions": {
    "licensed": false,
@@ -1888,6 +1913,11 @@
    "match": "exact"
   },
   "Gibson Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Gifford and Partners": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3092,6 +3122,11 @@
    "register_name": "Mizuho Bank, Ltd.",
    "match": "alias"
   },
+  "Modaxo": {
+   "licensed": true,
+   "register_name": "Modaxo Group UK Limited",
+   "match": "exact"
+  },
   "Modulr": {
    "licensed": true,
    "register_name": "Modulr Finance",
@@ -3552,6 +3587,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Parkside Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Partners Group": {
    "licensed": true,
    "register_name": "Partners Group (UK) Ltd.",
@@ -4007,6 +4047,11 @@
    "register_name": null,
    "match": "none"
   },
+  "SCG Connected": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "SD Business Management": {
    "licensed": false,
    "register_name": null,
@@ -4136,6 +4181,11 @@
    "licensed": true,
    "register_name": "Scania (Great Britain) Limited",
    "match": "exact"
+  },
+  "Scanlans Property Management": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Schroders": {
    "licensed": true,
@@ -4558,6 +4608,11 @@
    "match": "exact"
   },
   "Tate Milton Keynes": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Tate Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"

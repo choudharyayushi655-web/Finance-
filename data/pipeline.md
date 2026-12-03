@@ -2057,4 +2057,35 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://marex.breezy.hr/p/d634d8cbc70f01-product-control-analyst-marex-solutions-12-month-ftc | Marex | Product Control Analyst: Marex Solutions (12 month FTC) | London, GB, United Kingdom | posted: 2026-12-02
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127828913 | CONTRACT SCOTLAND LIMITED | Managing Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-02 | note: via S1Jobs
 
+- [ ] https://careers.moodys.com/en/job/london/credit-est-operations-specialist-ii/49841/104123918144 | Moody's | Credit Est Operations Specialist II | London, England
+- [ ] https://careers.nomura.com/Nomura/job/London-Quantitative-Structurer-Platform-&-AI-Lond-EC4R-3AB/1375202900/ | Nomura | Quantitative Structurer - Platform & AI | London
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-scg-connected-4498135781 | SCG Connected | Financial Analyst | Dummer, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-ivee-4495474924 | ivee | FP&A Analyst | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-allianz-uk-4498156440 | Allianz UK | Financial Analyst | Bournemouth, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-modaxo-4496965380 | Modaxo | FP&A Analyst | Chippenham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-elevation-recruitment-group-4495703953 | Elevation Recruitment Group | Finance Business Partner | Leeds, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-tate-recruitment-4496980299 | Tate Recruitment | Finance Business Partner | Northampton, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-debt-analyst-at-nuveen-a-tiaa-company-4497305629 | Nuveen, a TIAA company | Real Estate Debt Analyst | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-glasgow-at-fitch-solutions-4489005926 | Fitch Solutions | Financial Analyst - Glasgow | Glasgow, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-agora-talent-4495708510 | Agora Talent | Investment Analyst | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuations-analyst-boutique-investment-bank-4497313016 | Boutique investment bank | Valuations - Analyst - boutique investment bank | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/global-equity-research-analyst-at-undisclosed-4486506467 | Undisclosed | Global Equity Research Analyst | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-equities-hedge-fund-at-octavius-finance-4497192631 | Octavius Finance | Quantitative Researcher | Systematic Equities | Hedge Fund | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-1-consumer-products-services-at-william-blair-4495441317 | William Blair | Investment Banking Analyst 1, Consumer Products & Services | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-london-at-gp-bullhound-4495484885 | GP Bullhound | Investment Banking Analyst - London | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-copello-global-4495468626 | Copello Global | Management Accountant | Fareham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-management-accountant-at-gleeson-recruitment-group-4497308321 | Gleeson Recruitment Group | Commercial Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-diversejobsmatter-4498161161 | DiverseJobsMatter | Management Accountant | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-g-s-group-4495705635 | G's Group | Management Accountant | Soham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-venture-recruitment-partners-4498137292 | Venture Recruitment Partners | Assistant Management Accountant | Winchester, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-acca-careers-4498151499 | ACCA Careers | Cost Accountant | Cheshire East, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-parkside-recruitment-4498158851 | Parkside Recruitment | Treasury Assistant | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-planning-analyst/57646267 | Vitae Financial Recruitment Limited | Financial Planning Analyst | Luton, Bedfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57647307 | Cobb & Jones Recruitment Limited | FP&A Analyst | Gillingham, Kent, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract/57645580 | Marks Sattin | eFront Expert- Private Markets Funds (Contract) | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/quant-analyst/57648001 | Adecco | Quant Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/client-accountant/57646675 | Scanlans Property Management | Client Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/client-accountant-retail/57648050 | Finspire Talent Limited | Client Accountant - Retail | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57644677 | Gifford and Partners | Management Accountant | Leeds, West Yorkshire | posted: 2026-12-02 | note: via Reed
+
 ## Processed
