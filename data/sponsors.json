@@ -127,6 +127,11 @@
    "register_name": "Abbvie Limited",
    "match": "exact"
   },
+  "Abercrombie & Fitch Co.": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Aberdeen": {
    "licensed": true,
    "register_name": "Aberdeen Group Plc",
@@ -486,6 +491,11 @@
    "licensed": true,
    "register_name": "Autotrader Limited",
    "match": "exact"
+  },
+  "Aviary Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Aviva": {
    "licensed": true,
@@ -1762,6 +1772,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Flint Bishop": {
+   "licensed": true,
+   "register_name": "Flint Bishop Limited",
+   "match": "exact"
+  },
   "Flock": {
    "licensed": true,
    "register_name": "Flock Limited",
@@ -1786,6 +1801,11 @@
    "licensed": true,
    "register_name": "Form3 Technology Limited",
    "match": "prefix"
+  },
+  "Four Squared": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Fox's Burton's Companies (FBC) UK": {
    "licensed": true,

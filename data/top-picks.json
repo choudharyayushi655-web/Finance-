@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:03:53.580Z",
+ "generated_at": "2026-12-04T11:26:19.874Z",
  "order": [
   "finance",
   "credit",
@@ -4259,11 +4259,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 23
   },
-  "https://jobs.ashbyhq.com/smarkets/a6739603-2085-4059-b3e9-f828db2e9a64": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-phmg-4491615747": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7564,11 +7559,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-sefe-marketing-trading-ltd-4495789631": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/analyst-valuations-asset-backed-finance-4497196703": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -7603,6 +7593,31 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Paris--France/Prime-Finance-Trader_261014557": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-flint-bishop-4498524333": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-emea-a-f-co-at-abercrombie-fitch-co-4495787961": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/real-estate-fund-accountant-financial-analyst-or-associate-at-aviary-consulting-4498508767": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 23
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57645949": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

@@ -2111,4 +2111,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/statutory-accountant-part-qualified-127836115 | S1Jobs | Statutory Accountant Part Qualified | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/housing-debt-advisor-for-prevention-support-127835765 | S1Jobs | Housing Debt Advisor For Prevention Support | Scotland | note: via S1Jobs
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Paris--France/Prime-Finance-Trader_261014557 | Citi | Prime Finance Trader | Paris France · London United Kingdom | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-flint-bishop-4498524333 | Flint Bishop | FP&A Analyst | Derby, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-emea-a-f-co-at-abercrombie-fitch-co-4495787961 | Abercrombie & Fitch Co. | Financial Analyst EMEA - A&F Co. | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-fund-accountant-financial-analyst-or-associate-at-aviary-consulting-4498508767 | Aviary Consulting | Real Estate Fund Accountant / Financial Analyst or Associate | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57645949 | Four Squared | Management Accountant | Birmingham, West Midlands (County) | posted: 2026-12-03 | note: via Reed
+
 ## Processed
