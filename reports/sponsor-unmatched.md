@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1058 firms checked, 521 matched, 537 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1066 firms checked, 524 matched, 542 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (537)
+## Not found (542)
 
 - 93 MGMT
 - AAA Global
@@ -27,6 +27,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Accountable Recruitment
 - Accountable Recruitment Limited
 - Accountancy Action
+- Accountancy Action - A Factotum Company
 - Addington Ball Recruitment Ltd
 - Adyen
 - Agility
@@ -86,6 +87,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Blood Cancer UK
 - Bloom Money
 - Blue Arrow Ltd. Edinburgh
+- Boeing
 - Boutique investment bank
 - BrewDog
 - Brewer Morris
@@ -261,6 +263,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ISS Facility Services UK
 - IVC Evidensia
 - In2 Consult
+- Infinite Talent
 - Infrassocs
 - Insight Recruitment Solutions Limited
 - Insite Energy
@@ -377,6 +380,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - PHMG
 - PRATAP PARTNERSHIP LTD
 - Paddle (alias not on current register (paddle com market limited))
+- Page Group
 - Palatine Talent
 - Paragon Alpha - Hedge Fund Talent Business
 - Parkside Recruitment
@@ -524,6 +528,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Warner Recruitment Limited
 - Watson-Marlow Fluid Technology Solutions
 - Wesco
+- West of England Mayoral Combined Authority
 - Westminster Commercial Finance
 - Wilkinson and Associates
 - WorldQuant

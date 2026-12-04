@@ -157,6 +157,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Accountancy Action - A Factotum Company": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Accu": {
    "licensed": true,
    "register_name": "Accu Limited",
@@ -782,6 +787,11 @@
    "register_name": "BlueCrest Capital Management (UK) LLP",
    "match": "prefix"
   },
+  "Boeing": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Boots UK": {
    "licensed": true,
    "register_name": "The Boots Group Services Limited",
@@ -1321,6 +1331,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Corona Energy": {
+   "licensed": true,
+   "register_name": "Corona Energy Limited",
+   "match": "exact"
   },
   "Corriculo Ltd": {
    "licensed": false,
@@ -2372,6 +2387,11 @@
    "register_name": "Inchcape Management (Services) Limited",
    "match": "prefix"
   },
+  "Infinite Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Informa": {
    "licensed": true,
    "register_name": "Informa UK Limited",
@@ -2736,6 +2756,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "LifeScan": {
+   "licensed": true,
+   "register_name": "Lifescan U.K. Limited",
+   "match": "exact"
   },
   "Lightfoot": {
    "licensed": true,
@@ -3571,6 +3596,11 @@
    "licensed": false,
    "register_name": null,
    "match": "alias not on current register (paddle com market limited)"
+  },
+  "Page Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Palatine Talent": {
    "licensed": false,
@@ -5092,6 +5122,11 @@
    "register_name": null,
    "match": "none"
   },
+  "West of England Mayoral Combined Authority": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Westminster Commercial Finance": {
    "licensed": false,
    "register_name": null,
@@ -5135,6 +5170,11 @@
   "Wolseley Group": {
    "licensed": true,
    "register_name": "WOLSELEY UK LIMITED",
+   "match": "exact"
+  },
+  "Work.Life": {
+   "licensed": true,
+   "register_name": "Work.Life Holdings Limited",
    "match": "exact"
   },
   "WorldQuant": {

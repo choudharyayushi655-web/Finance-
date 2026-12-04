@@ -2095,5 +2095,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/m-a-associate-tmt-at-robertson-wright-4498234734 | Robertson Wright | M&A Associate - TMT | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008 | Black Swan Group | Private Credit Fund Accountant - Hedge Fund | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accounting-specialist-at-deutsche-asset-management-4498156085 | Deutsche Asset Management | Fund Accounting Specialist | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-west-of-england-mayoral-combined-authority-4498272147 | West of England Mayoral Combined Authority | Finance Analyst | Bristol, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/manufacturing-fp-a-analyst-at-lifescan-4498231558 | LifeScan | Manufacturing FP&A Analyst | Inverness, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-boeing-4495765989 | Boeing | Finance Analyst | Bristol, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fund-accountant-at-accountancy-action-a-factotum-company-4498514332 | Accountancy Action - A Factotum Company | Associate Fund Accountant | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-management-accountant-at-infinite-talent-4497308321 | Infinite Talent | Commercial Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-corona-energy-4498189404 | Corona Energy | Management Accountant | Watford, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-work-life-4498166757 | Work.Life | Management Accountant | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-sefe-marketing-trading-ltd-4495789631 | SEFE Marketing & Trading Ltd | Graduate - Finance (m/f/d) | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-valuations-asset-backed-finance-4497196703 | Boutique investment bank | Analyst, Valuations - Asset-Backed Finance | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountancy-graduate-edinburgh-september-2027-at-targetjobs-uk-4497167508 | targetjobs UK | Accountancy Graduate, Edinburgh, September 2027 | Edinburgh, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/valuations-analyst-corporate-finance-global-bank-goodman-masson/57648736 | eFinancialCareers | Valuations Analyst - Corporate Finance, global bank - Goodman Masson | London | posted: 2026-12-03 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57647515 | Page Group | Management Accountant | Oxford, Oxfordshire | posted: 2026-12-03 | note: via Reed
+- [ ] https://www.s1jobs.com/job/pricing-analyst-127836269 | S1Jobs | Pricing Analyst | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/statutory-accountant-part-qualified-127836115 | S1Jobs | Statutory Accountant Part Qualified | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/housing-debt-advisor-for-prevention-support-127835765 | S1Jobs | Housing Debt Advisor For Prevention Support | Scotland | note: via S1Jobs
 
 ## Processed
