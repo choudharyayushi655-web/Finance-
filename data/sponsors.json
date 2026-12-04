@@ -1572,6 +1572,11 @@
    "register_name": "EQT Partners Limited",
    "match": "prefix"
   },
+  "EQUANS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "EY": {
    "licensed": true,
    "register_name": "Ernst & Young",
@@ -2226,6 +2231,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Haven": {
+   "licensed": true,
+   "register_name": "Haven (PNH) Limited - The",
+   "match": "exact"
   },
   "Hawke Search": {
    "licensed": false,
@@ -2912,6 +2922,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Lusona Consultancy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "M&G": {
    "licensed": true,
    "register_name": "M & G PlC",
@@ -3081,6 +3096,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Marshalls plc": {
+   "licensed": true,
+   "register_name": "Marshalls Plc",
+   "match": "exact"
   },
   "Marshmallow": {
    "licensed": true,
@@ -5351,6 +5371,11 @@
    "licensed": true,
    "register_name": "Zopa Bank Limited",
    "match": "alias"
+  },
+  "Zygo People": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "abrdn": {
    "licensed": false,

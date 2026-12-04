@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:17:25.114Z",
+ "generated_at": "2026-12-04T20:02:26.440Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 209,
+   "matching": 215,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 92,
+   "matching": 94,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -2453,11 +2453,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-finatal-4489954639": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/investment-banking-emea-real-estate-analyst-associate-london-at-jpmorganchase-4480569191": {
    "id": "investment",
@@ -5049,11 +5044,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/global-equity-research-analyst-tmt-sector-at-annonymous-4486767960": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 25
-  },
   "https://www.linkedin.com/jobs/view/european-real-estate-research-analyst-at-ubs-4493759656": {
    "id": "equity",
    "cv": "Equity CV",
@@ -6724,20 +6714,10 @@
    "cv": "Equity CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/equity-research-associate-listed-online-internet-coverage-global-at-greenwich-partners-4496317889": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/fig-m-a-associate-at-alvarez-marsal-4496347253": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/research-analyst-with-private-equity-experience-london-based-candidates-at-amakor-capital-4496346167": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 21
   },
   "https://www.linkedin.com/jobs/view/associate-consumer-health-m-a-at-eaton-recruitment-4494541422": {
    "id": "investment",
@@ -7743,6 +7723,66 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 4
+  },
+  "https://centrica.wd3.myworkdayjobs.com/centrica/job/Reading/Treasury-Accountant---12-month-FTC_R0089765": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://centrica.wd3.myworkdayjobs.com/centrica/job/Dublin/Associate-Credit---Collections-Analyst--maternity-cover-_R0091093": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
+  },
+  "https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Financial-Controller_UMG-28169": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Client---Citi-Institutional-Credit-Management--Full-Time-Analyst--London--UK-2027_261014346": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Markets-Treasury---Fixed-Income-Finance-Quant_261013980": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/aladdin-risk-analyst-at-zygo-people-4498800129": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-lusona-consultancy-4496109186": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-haven-4496142002": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-marshalls-plc-4496122108": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-frasers-group-4497330677": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-equans-4495782077": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127844470": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

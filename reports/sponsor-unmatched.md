@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1084 firms checked, 529 matched, 555 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1089 firms checked, 531 matched, 558 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (555)
+## Not found (558)
 
 - 93 MGMT
 - AAA Global
@@ -179,6 +179,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Dŵr Cymru Welsh Water
 - EA First
 - EFG Private Banking
+- EQUANS
 - Eaton Recruitment
 - Eaton Syalon Ltd
 - Echo
@@ -320,6 +321,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lorien
 - Lottie
 - Lucy Developments
+- Lusona Consultancy
 - MAGMAS
 - MBD Ventures
 - MDM Resourcing
@@ -552,6 +554,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Zaz Ventures
 - Zego
 - Zenobē
+- Zygo People
 - abrdn
 - deverellsmith
 - hireful.

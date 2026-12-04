@@ -2146,4 +2146,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127841681 | HAYS | Quantity Surveyor | City of Edinburgh, Scotland | posted: 2026-12-04 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/asset-management-surveyor-ern06695-127842420 | S1Jobs | Asset Management Surveyor Ern06695 | Scotland | note: via S1Jobs
 
+- [ ] https://centrica.wd3.myworkdayjobs.com/centrica/job/Reading/Treasury-Accountant---12-month-FTC_R0089765 | Centrica | Treasury Accountant – 12-month FTC | Reading · Flexible | posted: 2026-12-03
+- [ ] https://centrica.wd3.myworkdayjobs.com/centrica/job/Dublin/Associate-Credit---Collections-Analyst--maternity-cover-_R0091093 | Centrica | Associate Credit & Collections Analyst (maternity cover) | Dublin · IE - Dublin - Warrington Plc | posted: 2026-12-03
+- [ ] https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Financial-Controller_UMG-28169 | Universal Music UK | Financial Controller | Kings Cross, London | posted: 2026-12-04
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Client---Citi-Institutional-Credit-Management--Full-Time-Analyst--London--UK-2027_261014346 | Citi | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 | London United Kingdom | posted: 2026-12-04
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Markets-Treasury---Fixed-Income-Finance-Quant_261013980 | Citi | Markets Treasury & Fixed Income Finance Quant | London United Kingdom | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/aladdin-risk-analyst-at-zygo-people-4498800129 | Zygo People | Aladdin Risk Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lusona-consultancy-4496109186 | Lusona Consultancy | Management Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-haven-4496142002 | Haven | Management Accountant | Hemel Hempstead, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-marshalls-plc-4496122108 | Marshalls plc | Management Accountant | Elland, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-frasers-group-4497330677 | Frasers Group | Assistant Management Accountant | Shirebrook, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-equans-4495782077 | EQUANS | Management Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127844470 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed
