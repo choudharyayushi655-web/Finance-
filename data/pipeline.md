@@ -2117,4 +2117,33 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/real-estate-fund-accountant-financial-analyst-or-associate-at-aviary-consulting-4498508767 | Aviary Consulting | Real Estate Fund Accountant / Financial Analyst or Associate | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57645949 | Four Squared | Management Accountant | Birmingham, West Midlands (County) | posted: 2026-12-03 | note: via Reed
 
+- [ ] https://rbs.wd3.myworkdayjobs.com/rbs/job/Brighton-3-Neptune-Square/Financial-Planning-Specialist_R-00288988-2 | NatWest Group | Financial Planning Specialist | Brighton, 3 Neptune Square | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7 | ClearBank | Financial Control, Associate Accountant - 12 Month FTC | London Office - Hybrid · London - Hybrid · United Kingdom | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/ds-coe-finance-analyst-at-pfizer-4498525398 | Pfizer | DS CoE Finance Analyst | Tadworth, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-hitachi-rail-4496114168 | Hitachi Rail | FP&A Analyst | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-global-travel-retail-at-william-grant-sons-4497544637 | William Grant & Sons | Commercial Finance Analyst - Global Travel Retail | Richmond Upon Thames, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-credit-analyst-octane-capital-at-aldermore-bank-4496126902 | Aldermore Bank | Graduate Credit Analyst - Octane Capital | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-bolton-associates-4496105223 | Bolton Associates | Risk Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-equities-at-imc-trading-4320373474 | IMC Trading | Quantitative Researcher - Equities | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-thames-valley-september-2027-at-targetjobs-uk-4497516679 | targetjobs UK | Valuations Analyst (Graduate Scheme) ACA - Thames Valley - September 2027 | Maidenhead, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-early-stage-investments-venture-capital-private-family-office-big-four-corporate-finance-ts-advisors-considered-at-greenwich-partners-4498535466 | Greenwich Partners | Investment Analyst, Early stage investments, Venture Capital/ Private Family Office - Big Four Corporate Finance / TS advisors considered | Greater London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-analyst-aca-graduate-scheme-september-2027-start-at-targetjobs-uk-4497522713 | targetjobs UK | Corporate Finance Analyst ACA (Graduate Scheme)- September 2027 Start | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-found-u-4498520575 | Found-U | FP&A Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-orso-search-4498260461 | Orso Search | Commercial Finance Analyst | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/middle-office-valuations-hedge-fund-at-attribution-search-4498570196 | Attribution Search | Middle Office/Valuations - Hedge Fund | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-accountant-at-just-group-plc-4498533212 | Just Group plc | Investment Accountant | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-%E2%80%93-hedge-fund-asset-management-at-scot-lewis-associates-4498515944 | Scot Lewis Associates | Management Accountant – Hedge Fund / Asset Management | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-investment-management-at-alterna-search-4496115631 | Alterna Search | Accountant - Investment Management | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-reporting-analyst/57651956 | Mitchell Adam | Financial Reporting Analyst | Solihull, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/ds-coe-finance-analyst/57652080 | Appcast Enterprise | DS CoE Finance Analyst | Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57651817 | Page Group | Finance Analyst | Reading, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/supply-chain-finance-analyst/57651855 | Robert Half | Supply Chain Finance Analyst | Milton Keynes, Buckinghamshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/broker-credit-and-political-risk/57651303 | WTW | Broker Credit and Political Risk | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fx-options-quantitative-analyst-python/57651635 | Hays Specialist Recruitment Limited | FX Options Quantitative Analyst - Python | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/trainee-graduate-finance-assistant/57650096 | Hays Specialist Recruitment Limited | Trainee Graduate Finance Assistant | Hull, North Humberside | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-trainee-financial-planner/57650855 | CB3 Associates Ltd | Graduate Trainee Financial Planner | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/financial-controller-127842219 | GLOBAL HIGHLAND LIMITED | Financial Controller | Highland, Scotland | posted: 2026-12-04 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127841681 | HAYS | Quantity Surveyor | City of Edinburgh, Scotland | posted: 2026-12-04 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/asset-management-surveyor-ern06695-127842420 | S1Jobs | Asset Management Surveyor Ern06695 | Scotland | note: via S1Jobs
+
 ## Processed

@@ -272,6 +272,11 @@
    "register_name": "Allica Bank",
    "match": "alias"
   },
+  "Alterna Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Altum Consulting": {
    "licensed": false,
    "register_name": null,
@@ -328,6 +333,11 @@
    "match": "exact"
   },
   "Apollo Global Management, Inc.": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Appcast Enterprise": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -481,6 +491,11 @@
    "licensed": true,
    "register_name": "Atrium Workforce Solutions UK Ltd",
    "match": "exact"
+  },
+  "Attribution Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Auto Trader": {
    "licensed": true,
@@ -802,6 +817,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Bolton Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Boots UK": {
    "licensed": true,
    "register_name": "The Boots Group Services Limited",
@@ -908,6 +928,11 @@
    "match": "none"
   },
   "CAMMACH BRYANT LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "CB3 Associates Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1802,6 +1827,11 @@
    "register_name": "Form3 Technology Limited",
    "match": "prefix"
   },
+  "Found-U": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Four Squared": {
    "licensed": false,
    "register_name": null,
@@ -1891,6 +1921,11 @@
    "licensed": true,
    "register_name": "GKN Aerospace Services",
    "match": "exact"
+  },
+  "GLOBAL HIGHLAND LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "GP Bullhound": {
    "licensed": true,
@@ -2060,6 +2095,11 @@
   "Guggenheim Securities": {
    "licensed": true,
    "register_name": "Guggenheim Securities International Ltd",
+   "match": "exact"
+  },
+  "HAYS": {
+   "licensed": true,
+   "register_name": "Hays PLC",
    "match": "exact"
   },
   "HB Partners Limited": {
@@ -2271,6 +2311,11 @@
    "licensed": true,
    "register_name": "HISCOX UNDERWRITING GROUP SERVICES LIMITED",
    "match": "alias"
+  },
+  "Hitachi Rail": {
+   "licensed": true,
+   "register_name": "Hitachi Rail Limited",
+   "match": "exact"
   },
   "Holland & Barrett": {
    "licensed": true,
@@ -2566,6 +2611,11 @@
    "licensed": true,
    "register_name": "Jump Trading International Limited",
    "match": "alias"
+  },
+  "Just Group plc": {
+   "licensed": true,
+   "register_name": "Just Global UK Ltd",
+   "match": "prefix"
   },
   "KBRA": {
    "licensed": false,
@@ -3552,6 +3602,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Orso Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Otto James Consulting": {
    "licensed": false,
    "register_name": null,
@@ -3746,6 +3801,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Pfizer": {
+   "licensed": true,
+   "register_name": "Pfizer Limited",
+   "match": "exact"
   },
   "Phoenix Group": {
    "licensed": true,
@@ -4246,6 +4306,11 @@
    "licensed": true,
    "register_name": "Schroder Investment Management Limited",
    "match": "alias"
+  },
+  "Scot Lewis Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Scottish public sector": {
    "licensed": false,
@@ -5096,6 +5161,11 @@
    "licensed": true,
    "register_name": "WPP 2005 Limited",
    "match": "alias"
+  },
+  "WTW": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Wade Macdonald": {
    "licensed": false,

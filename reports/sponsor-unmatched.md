@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1070 firms checked, 525 matched, 545 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1084 firms checked, 529 matched, 555 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (545)
+## Not found (555)
 
 - 93 MGMT
 - AAA Global
@@ -41,6 +41,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Alignerr
 - Allianz Commercial
 - Allianz Trade in UK & Ireland
+- Alterna Search
 - Altum Consulting
 - Amakor Capital
 - Ampa - Legal & Professional Services
@@ -49,6 +50,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Annonymous
 - Anonymous Company Profile
 - Apollo Global Management, Inc.
+- Appcast Enterprise
 - Appcastenterprise
 - Arcade Food Halls
 - Aria Finance
@@ -65,6 +67,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atkinson Moss
 - Atlassian Williams F1 Team
 - Atom Bank
+- Attribution Search
 - Aviary Consulting
 - Avove Utilities
 - Axon Moore Group Ltd
@@ -90,6 +93,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bloom Money
 - Blue Arrow Ltd. Edinburgh
 - Boeing
+- Bolton Associates
 - Boutique investment bank
 - BrewDog
 - Brewer Morris
@@ -105,6 +109,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Burman Recruitment
 - Butler Rose
 - CAMMACH BRYANT LIMITED
+- CB3 Associates Ltd
 - CFP Energy - France
 - CHEManager International
 - CIBC
@@ -202,6 +207,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Fleximize
 - Foodbuy Group
 - Forge Talent
+- Found-U
 - Four Squared
 - Front Row Recruitment
 - Front Row Recruitment Ltd
@@ -212,6 +218,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - G-Research
 - GH Resourcing limited
 - GIC
+- GLOBAL HIGHLAND LIMITED
 - GP Fund Solutions
 - GREENE KING BREWING & RETAILING
 - GSR Markets
@@ -375,6 +382,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Office Angels Limited
 - Oliver Smith Recruitment
 - Orla Rose Associates
+- Orso Search
 - Otto James Consulting
 - PA Consulting
 - PARALLEL RECRUITMENT LTD
@@ -444,6 +452,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sanctuary Graduates & Apprentices
 - Satispay
 - Scanlans Property Management
+- Scot Lewis Associates
 - Scottish public sector
 - Scout Global
 - Seccl
@@ -526,6 +535,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vitae Financial Recruitment Limited
 - VodafoneThree
 - Vonage
+- WTW
 - Wade Macdonald
 - Walker Dendle Financial Recruitment
 - Warner Recruitment Limited
@@ -552,7 +562,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (73)
+## Matched automatically by close name; worth a glance (74)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -585,6 +595,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ikarus Capital → Ikarus Capital Advisory (prefix)
 - Inchcape plc → Inchcape Management (Services) Limited (prefix)
 - Janus Henderson → JANUS HENDERSON ADMINISTRATION UK LIMITED (prefix)
+- Just Group plc → Just Global UK Ltd (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
 - Kroo → Kroo Bank Ltd (prefix)
 - LHH → LHH Investments Ltd (prefix)
