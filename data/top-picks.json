@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:59:14.025Z",
+ "generated_at": "2026-12-05T02:49:23.101Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 202,
+   "matching": 201,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -2513,11 +2513,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://lbg.wd3.myworkdayjobs.com/lbg_careers/job/Edinburgh/Associate---Non-Core---Loan-Servicing--CIB-Debt-Products_165877-2": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://marex.breezy.hr/p/a67cebffd88801-market-risk-analyst-fx": {
    "id": "credit",
    "cv": "Credit CV",
@@ -3128,11 +3123,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/financial-controller-private-credit-at-aria-partners-4486897482": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-univar-solutions-4389760230": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3287,11 +3277,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/m-a-analyst-financial-modelling-at-mdm-resourcing-4489755233": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/analyst-healthcare-m-a-at-lincoln-international-4456606508": {
    "id": "investment",
@@ -5263,11 +5248,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/finance-associate-nq-aca-ca-at-aria-partners-4493644917": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://www.reed.co.uk/jobs/finance-business-partner/57602485": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5773,16 +5753,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-bruin-4494925791": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-risk-analyst-at-paragon-alpha-hedge-fund-talent-business-4484484409": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/equity-research-analyst-global-media-internet-at-mason-blake-4494952310": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5807,11 +5777,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-treasury-and-financial-reporting-at-salix-homes-4494632599": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
   },
   "https://www.reed.co.uk/jobs/analyst-corporate-credit-man-group-plc/57613469": {
    "id": "credit",
