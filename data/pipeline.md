@@ -2159,4 +2159,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-equans-4495782077 | EQUANS | Management Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127844470 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/GB---London-United-Kingdom/Treasury-Analyst_REF090945W | Visa | Treasury Analyst | GB - London, United Kingdom | posted: 2026-12-05
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-%E2%80%93-private-equity-secondaries-at-carnegie-consulting-4496125175 | Carnegie Consulting | Investment Associate – Private Equity Secondaries | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-energy-power-and-utilities-investment-banking-at-td-securities-4498573431 | TD Securities | Associate - Energy, Power and Utilities Investment Banking | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-roof-gardens-4497597060 | The Roof Gardens | Management Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-sotheby-s-4498838277 | Sotheby's | Finance Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-reporting-accounting-at-novuna-4497576458 | Novuna | Treasury Analyst – Reporting & Accounting | Staines-Upon-Thames, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57650936 | Michael Page Finance | Financial Controller | London | posted: 2026-12-04 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57651032 | TIME Appointments Ltd | Management Accountant | Ipswich, Suffolk | posted: 2026-12-04 | note: via Reed
+
 ## Processed

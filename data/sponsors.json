@@ -1097,6 +1097,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Carnegie Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Carousel Consultancy Ltd": {
    "licensed": false,
    "register_name": null,
@@ -4477,6 +4482,11 @@
    "register_name": "Sopra Steria Limited",
    "match": "exact"
   },
+  "Sotheby's": {
+   "licensed": true,
+   "register_name": "Sotheby's",
+   "match": "exact"
+  },
   "South West Water": {
    "licensed": false,
    "register_name": null,
@@ -4657,12 +4667,22 @@
    "register_name": null,
    "match": "none"
   },
+  "TD Securities": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "THG": {
    "licensed": true,
    "register_name": "THG PLC",
    "match": "exact"
   },
   "THG Ingenuity": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "TIME Appointments Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4841,6 +4861,11 @@
    "licensed": true,
    "register_name": "One Retail Group Limited",
    "match": "prefix"
+  },
+  "The Roof Gardens": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Scottish National Investment Bank": {
    "licensed": false,

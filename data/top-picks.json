@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:02:26.440Z",
+ "generated_at": "2026-12-05T01:59:14.025Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 215,
+   "matching": 202,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 94,
+   "matching": 87,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 48,
+   "matching": 46,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -122,15 +122,15 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 57,
+   "matching": 53,
    "picks": [
     {
-     "title": "Investment Banking Analyst, M&A - Citi",
-     "company": "eFinancialCareers",
-     "location": "London",
-     "posted": null,
-     "url": "https://www.reed.co.uk/jobs/investment-banking-analyst-m-a-citi/57566952",
-     "score": 28,
+     "title": "Investment Banking Associate (FIG M&A) Advisory",
+     "company": "Dartmouth Partners",
+     "location": "Greater London, England, United Kingdom",
+     "posted": "2026-11-16",
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-associate-fig-m-a-advisory-at-dartmouth-partners-4490916163",
+     "score": 25,
      "why": [
       "Investment Banking",
       "M&A"
@@ -138,15 +138,14 @@
      "sponsor": true
     },
     {
-     "title": "Investment Banking Associate (Financial Sponsors M&A)",
-     "company": "Dartmouth Partners",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-11-23",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-associate-financial-sponsors-m-a-at-dartmouth-partners-4494039238",
-     "score": 25,
+     "title": "Investment Banking Analyst - London",
+     "company": "GP Bullhound",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-london-at-gp-bullhound-4495484885",
+     "score": 22,
      "why": [
-      "Investment Banking",
-      "M&A"
+      "Investment Banking"
      ],
      "sponsor": true
     }
@@ -155,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 11,
+   "matching": 10,
    "picks": [
     {
      "title": "Credit Strategy Analyst",
@@ -186,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 22,
+   "matching": 20,
    "picks": [
     {
      "title": "Investment Analyst - Real Estate",
@@ -219,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 27,
+   "matching": 24,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -653,11 +652,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210728761": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 25
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804829": {
    "id": "other",
@@ -2924,11 +2918,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-brit-insurance-4488977853": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-hologic-inc-4481381921": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5194,11 +5183,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-financial-sponsors-m-a-at-dartmouth-partners-4494039238": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 25
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-corporate-at-cambridgeshire-and-peterborough-nhs-foundation-trust-cpft-4493648455": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5668,11 +5652,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-michael-page-4494635064": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 27
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-autotrader-4494905507": {
    "id": "finance",
@@ -7783,6 +7762,46 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://visa.wd5.myworkdayjobs.com/visa/job/GB---London-United-Kingdom/Treasury-Analyst_REF090945W": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-%E2%80%93-private-equity-secondaries-at-carnegie-consulting-4496125175": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/associate-energy-power-and-utilities-investment-banking-at-td-securities-4498573431": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-the-roof-gardens-4497597060": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-sotheby-s-4498838277": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-reporting-accounting-at-novuna-4497576458": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/financial-controller/57650936": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57651032": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

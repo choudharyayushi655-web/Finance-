@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1089 firms checked, 531 matched, 558 not found.
+Register: downloaded 2026-11-29 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1094 firms checked, 532 matched, 562 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (558)
+## Not found (562)
 
 - 93 MGMT
 - AAA Global
@@ -129,6 +129,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Caravel
 - Card Factory
 - Care Visions Group
+- Carnegie Consulting
 - Carousel Consultancy Ltd
 - Carr Lyons Search & Selection
 - Chalk Hill Group
@@ -482,7 +483,9 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - T2M Resourcing Ltd
 - TCR
 - TCS
+- TD Securities
 - THG Ingenuity
+- TIME Appointments Ltd
 - TMR Group Ltd
 - TRP Recruitment ltd
 - TUI
@@ -501,6 +504,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Honourable Society of the Middle Temple
 - The Newt in Somerset
 - The Niche Partnership
+- The Roof Gardens
 - The Scottish National Investment Bank
 - The Search Core
 - ThinkMarkets
