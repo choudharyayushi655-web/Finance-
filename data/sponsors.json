@@ -1822,6 +1822,11 @@
    "register_name": "Flow Traders UK Services Ltd",
    "match": "alias"
   },
+  "Flynn and Chase": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Foodbuy Group": {
    "licensed": false,
    "register_name": null,
@@ -4610,6 +4615,11 @@
   "Super Payments": {
    "licensed": true,
    "register_name": "Super Payments Ltd",
+   "match": "exact"
+  },
+  "Surrey County Council": {
+   "licensed": true,
+   "register_name": "Surrey County Council",
    "match": "exact"
   },
   "Susquehanna": {

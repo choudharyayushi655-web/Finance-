@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:49:23.101Z",
+ "generated_at": "2026-12-05T10:56:32.760Z",
  "order": [
   "finance",
   "credit",
@@ -107,10 +107,10 @@
     },
     {
      "title": "Analyst, Utilities and Renewbles - Equity Research",
-     "company": "HSBC",
+     "company": "Archer",
      "location": "London, England, United Kingdom",
-     "posted": "2026-12-02",
-     "url": "https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-hsbc-4497644334",
+     "posted": "2026-12-05",
+     "url": "https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089",
      "score": 22,
      "why": [
       "Equity Research"
@@ -2717,11 +2717,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-agora-talent-4488576608": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
   },
   "https://scotjobsnet.co.uk/job/temporary-assistant-accountant-2/": {
    "id": "finance",
@@ -6868,11 +6863,6 @@
    "cv": "Credit CV",
    "score": 13
   },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812813": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://jobs.royallondon.com/job/Cost-Accountant/15136-en_GB": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7767,6 +7757,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/associate-private-credit-direct-lending-nordic-speaker-credit-investor-at-flynn-and-chase-4498172440": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 24
+  },
+  "https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 22
+  },
+  "https://www.reed.co.uk/jobs/financial-analyst/57652895": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
   }
  }
 }
