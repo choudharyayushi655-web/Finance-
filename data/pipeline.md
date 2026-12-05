@@ -2174,5 +2174,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/portfolio-finance-associate-at-inventum-group-4496120300 | Inventum Group | Portfolio Finance Associate | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/month-end-accountant-insurance-asset-management-at-miryco-consultants-ltd-4498535152 | Miryco Consultants Ltd | Month-End Accountant - Insurance/Asset Management | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57653036 | Jacob Grey | Management Accountant | Weybridge, Surrey | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-nhs-ayrshire-arran-4497569448 | NHS Ayrshire & Arran | Management Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-global-liquidity-management-at-bank-of-america-4482783154 | Bank of America | Financial Analyst - Global Liquidity Management | Chester, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-yo-hr-consultancy-4493810794 | YO HR Consultancy | Investment Banking Expert - Remote | United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-greencore-4480066496 | Greencore | Finance Business Partner | Barton-Upon-Humber, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-hult-international-business-school-4481660523 | Hult International Business School | Financial Analyst | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-targetjobs-uk-4498905690 | targetjobs UK | 2027 Finance Graduate Programme | London Area, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027-citi/57653215 | eFinancialCareers | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57652898 | Surrey County Council | Finance Analyst | Reigate, Surrey | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/cost-accountant/ | via ScotJobsNet | Cost Accountant | Rutland, Scotland | posted: 2026-12-05 | note: via ScotJobsNet
 
 ## Processed

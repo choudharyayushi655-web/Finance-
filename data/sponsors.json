@@ -2372,6 +2372,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hult International Business School": {
+   "licensed": true,
+   "register_name": "Hult International Business School",
+   "match": "exact"
+  },
   "Hunter Bond": {
    "licensed": true,
    "register_name": "HUNTER BOND LIMITED",
@@ -3410,6 +3415,11 @@
   "NET-A-PORTER": {
    "licensed": true,
    "register_name": "NET-A-PORTER GROUP Ltd",
+   "match": "exact"
+  },
+  "NHS Ayrshire & Arran": {
+   "licensed": true,
+   "register_name": "NHS Ayrshire and Arran",
    "match": "exact"
   },
   "Nasdaq": {
@@ -5356,6 +5366,11 @@
    "licensed": true,
    "register_name": "Xeinadin Group Limited",
    "match": "exact"
+  },
+  "YO HR Consultancy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Yolk Recruitment Ltd": {
    "licensed": false,
