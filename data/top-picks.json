@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:56:32.760Z",
+ "generated_at": "2026-12-05T11:24:24.237Z",
  "order": [
   "finance",
   "credit",
@@ -185,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 20,
+   "matching": 21,
    "picks": [
     {
      "title": "Investment Analyst - Real Estate",
@@ -282,11 +282,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 5
-  },
-  "https://invesco.wd1.myworkdayjobs.com/ivz/job/London-London/Associate--Private-Credit_R-13259": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
   },
   "https://mfs.wd1.myworkdayjobs.com/mfs-careers/job/London/EMEA-Rates-Trader_MFS-231851": {
    "id": "other",
@@ -747,11 +742,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-gkn-aerospace-4487322567": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-mears-group-plc-4434030589": {
    "id": "finance",
@@ -1227,11 +1217,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://job-boards.greenhouse.io/deliveroo/jobs/8337684": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/private-bank-endowments-foundations-portfolio-management-team-program-analyst-at-jpmorganchase-4488706602": {
    "id": "other",
@@ -4433,11 +4418,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-accu-4492188086": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-johnson-controls-4483404082": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7053,11 +7033,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-analyst-at-sharp-consultancy-4496707169": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
   "https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002": {
    "id": "credit",
    "cv": "Credit CV",
@@ -7772,6 +7747,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-airline-pricing-at-tui-4497742357": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-finance-associate-at-inventum-group-4496120300": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/month-end-accountant-insurance-asset-management-at-miryco-consultants-ltd-4498535152": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57653036": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }

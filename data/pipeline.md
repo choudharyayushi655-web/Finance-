@@ -2170,5 +2170,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-private-credit-direct-lending-nordic-speaker-credit-investor-at-flynn-and-chase-4498172440 | Flynn and Chase | Associate - Private Credit / Direct Lending (Nordic Speaker) - Credit Investor | Greater London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089 | Archer | Analyst, Utilities and Renewbles - Equity Research | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-analyst/57652895 | Surrey County Council | Financial Analyst | Woking, Surrey | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-airline-pricing-at-tui-4497742357 | TUI | Finance Analyst Airline Pricing | Luton, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-finance-associate-at-inventum-group-4496120300 | Inventum Group | Portfolio Finance Associate | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/month-end-accountant-insurance-asset-management-at-miryco-consultants-ltd-4498535152 | Miryco Consultants Ltd | Month-End Accountant - Insurance/Asset Management | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57653036 | Jacob Grey | Management Accountant | Weybridge, Surrey | note: via Reed
 
 ## Processed
