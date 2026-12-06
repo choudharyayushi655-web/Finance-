@@ -2197,5 +2197,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/systems-accountant-127857745 | S1Jobs | Systems Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/marine-commercial-analyst-127857488 | S1Jobs | Marine Commercial Analyst | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127855836 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57646241 | Atkinson Moss | Assistant Management Accountant | Norwich, Norfolk | note: via Reed
 
 ## Processed
