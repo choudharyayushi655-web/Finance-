@@ -2210,5 +2210,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-project-accountant-at-recruitme-4498966900 | RecruitME | Assistant Project Accountant | Stamford, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/group-financial-controller/57653936 | Kennedy Pearce Consulting | Group Financial Controller | London | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/manufacturing-fpa-analyst/ | via ScotJobsNet | Manufacturing FP&A Analyst | Highland, Scotland | posted: 2026-12-06 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/portfolio-accountant/ | via ScotJobsNet | Portfolio Accountant | Lanarkshire, Scotland | posted: 2026-12-06 | note: via ScotJobsNet
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:25:48.003Z",
+ "generated_at": "2026-12-06T19:26:47.633Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 88,
+   "matching": 86,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -2282,11 +2282,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/performance-reporting-finance-analyst-commerical-at-valeo-foods-uk-4480768684": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/analyst-portfolio-management-corporate-banking-at-cibc-4489985498": {
    "id": "credit",
@@ -5533,30 +5528,15 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/analyst-corporate-credit-at-man-group-4494618809": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/credit-strategy-analyst-at-iwoca-4494618453": {
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-united-utilities-4494483556": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/investment-analyst-long-biased-equity-hedge-fund-at-edgworth-partners-4494657050": {
    "id": "equity",
    "cv": "Equity CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/associate-deep-tech-financing-and-m-a-at-zaz-ventures-4494623771": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-notemachine-uk-ltd-4493420536": {
    "id": "finance",
@@ -7812,6 +7792,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/portfolio-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
