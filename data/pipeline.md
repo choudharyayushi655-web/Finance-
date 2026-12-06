@@ -2198,5 +2198,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/marine-commercial-analyst-127857488 | S1Jobs | Marine Commercial Analyst | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127855836 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57646241 | Atkinson Moss | Assistant Management Accountant | Norwich, Norfolk | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-the-list-the-services-business-network-4498967610 | The List - The Services Business Network | Financial Analyst | Central Bedfordshire, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-vero-recruitment-4497787925 | Vero Recruitment | Finance Business Partner | Aberdeen, Scotland, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-credit-risk-officer-at-investec-4496405504 | Investec | Real Estate Credit Risk Officer | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/opportunistic-credit-investment-analyst-to-associate-at-metis-search-4492602337 | Metis Search | Opportunistic Credit Investment Analyst to Associate | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-direct-lending-private-credit-at-metis-search-4483057749 | Metis Search | Investment Associate | Direct Lending | Private Credit | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-clean-energy-at-capital-dynamics-4498978152 | Capital Dynamics | Investment Associate, Clean Energy | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/leveraged-finance-investment-banking-associate-at-metis-search-4491914278 | Metis Search | Leveraged Finance Investment Banking Associate | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-hayfin-capital-management-llp-4498987018 | Hayfin Capital Management LLP | Operations Associate - Private Credit | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-jas-lettings-management-ltd-4498934777 | JAS LETTINGS & MANAGEMENT LTD | Junior Accountant | Leicester, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-project-accountant-at-recruitme-4498966900 | RecruitME | Assistant Project Accountant | Stamford, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/group-financial-controller/57653936 | Kennedy Pearce Consulting | Group Financial Controller | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/manufacturing-fpa-analyst/ | via ScotJobsNet | Manufacturing FP&A Analyst | Highland, Scotland | posted: 2026-12-06 | note: via ScotJobsNet
 
 ## Processed

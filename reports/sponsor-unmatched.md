@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1105 firms checked, 536 matched, 569 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1111 firms checked, 539 matched, 572 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (569)
+## Not found (572)
 
 - 93 MGMT
 - AAA Global
@@ -286,6 +286,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Interactive Investor (alias not on current register (interactive investor services ltd))
 - Inventum Group
 - Ivy Rock Partners
+- JAS LETTINGS & MANAGEMENT LTD
 - JJ SEARCH LIMITED
 - JPMorganChase
 - JSS
@@ -431,6 +432,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
 - Reckitt
+- RecruitME
 - Reed
 - Rendall & Rittner
 - Resourcery Group
@@ -508,6 +510,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Automobile Association
 - The Global Institute for Health and Human Rights
 - The Honourable Society of the Middle Temple
+- The List - The Services Business Network
 - The Newt in Somerset
 - The Niche Partnership
 - The Roof Gardens
@@ -576,7 +579,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (74)
+## Matched automatically by close name; worth a glance (75)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -608,6 +611,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ICF → ICF Consulting Services Limited (prefix)
 - Ikarus Capital → Ikarus Capital Advisory (prefix)
 - Inchcape plc → Inchcape Management (Services) Limited (prefix)
+- Investec → Investec Bank PLC (prefix)
 - Janus Henderson → JANUS HENDERSON ADMINISTRATION UK LIMITED (prefix)
 - Just Group plc → Just Global UK Ltd (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
