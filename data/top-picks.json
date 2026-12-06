@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:24:40.632Z",
+ "generated_at": "2026-12-06T01:50:36.749Z",
  "order": [
   "finance",
   "credit",
@@ -1225,11 +1225,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/fund-finance-associate-private-equity-at-deutsche-asset-management-4472213705": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
-  },
   "https://www.s1jobs.com/job/quantity-surveyor-127692732": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2279,11 +2274,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-px-group-4488238248": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-forge-talent-4489954832": {
    "id": "finance",
@@ -3866,11 +3856,6 @@
    "score": 4
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-corecruitment-ltd-4492002854": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-heap-co-accountancy-finance-recruitment-specialists-4490882748": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10

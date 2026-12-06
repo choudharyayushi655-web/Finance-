@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1103 firms checked, 536 matched, 567 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1104 firms checked, 536 matched, 568 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (567)
+## Not found (568)
 
 - 93 MGMT
 - AAA Global
@@ -73,6 +73,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Axon Moore Group Ltd
 - B&Q
 - BAT
+- BCG Platinion
 - BNP Paribas Personal Finance
 - BOC UK & Ireland
 - BOLDSCIENCE

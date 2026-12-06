@@ -572,6 +572,11 @@
    "register_name": "Banco Bilbao Vizcaya Argentaria S.A.",
    "match": "alias"
   },
+  "BCG Platinion": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BDO UK": {
    "licensed": true,
    "register_name": "BDO LLP",

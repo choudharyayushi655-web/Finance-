@@ -2191,5 +2191,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57653295 | Oakhill Recruitment Ltd | Management Accountant | Ipswich, Suffolk | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/temporary-management-accountant/57645582 | Recruitment Solutions (North West) Ltd | Temporary Management Accountant | Manchester, Lancashire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57647428 | Marks Sattin | Interim Management Accountant | Chester, Cheshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/ai-tech-consultant-private-equity-m-a-london-bcg-platinion-at-bcg-platinion-4473812071 | BCG Platinion | AI Tech Consultant - Private Equity / M&A - London | BCG Platinion | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed
