@@ -2183,5 +2183,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027-citi/57653215 | eFinancialCareers | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 - Citi | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57652898 | Surrey County Council | Finance Analyst | Reigate, Surrey | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/cost-accountant/ | via ScotJobsNet | Cost Accountant | Rutland, Scotland | posted: 2026-12-05 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-north-4498916463 | North | Finance Business Partner | Camberley, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant-opex-retail/57646683 | Hays Specialist Recruitment Limited | Management Accountant (OPEX) - Retail | South West London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/analyst-valuations-asset-backed-finance-goodman-masson/57648740 | eFinancialCareers | Analyst, Valuations - Asset-Backed Finance - Goodman Masson | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract-marks-sattin-fs/57646889 | eFinancialCareers | eFront Expert- Private Markets Funds Contract - Marks Sattin FS | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/markets-treasury-fixed-income-finance-quant-citi/57653219 | eFinancialCareers | Markets Treasury & Fixed Income Finance Quant - Citi | London | posted: 2026-12-05 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57653295 | Oakhill Recruitment Ltd | Management Accountant | Ipswich, Suffolk | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/temporary-management-accountant/57645582 | Recruitment Solutions (North West) Ltd | Temporary Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57647428 | Marks Sattin | Interim Management Accountant | Chester, Cheshire | note: via Reed
 
 ## Processed
