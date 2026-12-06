@@ -2192,5 +2192,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/temporary-management-accountant/57645582 | Recruitment Solutions (North West) Ltd | Temporary Management Accountant | Manchester, Lancashire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57647428 | Marks Sattin | Interim Management Accountant | Chester, Cheshire | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/ai-tech-consultant-private-equity-m-a-london-bcg-platinion-at-bcg-platinion-4473812071 | BCG Platinion | AI Tech Consultant - Private Equity / M&A - London | BCG Platinion | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-booker-4494367989 | Booker | Junior Commercial Analyst | Wellingborough, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-credit-investment-specialist-at-macquarie-group-4494845196 | Macquarie Group | Private Credit Investment Specialist | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/systems-accountant-127857745 | S1Jobs | Systems Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/marine-commercial-analyst-127857488 | S1Jobs | Marine Commercial Analyst | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127855836 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed

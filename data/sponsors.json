@@ -827,6 +827,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Booker": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Boots UK": {
    "licensed": true,
    "register_name": "The Boots Group Services Limited",

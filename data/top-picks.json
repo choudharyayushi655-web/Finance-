@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:50:36.749Z",
+ "generated_at": "2026-12-06T09:42:25.651Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 87,
+   "matching": 86,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -124,21 +124,8 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 51,
+   "matching": 49,
    "picks": [
-    {
-     "title": "Investment Banking Associate (FIG M&A) Advisory",
-     "company": "Dartmouth Partners",
-     "location": "Greater London, England, United Kingdom",
-     "posted": "2026-11-16",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-associate-fig-m-a-advisory-at-dartmouth-partners-4490916163",
-     "score": 25,
-     "why": [
-      "Investment Banking",
-      "M&A"
-     ],
-     "sponsor": true
-    },
     {
      "title": "Investment Banking Analyst - London",
      "company": "GP Bullhound",
@@ -150,13 +137,25 @@
       "Investment Banking"
      ],
      "sponsor": true
+    },
+    {
+     "title": "Valuations Analyst - Corporate Finance, global bank - Goodman Masson",
+     "company": "eFinancialCareers",
+     "location": "London",
+     "posted": "2026-12-03",
+     "url": "https://www.reed.co.uk/jobs/valuations-analyst-corporate-finance-global-bank-goodman-masson/57648736",
+     "score": 22,
+     "why": [
+      "Corporate Finance"
+     ],
+     "sponsor": true
     }
    ]
   },
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 10,
+   "matching": 9,
    "picks": [
     {
      "title": "Credit Strategy Analyst",
@@ -2275,11 +2274,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-forge-talent-4489954832": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-kier-group-4462967894": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3535,30 +3529,15 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-finatal-4490454182": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-summit-energy-europe-4490409871": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/leveraged-finance-credit-risk-2lod-at-michael-page-4491565380": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/quantitative-risk-analyst-at-aaa-global-4491110614": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-fig-m-a-advisory-at-dartmouth-partners-4490916163": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 25
   },
   "https://www.linkedin.com/jobs/view/investment-operations-analyst-multi-asset-funds-investor-london-uk-at-per-4483622299": {
    "id": "fund",
@@ -4219,11 +4198,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/graduate-credit-risk-analyst-at-targetjobs-uk-4492156691": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/investment-associate-%E2%80%93-credit-at-marshall-machado-recruitment-services-ltd-4491625171": {
    "id": "credit",
@@ -7789,6 +7763,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-booker-4494367989": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/private-credit-investment-specialist-at-macquarie-group-4494845196": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 7
+  },
+  "https://www.s1jobs.com/job/systems-accountant-127857745": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/marine-commercial-analyst-127857488": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127855836": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
