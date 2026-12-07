@@ -4882,6 +4882,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Business Connection Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The Citco Group Limited": {
    "licensed": true,
    "register_name": "Citco London Ltd",
@@ -5531,6 +5536,11 @@
    "licensed": true,
    "register_name": "iwoca Limited",
    "match": "exact"
+  },
+  "mcl finance": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "px Group": {
    "licensed": true,
