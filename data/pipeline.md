@@ -2219,5 +2219,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-shell-graduate-programme-2027-at-targetjobs-uk-4498007153 | targetjobs UK | Finance - Shell Graduate Programme 2027 | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57650338 | Robertson Bell | Interim Management Accountant | Southwark, London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57653931 | The Business Connection Group | Assistant Accountant | Chester, Cheshire | posted: 2026-12-06 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-dca-design-international-4496438664 | DCA Design International | Management Accountant | Warwick, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787 | Crewlia | Domain Researcher, Finance (M&A) (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179 | Crewlia | Equity & Credit Research Expert (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed

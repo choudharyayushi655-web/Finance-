@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:01:54.237Z",
+ "generated_at": "2026-12-07T09:08:25.687Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 194,
+   "matching": 195,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -718,22 +718,12 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-echo-4487345742": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-mears-group-plc-4434030589": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
   "https://www.linkedin.com/jobs/view/graduate-relationship-banking-at-hsbc-innovation-banking-4488414352": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/graduate-relationship-banking-at-archer-4487386781": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
@@ -7797,6 +7787,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-dca-design-international-4496438664": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }

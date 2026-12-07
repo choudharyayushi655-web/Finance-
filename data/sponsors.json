@@ -1407,6 +1407,11 @@
    "register_name": "Creative Artists Agency UK Ltd",
    "match": "exact"
   },
+  "Crewlia": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CrossTalent": {
    "licensed": false,
    "register_name": null,
@@ -1426,6 +1431,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "DCA Design International": {
+   "licensed": true,
+   "register_name": "DCA Design International",
+   "match": "exact"
   },
   "DFDS": {
    "licensed": false,

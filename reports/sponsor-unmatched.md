@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1113 firms checked, 539 matched, 574 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1115 firms checked, 540 matched, 575 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (574)
+## Not found (575)
 
 - 93 MGMT
 - AAA Global
@@ -161,6 +161,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Core3
 - Cornell Search
 - Corriculo Ltd
+- Crewlia
 - CrossTalent
 - Crossing Hurdles
 - Culina
