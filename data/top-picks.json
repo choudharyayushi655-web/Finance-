@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:49:37.062Z",
+ "generated_at": "2026-12-07T02:01:54.237Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 195,
+   "matching": 194,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -707,11 +707,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/corporate-finance-analyst-at-the-consultancy-group-london-4486251680": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/associate-corporate-finance-bristol-at-alvarez-marsal-4479890421": {
    "id": "investment",
@@ -2472,11 +2467,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/emeia-credit-analyst-at-apple-4489264414": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/graduate-credit-risk-analyst-at-radius-4490370202": {
    "id": "credit",
@@ -6058,11 +6048,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/fund-accounting-specialist-at-deutsche-bank-4488083656": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 5
-  },
   "https://www.reed.co.uk/jobs/financial-reporting-analyst/57620006": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6728,11 +6713,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 27
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-crosstalent-4496778495": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/graduate-risk-at-targetjobs-uk-4496613740": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -6767,11 +6747,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-lgh-hotels-management-ltd-4496756672": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-pineapple-recruitment-ltd-4496720978": {
    "id": "finance",
