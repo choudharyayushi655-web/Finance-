@@ -292,6 +292,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Amazon": {
+   "licensed": true,
+   "register_name": "Amazon UK Services Ltd",
+   "match": "exact"
+  },
   "Ambition Europe Limited": {
    "licensed": true,
    "register_name": "Ambition Europe Limited",
@@ -611,6 +616,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "BNP Paribas Real Estate": {
+   "licensed": true,
+   "register_name": "BNP Paribas real Estate Advisory & Property Management UK Limited",
+   "match": "prefix"
   },
   "BNY": {
    "licensed": true,
@@ -1342,6 +1352,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Confidential": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Connect Recruitment Consultants Ltd.": {
    "licensed": false,
    "register_name": null,
@@ -2062,6 +2077,11 @@
    "register_name": "Global Payments UK Ltd",
    "match": "exact"
   },
+  "Global University Systems": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "GoCardless": {
    "licensed": true,
    "register_name": "GoCardless Limited",
@@ -2317,6 +2337,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Heathrow": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Heitman": {
    "licensed": true,
    "register_name": "Heitman Financial UK LLC",
@@ -2412,6 +2437,11 @@
    "register_name": "Hult International Business School",
    "match": "exact"
   },
+  "Human Capital Partners Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hunter Bond": {
    "licensed": true,
    "register_name": "HUNTER BOND LIMITED",
@@ -2480,6 +2510,11 @@
   "ITRS": {
    "licensed": true,
    "register_name": "ITRS Group Ltd",
+   "match": "exact"
+  },
+  "ITV": {
+   "licensed": true,
+   "register_name": "ITV plc",
    "match": "exact"
   },
   "IVC Evidensia": {
@@ -2942,6 +2977,11 @@
    "register_name": "Lloyds Bank plc",
    "match": "alias"
   },
+  "Lochead Sandford Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lockheed Martin": {
    "licensed": true,
    "register_name": "Lockheed Martin UK Ltd",
@@ -3051,6 +3091,11 @@
    "licensed": true,
    "register_name": "MSCI Limited",
    "match": "alias"
+  },
+  "MTrec Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "MUFG": {
    "licensed": true,
@@ -4131,6 +4176,11 @@
    "licensed": true,
    "register_name": "Recognise Bank Limited",
    "match": "exact"
+  },
+  "Recruiit": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "RecruitME": {
    "licensed": false,

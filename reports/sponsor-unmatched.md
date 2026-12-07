@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1120 firms checked, 541 matched, 579 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1130 firms checked, 544 matched, 586 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (579)
+## Not found (586)
 
 - 93 MGMT
 - AAA Global
@@ -152,6 +152,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Collective.work
 - Collins Aerospace
 - Computershare UK
+- Confidential
 - Connect Recruitment Consultants Ltd.
 - Connells Survey and Valuation
 - Conrad Consulting
@@ -236,6 +237,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Gifford and Partners
 - Gleeson Recruitment Group
 - Global Accounting Network
+- Global University Systems
 - Goodlord
 - Grainger & Worrall
 - Graphite Partners
@@ -264,6 +266,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Healy Hunt
 - Heap & Co
 - Heap & Co - Accountancy & Finance Recruitment Specialists
+- Heathrow
 - HelloFresh
 - High Finance (UK) Limited T/A HFG
 - Higher Capital Consulting
@@ -273,6 +276,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hometree
 - Hoop Recruitment
 - Howden, A Chart Industries Company
+- Human Capital Partners Limited
 - Huntress
 - IAG Transform
 - IMC Trading
@@ -324,6 +328,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lightsource bp
 - Lightspeed Commerce
 - LivGreen - Retrofit Specialists
+- Lochead Sandford Recruitment
 - Lookers Motor Group Limited
 - Lord Accounting & Finance
 - Lorien
@@ -335,6 +340,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - MDM Resourcing
 - MFS Investment Management
 - MM recruitment
+- MTrec Recruitment
 - MacGregor Black
 - Maceo Search Limited
 - Macildowie Recruitment and Retention
@@ -435,6 +441,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
 - Reckitt
+- Recruiit
 - RecruitME
 - Reed
 - Rendall & Rittner
@@ -586,13 +593,14 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (75)
+## Matched automatically by close name; worth a glance (76)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
 - Allianz UK → Allianz Insurance plc (prefix)
 - Aries Global → ARIES GLOBAL SOFTWARE HOLDING LIMITED (prefix)
 - B. Braun Group → B. Braun Medical UK Ltd (prefix)
+- BNP Paribas Real Estate → BNP Paribas real Estate Advisory & Property Management UK Limited (prefix)
 - Balfour Beatty plc → Balfour Beatty Group Employment Limited (prefix)
 - Bank of America → Bank of America, N.A. (prefix)
 - Barclay Simpson → Barclay Simpson Solutions (prefix)
