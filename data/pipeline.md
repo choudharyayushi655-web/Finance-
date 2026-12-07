@@ -2235,4 +2235,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57656519 | Attic Recruitment Limited | Management Accountant | London | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/financial-services-accountant/ | via ScotJobsNet | Financial Services Accountant | Glasgow, Scotland | posted: 2026-12-07 | note: via ScotJobsNet
 
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/CIO-Strategy---Quantitative-Analyst_JR-0000136207-1 | Barclays | CIO Strategy - Quantitative Analyst | Canary Wharf, 1 Churchill Place | posted: 2026-12-07
+
 ## Processed
