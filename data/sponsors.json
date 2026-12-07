@@ -492,6 +492,11 @@
    "register_name": "Atrium Workforce Solutions UK Ltd",
    "match": "exact"
   },
+  "Attic Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Attribution Search": {
    "licensed": false,
    "register_name": null,
@@ -3902,6 +3907,11 @@
    "register_name": "Pfizer Limited",
    "match": "exact"
   },
+  "Pharos Search Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Phoenix Group": {
    "licensed": true,
    "register_name": "Phoenix Group Management Services Limited",
@@ -4667,6 +4677,11 @@
    "register_name": "STRIPE CONSULTING LIMITED",
    "match": "alias"
   },
+  "Subsea7": {
+   "licensed": true,
+   "register_name": "Subsea 7 (UK Service Company) Limited",
+   "match": "exact"
+  },
   "Succeed Recruitment Solutions": {
    "licensed": false,
    "register_name": null,
@@ -4851,6 +4866,11 @@
    "licensed": true,
    "register_name": "Tarmac Trading Limited",
    "match": "exact"
+  },
+  "TaskVerse": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Tate Milton Keynes": {
    "licensed": false,
@@ -5148,6 +5168,11 @@
    "match": "alias"
   },
   "VIA MATCH LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "VIRTUS Data Centres": {
    "licensed": false,
    "register_name": null,
    "match": "none"

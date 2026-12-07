@@ -2223,4 +2223,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787 | Crewlia | Domain Researcher, Finance (M&A) (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179 | Crewlia | Equity & Credit Research Expert (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 
+- [ ] https://marex.breezy.hr/p/26c685a2a81101-operational-risk-associate-vn3387 | Marex | Operational Risk Associate (VN3387) | London, GB, United Kingdom | posted: 2026-12-07
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate----Technology--Media---Telecommunications_261009589-1 | Citi | Corporate Banking Associate - Technology, Media & Telecommunications | London United Kingdom | posted: 2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-distinct-b-corp-4489440890 | Distinct | B Corp | Finance Analyst | Wakefield, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-taskverse-4499233624 | TaskVerse | Financial Analyst | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-business-partner-at-virtus-data-centres-4499251285 | VIRTUS Data Centres | FP&A Business Partner | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-underwriter-at-pharos-search-partners-4489970830 | Pharos Search Partners | Credit Underwriter | Hertfordshire, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/catastrophe-risk-analyst-at-wtw-4499246207 | WTW | Catastrophe Risk Analyst | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-analyst-private-credit-at-hayfin-capital-management-llp-4498987018 | Hayfin Capital Management LLP | Operations Analyst - Private Credit | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-subsea7-4499261027 | Subsea7 | Financial Accountant | Aberdeen, Scotland, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57656519 | Attic Recruitment Limited | Management Accountant | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/financial-services-accountant/ | via ScotJobsNet | Financial Services Accountant | Glasgow, Scotland | posted: 2026-12-07 | note: via ScotJobsNet
+
 ## Processed

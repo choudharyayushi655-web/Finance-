@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1115 firms checked, 540 matched, 575 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1120 firms checked, 541 matched, 579 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (575)
+## Not found (579)
 
 - 93 MGMT
 - AAA Global
@@ -67,6 +67,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atkinson Moss
 - Atlassian Williams F1 Team
 - Atom Bank
+- Attic Recruitment Limited
 - Attribution Search
 - Aviary Consulting
 - Avove Utilities
@@ -413,6 +414,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pearse Portfolio
 - Pertemps Network Group
 - Pertemps Scotland
+- Pharos Search Partners
 - Pineapple Recruitment Ltd
 - Platinum Recruitment Group
 - Platinum Recruitment Group Ltd
@@ -505,6 +507,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Talentedge
 - Talk Staff
 - Tandem Search
+- TaskVerse
 - Tate Milton Keynes
 - Tate Recruitment
 - Tether.io
@@ -534,6 +537,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Undisclosed
 - Univar Solutions
 - VIA MATCH LIMITED
+- VIRTUS Data Centres
 - VNI Finance
 - Valeo Foods UK
 - Valuations
