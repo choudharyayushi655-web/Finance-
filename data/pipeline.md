@@ -2267,4 +2267,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/revenue-accountant/ | via ScotJobsNet | Revenue Accountant | Aberdeenshire, Scotland | posted: 2026-12-07 | note: via ScotJobsNet
 - [ ] https://jobs.ashbyhq.com/griffin/4a10142f-2cf0-4d49-90ea-6597d533d6d0 | Griffin | Operational Risk Associate | London or remote within the UK · Remote · United Kingdom | posted: 2026-12-07 | note: via startup/SME (ashby)
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Portfolio-Financing-and-Optimization-Trader_261008294 | Citi | Portfolio Financing and Optimization Trader | London United Kingdom | posted: 2026-12-08
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Western-Europe-NAM-Public-Sector-Credit-Officer---VP_261011320 | Citi | Credit Officer (Western Europe/NAM Public Sector) | London United Kingdom | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/analyst-investment-banking-at-cibc-4499471260 | CIBC | Analyst, Investment Banking | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/the-finance-pathway-of-impact-cipfa-trainee-accountant-at-buckinghamshire-council-4498497257 | Buckinghamshire Council | The Finance Pathway of Impact - CIPFA Trainee Accountant | Aylesbury, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/junior-finance-analyst-efinancialcareers/57658517 | eFinancialCareers | Junior Finance Analyst - eFinancialCareers | London | posted: 2026-12-07 | note: via Reed
+
 ## Processed
