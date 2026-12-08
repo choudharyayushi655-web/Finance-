@@ -2297,5 +2297,34 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/management-accountant-127861408 | Cooper Parry Finance Recruitment | Management Accountant | Aberdeen Area, Scotland | posted: 2026-12-08 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/management-accountant-127861401 | BrightPath HR | Management Accountant | North Lanarkshire, Scotland | posted: 2026-12-08 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/financial-accountant-127861389 | S1Jobs | Financial Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-sefe-energy-uk-4500005281 | SEFE Energy UK | Financial Analyst | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-jfd-global-4497440529 | JFD Global | Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345 | ICE | Risk Analyst | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-metis-search-4497472397 | Metis Search | Investment Banking Associate, Technology | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-associate-consultant-generalist-m-f-d-%E2%80%93-hybrid-arrangement-at-l-e-k-consulting-4478950065 | L.E.K. Consulting | Strategy Associate Consultant, Generalist (M, F, D) – (Hybrid Arrangement) | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-jss-4497436655 | JSS | Fund Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-middle-office-at-one-ten-associates-4499015343 | One Ten Associates | Fund Accounting / Middle Office | Greater London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-trace-expert-accountancy-finance-recruitment-4497476036 | Trace | Expert Accountancy & Finance Recruitment | Fund Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-operations-accountant-at-marks-sattin-4497440655 | Marks Sattin | Fund Operations Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-financial-controller-at-allbyn-4499870815 | Allbyn | Fund Financial Controller | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-mediq-uk-4500020039 | Mediq UK | Assistant Management Accountant | Castle Donington, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-michael-page-4500016386 | Michael Page | Assistant Management Accountant | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-corestone-talent-4499865898 | Corestone Talent | Management Accountant | Cardiff, Wales, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lgc-4497432286 | LGC | Management Accountant | Twickenham, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-frp-advisory-4497459146 | FRP Advisory | Graduate Executive – Financial Reporting | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-credit-strategy-analyst-at-teya-4499006742 | Teya | Graduate Credit & Strategy Analyst | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/credit-officer-western-europe-nam-public-sector-citi/57663171 | eFinancialCareers | Credit Officer Western Europe/NAM Public Sector - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-executive/57662292 | Sumitomo Corporation | Treasury Executive | City of London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-executive--financial-reporting/57662555 | FRP Group | Graduate Executive – Financial Reporting | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/finance-business-partner-127861692 | Link Group | Finance Business Partner | City of Edinburgh, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-127861466 | Link Group | Accountant | City of Edinburgh, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-127861468 | S1Jobs | Management Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/trainee-finance-assistant-graduate-127861440 | S1Jobs | Trainee Finance Assistant Graduate | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/reporting-accountant-127861434 | S1Jobs | Reporting Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-1-year-contract-part-time-127861431 | S1Jobs | Management Accountant 1 Year Contract Part Time | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-127861425 | S1Jobs | Accountant | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/commercial-analyst-2/ | via ScotJobsNet | Commercial Analyst | Caithness, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/pq-accountant/ | via ScotJobsNet | PQ Accountant | Lanarkshire, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/pq-management-accountant/ | via ScotJobsNet | PQ Management Accountant | Glasgow, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
 
 ## Processed

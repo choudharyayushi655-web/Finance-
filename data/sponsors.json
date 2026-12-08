@@ -252,6 +252,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Allbyn": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Allianz Commercial": {
    "licensed": false,
    "register_name": null,
@@ -1422,6 +1427,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Corestone Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Cornell Search": {
    "licensed": false,
    "register_name": null,
@@ -1791,6 +1801,11 @@
    "licensed": true,
    "register_name": "FRP Advisory Group PLC",
    "match": "exact"
+  },
+  "FRP Group": {
+   "licensed": true,
+   "register_name": "Fenland RP Ltd T/A FRP",
+   "match": "trading name"
   },
   "FT Recruitment Group": {
    "licensed": false,
@@ -2487,6 +2502,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ICE": {
+   "licensed": true,
+   "register_name": "ICE Data Services Europe Limited",
+   "match": "prefix"
+  },
   "ICF": {
    "licensed": true,
    "register_name": "ICF Consulting Services Limited",
@@ -2677,6 +2697,11 @@
    "register_name": null,
    "match": "none"
   },
+  "JFD Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "JJ SEARCH LIMITED": {
    "licensed": false,
    "register_name": null,
@@ -2862,6 +2887,11 @@
    "register_name": "Kroo Bank Ltd",
    "match": "prefix"
   },
+  "L.E.K. Consulting": {
+   "licensed": true,
+   "register_name": "L.E.K. Consulting LLP",
+   "match": "exact"
+  },
   "L3Harris Technologies": {
    "licensed": false,
    "register_name": null,
@@ -2875,6 +2905,11 @@
   "LEGO Digital Play": {
    "licensed": true,
    "register_name": "Lego Digital Play Limited",
+   "match": "exact"
+  },
+  "LGC": {
+   "licensed": true,
+   "register_name": "LGC LIMITED",
    "match": "exact"
   },
   "LGH Hotels Management Ltd": {
@@ -3001,6 +3036,11 @@
    "licensed": true,
    "register_name": "Lincoln International LLP",
    "match": "exact"
+  },
+  "Link Group": {
+   "licensed": true,
+   "register_name": "Apex Group MCR Ltd T/A The Link",
+   "match": "trading name"
   },
   "Listers Group": {
    "licensed": true,
@@ -3306,6 +3346,11 @@
    "licensed": true,
    "register_name": "MediaKind Systems UK Limited",
    "match": "prefix"
+  },
+  "Mediq UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Medlock Partners": {
    "licensed": false,
@@ -3776,6 +3821,11 @@
    "licensed": true,
    "register_name": "One Stop Healthcare",
    "match": "exact"
+  },
+  "One Ten Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Ophelos": {
    "licensed": true,
@@ -4382,6 +4432,11 @@
    "register_name": null,
    "match": "none"
   },
+  "SEFE Energy UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "SEFE Marketing & Trading Ltd": {
    "licensed": true,
    "register_name": "SEFE Marketing & Trading Limited",
@@ -4795,6 +4850,11 @@
   "Sumer": {
    "licensed": true,
    "register_name": "Sumer Group Holdings Limited",
+   "match": "exact"
+  },
+  "Sumitomo Corporation": {
+   "licensed": true,
+   "register_name": "Sumitomo Corporation Europe Ltd.",
    "match": "exact"
   },
   "Summit Energy Europe": {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:26:33.884Z",
+ "generated_at": "2026-12-08T21:03:02.610Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 191,
+   "matching": 198,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 75,
+   "matching": 78,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -154,29 +154,30 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 7,
+   "matching": 9,
    "picks": [
     {
-     "title": "Credit Strategy Analyst",
-     "company": "iwoca",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-11-25",
-     "url": "https://www.linkedin.com/jobs/view/credit-strategy-analyst-at-iwoca-4494618453",
-     "score": 18,
+     "title": "Strategy Associate Consultant, Generalist (M, F, D) – (Hybrid Arrangement)",
+     "company": "L.E.K. Consulting",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-08",
+     "url": "https://www.linkedin.com/jobs/view/strategy-associate-consultant-generalist-m-f-d-%E2%80%93-hybrid-arrangement-at-l-e-k-consulting-4478950065",
+     "score": 23,
      "why": [
-      "Strategy Analyst"
+      "Strategy Associate",
+      "Consultant"
      ],
      "sponsor": true
     },
     {
-     "title": "CIO Strategy - Quantitative Analyst",
-     "company": "Barclays",
-     "location": "Canary Wharf, 1 Churchill Place",
-     "posted": "2026-12-07",
-     "url": "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/CIO-Strategy---Quantitative-Analyst_JR-0000136207-1",
-     "score": 16,
+     "title": "Graduate Credit & Strategy Analyst",
+     "company": "Teya",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-08",
+     "url": "https://www.linkedin.com/jobs/view/graduate-credit-strategy-analyst-at-teya-4499006742",
+     "score": 22,
      "why": [
-      "Strategy"
+      "Strategy Analyst"
      ],
      "sponsor": true
     }
@@ -551,16 +552,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Finance--FP-A--Analyst_R249821": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Financial-Planning---Analytics--FP-A--Analyst_R1004022": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 24
   },
   "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/London-Eng/Commercial-Analyst_R1000696": {
    "id": "finance",
@@ -8051,6 +8042,146 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-sefe-energy-uk-4500005281": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-jfd-global-4497440529": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-metis-search-4497472397": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/strategy-associate-consultant-generalist-m-f-d-%E2%80%93-hybrid-arrangement-at-l-e-k-consulting-4478950065": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 23
+  },
+  "https://www.linkedin.com/jobs/view/fund-accountant-at-jss-4497436655": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/fund-accounting-middle-office-at-one-ten-associates-4499015343": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/fund-operations-accountant-at-marks-sattin-4497440655": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/fund-financial-controller-at-allbyn-4499870815": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-mediq-uk-4500020039": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-michael-page-4500016386": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-corestone-talent-4499865898": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-lgc-4497432286": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-frp-advisory-4497459146": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/graduate-credit-strategy-analyst-at-teya-4499006742": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 22
+  },
+  "https://www.reed.co.uk/jobs/credit-officer-western-europe-nam-public-sector-citi/57663171": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/treasury-executive/57662292": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/graduate-executive--financial-reporting/57662555": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.s1jobs.com/job/finance-business-partner-127861692": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.s1jobs.com/job/accountant-127861466": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.s1jobs.com/job/management-accountant-127861468": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.s1jobs.com/job/trainee-finance-assistant-graduate-127861440": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/reporting-accountant-127861434": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/management-accountant-1-year-contract-part-time-127861431": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.s1jobs.com/job/accountant-127861425": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://scotjobsnet.co.uk/job/commercial-analyst-2/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://scotjobsnet.co.uk/job/pq-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://scotjobsnet.co.uk/job/pq-management-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

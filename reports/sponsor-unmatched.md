@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1141 firms checked, 547 matched, 594 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1153 firms checked, 553 matched, 600 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (594)
+## Not found (600)
 
 - 93 MGMT
 - AAA Global
@@ -39,6 +39,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Alexander Daniels Finance Recruitment
 - Alexander Lloyd
 - Alignerr
+- Allbyn
 - Allianz Commercial
 - Allianz Trade in UK & Ireland
 - Alterna Search
@@ -164,6 +165,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cooper Parry Finance Recruitment
 - Copello Global
 - Core3
+- Corestone Talent
 - Cornell Search
 - Corriculo Ltd
 - Crewlia
@@ -299,6 +301,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Inventum Group
 - Ivy Rock Partners
 - JAS LETTINGS & MANAGEMENT LTD
+- JFD Global
 - JJ SEARCH LIMITED
 - JPMorganChase
 - JSS
@@ -364,6 +367,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Matched Group
 - McGinnis Loy Associates Ltd
 - Media Geeks Recruitment
+- Mediq UK
 - Medlock Partners
 - Medlock Partners Limited
 - Meraki Talent
@@ -405,6 +409,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Octopus Money
 - Office Angels Limited
 - Oliver Smith Recruitment
+- One Ten Associates
 - Orla Rose Associates
 - Orso Search
 - Otto James Consulting
@@ -466,6 +471,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - S1Jobs
 - SCG Connected
 - SD Business Management
+- SEFE Energy UK
 - SENSIBAL RECRUITMENT LTD
 - SF Partners
 - SNG
@@ -601,7 +607,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (76)
+## Matched automatically by close name; worth a glance (77)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -631,6 +637,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Heitman → Heitman Financial UK LLC (prefix)
 - Hill Dickinson LLP → Hill Dickinson Business Services Limited (prefix)
 - Holland & Barrett → Holland & Barrett Retail Limited (prefix)
+- ICE → ICE Data Services Europe Limited (prefix)
 - ICF → ICF Consulting Services Limited (prefix)
 - Ikarus Capital → Ikarus Capital Advisory (prefix)
 - Inchcape plc → Inchcape Management (Services) Limited (prefix)
