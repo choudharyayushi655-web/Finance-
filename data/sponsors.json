@@ -4482,6 +4482,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ScotRail": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Scottish public sector": {
    "licensed": false,
    "register_name": null,

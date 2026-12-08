@@ -2273,4 +2273,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/the-finance-pathway-of-impact-cipfa-trainee-accountant-at-buckinghamshire-council-4498497257 | Buckinghamshire Council | The Finance Pathway of Impact - CIPFA Trainee Accountant | Aylesbury, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/junior-finance-analyst-efinancialcareers/57658517 | eFinancialCareers | Junior Finance Analyst - eFinancialCareers | London | posted: 2026-12-07 | note: via Reed
 
+- [ ] https://jobs.janushenderson.com/job/London-Finance-Business-Partner-EC2M-3AE/1456672300/ | Janus Henderson | Finance Business Partner | London
+- [ ] https://jobs.janushenderson.com/job/London-Finance-Business-Partner-%28COO%29-EC2M-3AE/1456672400/ | Janus Henderson | Finance Business Partner (COO) | London
+- [ ] https://www.s1jobs.com/job/assistant-financial-services-accountant-127859698 | ScotRail | Assistant Financial Services Accountant | Glasgow Area, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-services-accountant-127859689 | ScotRail | Financial Services Accountant | Glasgow Area, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/qualified-accountant/ | via ScotJobsNet | Qualified Accountant | Midlothian, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
+
 ## Processed
