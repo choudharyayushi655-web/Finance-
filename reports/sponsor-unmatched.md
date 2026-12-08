@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1132 firms checked, 544 matched, 588 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1141 firms checked, 547 matched, 594 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (588)
+## Not found (594)
 
 - 93 MGMT
 - AAA Global
@@ -84,6 +84,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Barbara Houghton Associates Limited
 - Bear Consulting (UK) Ltd
 - Believ
+- Belinda Roberts Ltd
 - Belmont Search Ltd
 - Berkeley Croft
 - Better Placed
@@ -100,6 +101,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Boutique investment bank
 - BrewDog
 - Brewer Morris
+- BrightPath HR
 - Brit Insurance
 - Broaden
 - Broadstone Resourcing
@@ -194,6 +196,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Edgworth Partners
 - Edward Mann
 - Elevation Recruitment Group
+- Entain
 - Equifind
 - Equifind Group
 - Ernest Gordon Recruitment Limited
@@ -263,6 +266,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hastings Direct
 - Hawke Search
 - Hays Specialist Recruitment Limited
+- Headpoint Advisors
 - Headstar
 - Healy Hunt
 - Heap & Co
@@ -280,6 +284,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Human Capital Partners Limited
 - Huntress
 - IAG Transform
+- IFS
 - IMC Trading
 - IN2 Consult
 - ISS Facility Services UK
@@ -510,6 +515,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TRP Recruitment ltd
 - TUI
 - TVF Media
+- TWU-Center for Women Entrepreneurs
 - Tailored Search Recruitment
 - Talan
 - Talent Guardian

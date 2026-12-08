@@ -737,6 +737,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Belinda Roberts Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Belmont Search Ltd": {
    "licensed": false,
    "register_name": null,
@@ -878,6 +883,11 @@
    "match": "none"
   },
   "Brewer Morris": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "BrightPath HR": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1131,6 +1141,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Carlsquare": {
+   "licensed": true,
+   "register_name": "Carlsquare Ltd",
+   "match": "exact"
   },
   "Carnegie Consulting": {
    "licensed": false,
@@ -1701,6 +1716,11 @@
    "licensed": true,
    "register_name": "Enra Specialist Finance Ltd",
    "match": "exact"
+  },
+  "Entain": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Epsilon": {
    "licensed": true,
@@ -2322,6 +2342,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Headpoint Advisors": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Headstar": {
    "licensed": false,
    "register_name": null,
@@ -2471,6 +2496,11 @@
    "licensed": true,
    "register_name": "ICG PLC",
    "match": "alias"
+  },
+  "IFS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "IG Group": {
    "licensed": true,
@@ -2676,6 +2706,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "James Fisher and Sons plc": {
+   "licensed": true,
+   "register_name": "James Fisher and Sons plc",
+   "match": "exact"
   },
   "Jane Street": {
    "licensed": true,
@@ -2965,6 +3000,11 @@
   "Lincoln International": {
    "licensed": true,
    "register_name": "Lincoln International LLP",
+   "match": "exact"
+  },
+  "Listers Group": {
+   "licensed": true,
+   "register_name": "Listers (UK) Limited",
    "match": "exact"
   },
   "LivGreen - Retrofit Specialists": {
@@ -4873,6 +4913,11 @@
    "match": "none"
   },
   "TVF Media": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "TWU-Center for Women Entrepreneurs": {
    "licensed": false,
    "register_name": null,
    "match": "none"

@@ -2278,5 +2278,24 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/assistant-financial-services-accountant-127859698 | ScotRail | Assistant Financial Services Accountant | Glasgow Area, Scotland | posted: 2026-12-08 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/financial-services-accountant-127859689 | ScotRail | Financial Services Accountant | Glasgow Area, Scotland | posted: 2026-12-08 | note: via S1Jobs
 - [ ] https://scotjobsnet.co.uk/job/qualified-accountant/ | via ScotJobsNet | Qualified Accountant | Midlothian, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-vni-finance-4499864051 | VNI Finance | Financial Planning Analyst | Edinburgh, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-gtm-finance-at-ifs-4497405710 | IFS | FP&A Analyst – GTM Finance | Staines-Upon-Thames, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-at-twu-center-for-women-entrepreneurs-4499817020 | TWU-Center for Women Entrepreneurs | Financial Planning and Analysis | Exeter, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-james-fisher-and-sons-plc-4499859333 | James Fisher and Sons plc | Finance Analyst | Renfrew, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-commodities-sector-hedge-fund-at-selby-jennings-4499834114 | Selby Jennings | Credit Research Analyst - Commodities Sector - Hedge Fund | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-time-risk-analyst-in-play-at-entain-4499873105 | Entain | Real time Risk Analyst - In Play | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-european-asset-management-firm-london-at-greenwich-partners-4499832732 | Greenwich Partners | Equity Research Associate, European Asset Management Firm, London | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-m-a-associate-at-headpoint-advisors-4499829508 | Headpoint Advisors | Corporate Finance / M&A Associate | Birmingham, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-associate-at-carlsquare-4498491344 | Carlsquare | M&A Associate | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-acca-careers-4499867091 | ACCA Careers | Management Accountant | Surbiton, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-listers-group-4497453018 | Listers Group | Assistant Management Accountant | Stratford-Upon-Avon, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/credit-research-analyst-commodities-sector-hedge-fund-efinancialcareers/57659767 | eFinancialCareers | Credit Research Analyst - Commodities Sector - Hedge Fund - eFinancialCareers | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-financing-and-optimization-trader-citi/57661146 | eFinancialCareers | Portfolio Financing and Optimization Trader - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/associate-corporate-finance/57660940 | Lord Accounting & Finance | Associate, Corporate Finance | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-technology-media-telecommunications-citi/57661099 | eFinancialCareers | Corporate Banking Associate - Technology, Media & Telecommunications - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57661176 | Belinda Roberts Ltd | Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.s1jobs.com/job/management-accountant-127861408 | Cooper Parry Finance Recruitment | Management Accountant | Aberdeen Area, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-127861401 | BrightPath HR | Management Accountant | North Lanarkshire, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-accountant-127861389 | S1Jobs | Financial Accountant | Scotland | note: via S1Jobs
 
 ## Processed
