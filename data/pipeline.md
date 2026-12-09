@@ -2326,5 +2326,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/commercial-analyst-2/ | via ScotJobsNet | Commercial Analyst | Caithness, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/pq-accountant/ | via ScotJobsNet | PQ Accountant | Lanarkshire, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/pq-management-accountant/ | via ScotJobsNet | PQ Management Accountant | Glasgow, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-sefe-marketing-trading-ltd-4497495010 | SEFE Marketing & Trading Ltd | Financial Analyst | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-real-estate-equity-asset-management-at-bellwether-4499039793 | Bellwether | Associate, Real Estate Equity Asset Management | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-analyst-at-abb-4494164283 | ABB | Strategy Analyst | Stonehouse, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/junior-finance-analyst-fp-a/57664380 | Randstad Delivery (GBS) | Junior Finance Analyst (FP&A) | Manchester, Lancashire | posted: 2026-12-08 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fund-accountant/57662447 | Trace | Expert Accountancy & Finance Recruitment | Fund Accountant | London | posted: 2026-12-08 | note: via Reed
+- [ ] https://www.s1jobs.com/job/management-accountant-127861437 | S1Jobs | Management Accountant | Scotland | note: via S1Jobs
 
 ## Processed

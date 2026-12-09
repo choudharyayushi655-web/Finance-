@@ -27,6 +27,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ABB": {
+   "licensed": true,
+   "register_name": "ABB Limited",
+   "match": "exact"
+  },
   "ACCA Careers": {
    "licensed": false,
    "register_name": null,
@@ -743,6 +748,11 @@
    "match": "none"
   },
   "Belinda Roberts Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Bellwether": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4251,6 +4261,11 @@
    "licensed": true,
    "register_name": "Randstad UK Holding Ltd",
    "match": "exact"
+  },
+  "Randstad Delivery": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Randstad Finance": {
    "licensed": false,

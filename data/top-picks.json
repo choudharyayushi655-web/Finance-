@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:03:02.610Z",
+ "generated_at": "2026-12-09T00:54:41.604Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 198,
+   "matching": 190,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 78,
+   "matching": 74,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 33,
+   "matching": 31,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 45,
+   "matching": 43,
    "picks": [
     {
      "title": "Investment Banking Analyst - London",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 18,
+   "matching": 17,
    "picks": [
     {
      "title": "Investment Analyst - Real Estate",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 15,
+   "matching": 14,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -562,11 +562,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Management-Consultant---Comms--Media--Technology_R00354599": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 8
   },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Oracle-ERP-Finance-Transformation-Consultant_R00361406": {
    "id": "consulting",
@@ -2307,11 +2302,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-novuna-4481120231": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-cms-uk-4482137543": {
    "id": "finance",
@@ -4752,11 +4742,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-robert-walters-4493760230": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-baker-charles-4492202293": {
    "id": "finance",
@@ -8182,6 +8167,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-sefe-marketing-trading-ltd-4497495010": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/associate-real-estate-equity-asset-management-at-bellwether-4499039793": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/strategy-analyst-at-abb-4494164283": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 21
+  },
+  "https://www.reed.co.uk/jobs/junior-finance-analyst-fp-a/57664380": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.s1jobs.com/job/management-accountant-127861437": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }

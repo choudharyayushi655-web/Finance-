@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1153 firms checked, 553 matched, 600 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1156 firms checked, 554 matched, 602 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (600)
+## Not found (602)
 
 - 93 MGMT
 - AAA Global
@@ -86,6 +86,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bear Consulting (UK) Ltd
 - Believ
 - Belinda Roberts Ltd
+- Bellwether
 - Belmont Search Ltd
 - Berkeley Croft
 - Better Placed
@@ -449,6 +450,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - RJC Group
 - Radley Green
 - Ramsey Portia
+- Randstad Delivery
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
 - Reckitt
