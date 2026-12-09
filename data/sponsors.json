@@ -7,6 +7,11 @@
    "register_name": "10X Banking Technology Services Ltd",
    "match": "alias"
   },
+  "17Capital": {
+   "licensed": true,
+   "register_name": "17 Capital Services Ltd",
+   "match": "exact"
+  },
   "2 Sisters Food Group": {
    "licensed": true,
    "register_name": "2 Sisters Food Group Limited",
@@ -907,6 +912,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Brightwater Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Brit Insurance": {
    "licensed": false,
    "register_name": null,
@@ -1487,6 +1497,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Crowe UK": {
+   "licensed": true,
+   "register_name": "CROWE U.K. LLP",
+   "match": "exact"
+  },
   "Culina": {
    "licensed": false,
    "register_name": null,
@@ -1862,6 +1877,11 @@
    "register_name": "FIL Investment Management Limited",
    "match": "alias"
   },
+  "Fin Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Financial Divisions": {
    "licensed": false,
    "register_name": null,
@@ -2148,6 +2168,11 @@
    "match": "exact"
   },
   "Global University Systems": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Global investment bank": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4567,6 +4592,11 @@
    "register_name": "J Sainsbury Plc",
    "match": "alias"
   },
+  "Sainsbury's Digital, Tech and Data": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Salary Finance": {
    "licensed": true,
    "register_name": "Salary Finance Limited",
@@ -5301,6 +5331,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Trayport": {
+   "licensed": true,
+   "register_name": "Trayport Limited",
+   "match": "exact"
   },
   "Trial Balance Consulting": {
    "licensed": false,

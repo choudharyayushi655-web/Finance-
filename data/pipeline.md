@@ -2368,4 +2368,22 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/regional-accountant-americas/ | via ScotJobsNet | Regional Accountant Americas | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/statutory-reporting-accountant-motherwell-ml1-1ru/ | via ScotJobsNet | Statutory Reporting Accountant – Motherwell, ML1 1RU | Lanarkshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 
+- [ ] https://job-boards.greenhouse.io/drweng/jobs/8467695 | DRW | Execution Trader - Commodities | London | posted: 2026-12-09
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Portfolio-Financing-and-Optimization-Trader_261014276 | Citi | Portfolio Financing and Optimization Trader | London United Kingdom | posted: 2026-12-09
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751 | Sainsbury's | Finance Analyst FP&A - Argos | London, London, United Kingdom | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-fp-a-%E2%80%93-argos-at-sainsbury-s-digital-tech-and-data-4497975972 | Sainsbury's Digital, Tech and Data | Finance Analyst FP&A – Argos | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-fin-search-4497986731 | Fin Search | Commercial Finance Analyst | Bradford, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-underwriter-corporates-credit-at-bank-of-america-4497992822 | Bank of America | Credit Underwriter - Corporates Credit | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-brightwater-recruitment-4500265516 | Brightwater Recruitment | Risk Analyst | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-trayport-4497957150 | Trayport | Risk Analyst | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-equity-research-analyst-at-alan-mitchell-4499378490 | Alan Mitchell | Junior Equity Research Analyst | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-1-2-generalist-4499601073 | Global investment bank | Investment Banking Associate 1-2 (Generalist) | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-at-infrassocs-4500286950 | Infrassocs | Investment Banking Associate | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fund-accountant-at-17capital-4500412218 | 17Capital | Associate, Fund Accountant | Greater London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-global-business-solutions-at-crowe-uk-4498311198 | Crowe UK | Treasury Assistant - Global Business Solutions | Cheltenham, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-analyst/57667959 | Talentedge | Financial Analyst | Hammersmith, London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/commercial-analyst/57666828 | Pure Resourcing Solutions | Commercial Analyst | Bishop's Stortford, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/risk-analyst/57666227 | eFinancialCareers | Risk Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-executive--private-equity/57666622 | Sharp Consultancy | Investment Executive – Private Equity | Leeds, West Yorkshire | note: via Reed
+
 ## Processed

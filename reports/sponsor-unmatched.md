@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1169 firms checked, 558 matched, 611 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1176 firms checked, 561 matched, 615 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (611)
+## Not found (615)
 
 - 93 MGMT
 - AAA Global
@@ -104,6 +104,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BrewDog
 - Brewer Morris
 - BrightPath HR
+- Brightwater Recruitment
 - Brit Insurance
 - Broaden
 - Broadstone Resourcing
@@ -213,6 +214,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - F5
 - FT Recruitment Group
 - Farrer Barnes Limited
+- Fin Search
 - Financial Divisions
 - Financial Technology Partners / FT Partners
 - Finatal
@@ -248,6 +250,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Gleeson Recruitment Group
 - Global Accounting Network
 - Global University Systems
+- Global investment bank
 - Goodlord
 - Grainger & Worrall
 - Graphite Partners
@@ -488,6 +491,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - STEP Fusion
 - STONEMONT PARTNERS LIMITED
 - STORMX RECRUITMENT LIMITED
+- Sainsbury's Digital, Tech and Data
 - Samworth Brothers
 - Sanctuary Graduates & Apprentices
 - Satispay
