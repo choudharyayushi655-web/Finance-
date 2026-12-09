@@ -2333,4 +2333,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/fund-accountant/57662447 | Trace | Expert Accountancy & Finance Recruitment | Fund Accountant | London | posted: 2026-12-08 | note: via Reed
 - [ ] https://www.s1jobs.com/job/management-accountant-127861437 | S1Jobs | Management Accountant | Scotland | note: via S1Jobs
 
+- [ ] https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/XMLNAME-2027-Black-Heritage-M-A-Insight-Day_R3837 | Houlihan Lokey (Campus) | 2027 Black Heritage M&A Insight Day | London, UK | posted: 2026-12-09
+- [ ] https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Support-Specialist_JR_10042682-1 | Ayvens | Credit Support Specialist | Bristol CEC | posted: 2026-12-09
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Credit-Officer_261013900 | Citi | Credit Officer | London United Kingdom | posted: 2026-12-08
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Asset-Management---MRO-SME-Consultant_R00360631 | Accenture | Asset Management / MRO SME Consultant | London | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/emea-finance-analyst-at-spirax-group-4499093380 | Spirax Group | EMEA Finance Analyst | Cheltenham, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-business-partner-at-datapharm-4499043756 | Datapharm | FP&A Analyst / Business Partner | Leatherhead, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/consumer-credit-underwriter-at-ultimate-banking-4499880895 | Ultimate Banking | Consumer Credit Underwriter | Leicestershire, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/underwriting-portfolio-analyst-at-broaden-4486901371 | Broaden | Underwriting Portfolio Analyst | Bristol, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201 | Metis Search | Materials & Natural Resources Investment Banking Associate | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-financial-analyst-at-vni-finance-4497665508 | VNI Finance | Group Financial Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-accountant-finance-associate-at-wood-4497417876 | Wood | Associate Accountant / Finance Associate | Reading, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-quantity-surveyor-127862277 | S1Jobs | Quantity Surveyor Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/finance-analyst-127862399 | S1Jobs | Finance Analyst | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/financial-planning-analysis-analyst/ | via ScotJobsNet | Financial Planning & Analysis Analyst | Kincardineshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+
 ## Processed

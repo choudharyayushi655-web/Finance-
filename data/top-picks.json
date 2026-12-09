@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:54:41.604Z",
+ "generated_at": "2026-12-09T06:24:13.294Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 190,
+   "matching": 192,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 74,
+   "matching": 76,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -123,8 +123,20 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 43,
+   "matching": 44,
    "picks": [
+    {
+     "title": "2027 Black Heritage M&A Insight Day",
+     "company": "Houlihan Lokey",
+     "location": "London, UK",
+     "posted": "2026-12-09",
+     "url": "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/XMLNAME-2027-Black-Heritage-M-A-Insight-Day_R3837",
+     "score": 22,
+     "why": [
+      "M&A"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Investment Banking Analyst - London",
      "company": "GP Bullhound",
@@ -134,18 +146,6 @@
      "score": 20,
      "why": [
       "Investment Banking"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Valuations Analyst - Corporate Finance, global bank - Goodman Masson",
-     "company": "eFinancialCareers",
-     "location": "London",
-     "posted": "2026-12-03",
-     "url": "https://www.reed.co.uk/jobs/valuations-analyst-corporate-finance-global-bank-goodman-masson/57648736",
-     "score": 20,
-     "why": [
-      "Corporate Finance"
      ],
      "sponsor": true
     }
@@ -2928,11 +2928,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/local-financial-controller-junior-at-dfds-4482872824": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/market-risk-product-analyst/57562979": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4868,11 +4863,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2521": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811189": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5387,11 +5377,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 27
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-kennedy-pearce-consulting-4493436081": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/credit-strategy-analyst-at-iwoca-4494618453": {
    "id": "consulting",
@@ -6412,11 +6397,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-at-brock-decker-4496356663": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/real-estate-investment-analyst-associate-european-investor-london-at-edgworth-partners-4496390485": {
    "id": "real_estate",
@@ -7603,11 +7583,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/assistant-project-accountant-at-recruitme-4498966900": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.reed.co.uk/jobs/group-financial-controller/57653936": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8192,6 +8167,76 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/XMLNAME-2027-Black-Heritage-M-A-Insight-Day_R3837": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 22
+  },
+  "https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Support-Specialist_JR_10042682-1": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 5
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Credit-Officer_261013900": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Asset-Management---MRO-SME-Consultant_R00360631": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/emea-finance-analyst-at-spirax-group-4499093380": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-business-partner-at-datapharm-4499043756": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/consumer-credit-underwriter-at-ultimate-banking-4499880895": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/underwriting-portfolio-analyst-at-broaden-4486901371": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/group-financial-analyst-at-vni-finance-4497665508": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/associate-accountant-finance-associate-at-wood-4497417876": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-quantity-surveyor-127862277": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/finance-analyst-127862399": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://scotjobsnet.co.uk/job/financial-planning-analysis-analyst/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

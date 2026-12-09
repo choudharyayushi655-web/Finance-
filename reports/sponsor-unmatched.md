@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1156 firms checked, 554 matched, 602 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1160 firms checked, 556 matched, 604 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (602)
+## Not found (604)
 
 - 93 MGMT
 - AAA Global
@@ -506,6 +506,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sowena Group
 - Spectacled Bear AI
 - Spencer Clarke Group
+- Spirax Group
 - Standard Life plc
 - Stanford Real Estate Partners
 - Strand Hill
@@ -557,6 +558,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - UBS
 - UCEA - Family Office Group
 - UKPHARM LIMITED
+- Ultimate Banking
 - Undisclosed
 - Univar Solutions
 - VIA MATCH LIMITED

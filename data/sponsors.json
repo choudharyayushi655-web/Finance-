@@ -1542,6 +1542,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Datapharm": {
+   "licensed": true,
+   "register_name": "Datapharm Ltd",
+   "match": "exact"
+  },
   "De Beers Group": {
    "licensed": true,
    "register_name": "DE BEERS UK LIMITED",
@@ -4782,6 +4787,11 @@
    "register_name": "Sphere Digital Recruitment Limited",
    "match": "exact"
   },
+  "Spirax Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Splendid Hospitality Group": {
    "licensed": true,
    "register_name": "Splendid Hospitality Group LLP",
@@ -5302,6 +5312,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ultimate Banking": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Undisclosed": {
    "licensed": false,
    "register_name": null,
@@ -5605,6 +5620,11 @@
   "Wolseley Group": {
    "licensed": true,
    "register_name": "WOLSELEY UK LIMITED",
+   "match": "exact"
+  },
+  "Wood": {
+   "licensed": true,
+   "register_name": "Wood Group UK Limited",
    "match": "exact"
   },
   "Work.Life": {
