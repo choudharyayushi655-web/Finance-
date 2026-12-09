@@ -1237,6 +1237,11 @@
    "register_name": "Charles and Dean Limited",
    "match": "exact"
   },
+  "Chattertons Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Checkatrade": {
    "licensed": false,
    "register_name": null,
@@ -1702,6 +1707,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Eden Brown Synergy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Eden Scott": {
    "licensed": false,
    "register_name": null,
@@ -1943,6 +1953,11 @@
    "match": "prefix"
   },
   "Found-U": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Foundation Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2412,6 +2427,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Henderson Loggie": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Henry Schein One UK": {
    "licensed": true,
    "register_name": "HENRY SCHEIN ONE UK LIMITED",
@@ -2508,6 +2528,11 @@
    "match": "exact"
   },
   "Huntress": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Hygen Energy": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3132,6 +3157,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Lyle & Scott": {
+   "licensed": true,
+   "register_name": "Lyle & Scott ltd.",
+   "match": "exact"
+  },
   "M&G": {
    "licensed": true,
    "register_name": "M & G PlC",
@@ -3306,6 +3336,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Marshall Motor Group": {
+   "licensed": true,
+   "register_name": "Marshall Motor Group",
+   "match": "exact"
   },
   "Marshalls plc": {
    "licensed": true,
@@ -4602,6 +4637,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Scottish Friendly": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Scottish public sector": {
    "licensed": false,
    "register_name": null,
@@ -5706,6 +5746,11 @@
    "licensed": true,
    "register_name": "Zeller UK Limited",
    "match": "exact"
+  },
+  "Zenith Vehicles": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Zenobē": {
    "licensed": false,

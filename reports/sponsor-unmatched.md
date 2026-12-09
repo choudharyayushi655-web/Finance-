@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1160 firms checked, 556 matched, 604 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1169 firms checked, 558 matched, 611 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (604)
+## Not found (611)
 
 - 93 MGMT
 - AAA Global
@@ -142,6 +142,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Carr Lyons Search & Selection
 - Chalk Hill Group
 - Chambers and Partners
+- Chattertons Recruitment
 - Checkatrade
 - Checkout.com
 - City Recruitment Associates
@@ -195,6 +196,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Eaton Recruitment
 - Eaton Syalon Ltd
 - Echo
+- Eden Brown Synergy
 - Eden Scott
 - Edgworth Partners
 - Edward Mann
@@ -223,6 +225,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Foodbuy Group
 - Forge Talent
 - Found-U
+- Foundation Recruitment
 - Four Squared
 - Front Row Recruitment
 - Front Row Recruitment Ltd
@@ -276,6 +279,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Heap & Co - Accountancy & Finance Recruitment Specialists
 - Heathrow
 - HelloFresh
+- Henderson Loggie
 - High Finance (UK) Limited T/A HFG
 - Higher Capital Consulting
 - Hire Rightt - Executive Search & HR Advisory
@@ -286,6 +290,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Howden, A Chart Industries Company
 - Human Capital Partners Limited
 - Huntress
+- Hygen Energy
 - IAG Transform
 - IFS
 - IMC Trading
@@ -489,6 +494,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Scanlans Property Management
 - Scot Lewis Associates
 - ScotRail
+- Scottish Friendly
 - Scottish public sector
 - Scout Global
 - Seccl
@@ -598,6 +604,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Zachary Daniels
 - Zaz Ventures
 - Zego
+- Zenith Vehicles
 - Zenobē
 - Zygo People
 - abrdn

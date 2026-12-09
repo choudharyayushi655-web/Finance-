@@ -2348,4 +2348,24 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/finance-analyst-127862399 | S1Jobs | Finance Analyst | Scotland | note: via S1Jobs
 - [ ] https://scotjobsnet.co.uk/job/financial-planning-analysis-analyst/ | via ScotJobsNet | Financial Planning & Analysis Analyst | Kincardineshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 
+- [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84702 | BNY | Associate – Regulatory Reporting Production Accountant, EMEA | Manchester, Greater Manchester, United Kingdom | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-distinct-b-corp-4500265303 | Distinct | B Corp | Financial Analyst | Wakefield, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/debt-analyst-central-london-offices-at-chattertons-recruitment-4500247310 | Chattertons Recruitment | Debt Analyst - Central London Offices | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-12-month-ftc-at-zenith-vehicles-4500278240 | Zenith Vehicles | Credit Risk Analyst - 12 month FTC | Leeds, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-investment-analyst-german-speaking-at-foundation-recruitment-4497434877 | Foundation Recruitment | Real Estate Investment Analyst - German Speaking | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crossing-hurdles-4499334549 | Crossing Hurdles | Financial Analyst | Remote | United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-associate-energy-transition-at-hygen-energy-4500280042 | Hygen Energy | Commercial Finance Associate- Energy Transition | Oxford, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-fund-accounting-12-month-fixed-term-contract-at-scottish-friendly-4497966486 | Scottish Friendly | Investment Analyst - Fund Accounting - 12 month Fixed Term Contract | Glasgow, Scotland, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-acca-careers-4500268653 | ACCA Careers | Assistant Management Accountant | Greater Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lyle-scott-4497940551 | Lyle & Scott | Management Accountant | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-marshall-motor-group-4497961184 | Marshall Motor Group | Management Accountant | Peterborough, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-chartered-accountant-ca-2027-at-henderson-loggie-4500249019 | Henderson Loggie | Graduate Chartered Accountant (CA) 2027 | Dundee, Scotland, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-management-accountant-at-lyle-scott-4497946203 | Lyle & Scott | Junior Management Accountant | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/project-finance-assurance-accountant/57665095 | Eden Brown Synergy | Project Finance & Assurance Accountant | Swindon, Wiltshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-127865902 | S1Jobs | Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/regional-accountant-americas-127863457 | S1Jobs | Regional Accountant Americas | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/finance-analyst-operations-ftc-up-to-12-months/ | via ScotJobsNet | Finance Analyst – Operations (FTC up to 12 months) | Glasgow, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/regional-accountant-americas/ | via ScotJobsNet | Regional Accountant Americas | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/statutory-reporting-accountant-motherwell-ml1-1ru/ | via ScotJobsNet | Statutory Reporting Accountant – Motherwell, ML1 1RU | Lanarkshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+
 ## Processed
