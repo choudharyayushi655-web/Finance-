@@ -1757,6 +1757,11 @@
    "register_name": "Eleven Labs Ltd",
    "match": "exact"
   },
+  "Empirical Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Eni": {
    "licensed": true,
    "register_name": "ENI UK Limited",
@@ -4217,6 +4222,11 @@
    "register_name": "Propel Holdings Limited",
    "match": "exact"
   },
+  "Protection Group International": {
+   "licensed": true,
+   "register_name": "Protection UK Ltd",
+   "match": "exact"
+  },
   "Puma Capital Group": {
    "licensed": false,
    "register_name": null,
@@ -5701,6 +5711,11 @@
    "licensed": true,
    "register_name": "Wood Group UK Limited",
    "match": "exact"
+  },
+  "Woodland Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Work.Life": {
    "licensed": true,

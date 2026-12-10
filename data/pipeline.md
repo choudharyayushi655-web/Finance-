@@ -2385,5 +2385,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/commercial-analyst/57666828 | Pure Resourcing Solutions | Commercial Analyst | Bishop's Stortford, Hertfordshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/risk-analyst/57666227 | eFinancialCareers | Risk Analyst | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/investment-executive--private-equity/57666622 | Sharp Consultancy | Investment Executive – Private Equity | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-insurance-broker-at-woodland-partners-4497940935 | Woodland Partners | Financial Planning Analyst - Insurance Broker | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/prudential-risk-analyst-at-empirical-search-4497942628 | Empirical Search | Prudential Risk Analyst | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-protection-group-international-4500420618 | Protection Group International | Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/assistant-financial-services-accountant-127866588 | S1Jobs | Assistant Financial Services Accountant | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/associate-accountant-finance-associate/ | via ScotJobsNet | Associate Accountant / Finance Associate | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/group-finance-analyst/ | via ScotJobsNet | Group Finance Analyst | Glasgow, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/investment-operations-analyst/ | via ScotJobsNet | Investment Operations Analyst | Midlothian, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/accountant-uk-fuels/ | via ScotJobsNet | Accountant – UK Fuels | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/associate-accountant-healthcare-edinburgh-uk-edinburgh-scotland/ | via ScotJobsNet | Associate Accountant – Healthcare – Edinburgh, UK Edinburgh, Scotland | Midlothian, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 
 ## Processed
