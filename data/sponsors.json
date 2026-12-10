@@ -522,6 +522,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Austin Rose Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Auto Trader": {
    "licensed": true,
    "register_name": "Autotrader Limited",
@@ -883,6 +888,11 @@
    "match": "alias"
   },
   "Boutique investment bank": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Brellis Recruitment Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1737,6 +1747,11 @@
    "register_name": null,
    "match": "none"
   },
+  "EduExec Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Edward Mann": {
    "licensed": false,
    "register_name": null,
@@ -2302,6 +2317,11 @@
    "register_name": null,
    "match": "none"
   },
+  "HWM Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Haas F1 Team": {
    "licensed": false,
    "register_name": null,
@@ -2698,6 +2718,11 @@
    "match": "exact"
   },
   "Insight Recruitment Solutions Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Insight Recruitment Solutions Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3313,6 +3338,11 @@
    "match": "alias"
   },
   "Manpower": {
+   "licensed": true,
+   "register_name": "Manpower UK Limited",
+   "match": "exact"
+  },
+  "Manpower UK": {
    "licensed": true,
    "register_name": "Manpower UK Limited",
    "match": "exact"
@@ -3938,6 +3968,11 @@
    "match": "none"
   },
   "Otto James Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "P&L Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4646,6 +4681,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Sanctuary": {
+   "licensed": true,
+   "register_name": "Sanctuary Ltd",
+   "match": "exact"
   },
   "Sanctuary Graduates & Apprentices": {
    "licensed": false,
@@ -5537,6 +5577,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Verastar": {
+   "licensed": true,
+   "register_name": "Verastar Limited",
+   "match": "exact"
+  },
   "Verlume": {
    "licensed": true,
    "register_name": "Verlume Ltd",
@@ -5563,6 +5608,11 @@
    "match": "exact"
   },
   "Viatris": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Vickerstock": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5781,6 +5831,11 @@
    "licensed": true,
    "register_name": "Yorkshire Building Society",
    "match": "exact"
+  },
+  "Your Golf Travel": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "ZIGUP": {
    "licensed": false,

@@ -2402,4 +2402,29 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127870642 | PFC Careers Limited | Quantity Surveyor | Falkirk, Scotland | posted: 2026-12-10 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127870641 | CONTRACT SCOTLAND LIMITED | Assistant Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-10 | note: via S1Jobs
 
+- [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/London-UK/Portfolio-Valuations---OTC-Derivatives-Analyst_333196-1 | S&P Global | Portfolio Valuations - OTC Derivatives Analyst | London, UK | posted: 2026-12-08
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801834543&domain=morganstanley.com | Morgan Stanley | Investment Banking Division - Consumer Retail Group - Associate | London, United Kingdom | posted: 2026-12-10
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-sanctuary-4500811161 | Sanctuary | Finance Analyst | Worcester, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-manpower-uk-4500802370 | Manpower UK | Finance Analyst | Coventry, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-your-golf-travel-4499707604 | Your Golf Travel | Finance Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-vitae-financial-recruitment-4498758037 | Vitae Financial Recruitment | Financial Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-vickerstock-4498727049 | Vickerstock | Management Accountant | Dungannon, Northern Ireland, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-business-partner-at-insight-recruitment-solutions-ltd-4498777133 | Insight Recruitment Solutions Ltd | Financial Analyst/Business Partner | City Of London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-and-debt-investigator-at-verastar-4499691977 | Verastar | Credit Risk and Debt Investigator | Sale, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-investment-analyst-at-caravel-4498763053 | Caravel | Real Estate Investment Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-portfolio-analyst-hedge-fund-at-ocr-alpha-4500818649 | OCR Alpha | Junior Portfolio Analyst - Hedge Fund | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/bloomberg-intelligence-european-autos-research-analyst-at-bloomberg-4498741245 | Bloomberg | Bloomberg Intelligence European Autos Research Analyst | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/denmark-investment-banking-analyst-ldn-global-advisory-at-rothschild-co-4500849445 | Rothschild & Co | Denmark Investment Banking, Analyst, LDN, Global Advisory | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-exec-m-a-at-austin-rose-associates-4498718281 | Austin Rose Associates | Corporate Finance Exec M&A | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ceemea-emerging-markets-investment-banking-associate-at-deutsche-bank-4500894005 | Deutsche Bank | CEEMEA (Emerging Markets) Investment Banking Associate | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-brellis-recruitment-limited-4498769123 | Brellis Recruitment Limited | Management Accountant | Kidlington, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-unit-management-accountant-peterborough-uk-at-hwm-global-4492054656 | HWM Global | Business Unit Management Accountant - Peterborough, UK | Pitsford, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst-business-partner/57671253 | Insight Recruitment Solutions Limited | FInance Analyst / Business Partner | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57670780 | Vitae Financial Recruitment Limited | Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-financial-controller/57675887 | Harper May Ltd | Group Financial Controller | Settlement of Edinburgh, St. Helena, Tristan da Cunha | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57675384 | EduExec Recruitment Limited | Management Accountant | Notting Hill, London | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-127870683 | P&L Recruitment Ltd | Accountant | Glasgow Area, Scotland | posted: 2026-12-10 | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/interim-management-accountant/ | via ScotJobsNet | Interim Management Accountant | Lanarkshire, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/trainee-accountant/ | via ScotJobsNet | Trainee Accountant | Glasgow, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
+
 ## Processed

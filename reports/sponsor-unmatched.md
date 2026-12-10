@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1182 firms checked, 563 matched, 619 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1193 firms checked, 566 matched, 627 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (619)
+## Not found (627)
 
 - 93 MGMT
 - AAA Global
@@ -70,6 +70,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atom Bank
 - Attic Recruitment Limited
 - Attribution Search
+- Austin Rose Associates
 - Aviary Consulting
 - Avove Utilities
 - Axon Moore Group Ltd
@@ -101,6 +102,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bolton Associates
 - Booker
 - Boutique investment bank
+- Brellis Recruitment Limited
 - BrewDog
 - Brewer Morris
 - BrightPath HR
@@ -200,6 +202,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Eden Brown Synergy
 - Eden Scott
 - Edgworth Partners
+- EduExec Recruitment Limited
 - Edward Mann
 - Elevation Recruitment Group
 - Empirical Search
@@ -263,6 +266,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - HFG Insurance Recruitment
 - HSBC Innovation Banking
 - HW Finance
+- HWM Global
 - Haas F1 Team
 - Halliday Marx
 - Handpicked Recruitment
@@ -305,6 +309,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Infinite Talent
 - Infrassocs
 - Insight Recruitment Solutions Limited
+- Insight Recruitment Solutions Ltd
 - Insite Energy
 - Integris
 - Interactive Investor (alias not on current register (interactive investor services ltd))
@@ -424,6 +429,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Orla Rose Associates
 - Orso Search
 - Otto James Consulting
+- P&L Recruitment Ltd
 - PA Consulting
 - PARALLEL RECRUITMENT LTD
 - PER
@@ -589,6 +595,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vero Recruitment
 - Vertex Associates - Accountancy and Finance Recruitment
 - Viatris
+- Vickerstock
 - Vistry Group
 - Vitae Financial Recruitment
 - Vitae Financial Recruitment Limited
@@ -608,6 +615,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - XPS Group
 - YO HR Consultancy
 - Yolk Recruitment Ltd
+- Your Golf Travel
 - ZIGUP
 - Zachary Daniels
 - Zaz Ventures
