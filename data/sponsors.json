@@ -2377,6 +2377,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Harrods": {
+   "licensed": true,
+   "register_name": "Harrods Ltd",
+   "match": "exact"
+  },
   "Harvey": {
    "licensed": true,
    "register_name": "Harvey AI UK Ltd",
@@ -2833,6 +2838,11 @@
    "match": "exact"
   },
   "Joblet-AI": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Jobs via eFinancialCareers": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3948,6 +3958,11 @@
    "match": "prefix"
   },
   "PER": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "PFC Careers Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"

@@ -2394,5 +2394,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/investment-operations-analyst/ | via ScotJobsNet | Investment Operations Analyst | Midlothian, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/accountant-uk-fuels/ | via ScotJobsNet | Accountant – UK Fuels | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/associate-accountant-healthcare-edinburgh-uk-edinburgh-scotland/ | via ScotJobsNet | Associate Accountant – Healthcare – Edinburgh, UK Edinburgh, Scotland | Midlothian, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-finatal-4500689056 | Finatal | Group FP&A Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jobs-via-efinancialcareers-4500693122 | Jobs via eFinancialCareers | Interim Corporate Strategy Associate (12 month FTC) | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-harrods-4500672444 | Harrods | Finance Graduate | Hammersmith, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst-temporary/57669023 | Talentedge | Finance Analyst (Temporary) | Hammersmith, London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/long-term-financial-planning-treasury-accountant/57669133 | Robertson Bell | Long Term Financial Planning & Treasury Accountant | Bristol, Avon | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127870642 | PFC Careers Limited | Quantity Surveyor | Falkirk, Scotland | posted: 2026-12-10 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127870641 | CONTRACT SCOTLAND LIMITED | Assistant Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-10 | note: via S1Jobs
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:26:42.677Z",
+ "generated_at": "2026-12-10T10:06:41.081Z",
  "order": [
   "finance",
   "credit",
@@ -277,20 +277,10 @@
    "cv": "Credit CV",
    "score": 15
   },
-  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/ED3---20-Brandon-Street-Edinburgh/Associate--Portfolio-Analytics---Reporting--PFS_R265358": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 5
-  },
   "https://mfs.wd1.myworkdayjobs.com/mfs-careers/job/London/EMEA-Rates-Trader_MFS-231851": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://mfs.wd1.myworkdayjobs.com/mfs-careers/job/London/Equity-Research-Analyst_MFS-231918": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 28
   },
   "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Quantitative-Analytics-Associate-Graduate-Programme-London_JR-0000129352": {
    "id": "other",
@@ -356,11 +346,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 22
-  },
-  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Associate--Real-Estate-Asset-Management_R7935-1": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 19
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210771123": {
    "id": "investment",
@@ -1257,11 +1242,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/reinsurance-protection-assistant-accountant-at-standard-life-plc-4488408328": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-fauna-flora-4479347920": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1837,17 +1817,7 @@
    "cv": "Credit CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/investment-strategy-analyst-at-alignerr-4489405468": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-ai-researcher-at-alignerr-4489189865": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/graduate-corporate-finance-analyst-at-graphite-partners-4489433772": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
@@ -6657,11 +6627,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-fig-at-liberty-bridge-partners-4497028999": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
-  },
   "https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002": {
    "id": "credit",
    "cv": "Credit CV",
@@ -7592,11 +7557,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://marex.breezy.hr/p/26c685a2a81101-operational-risk-associate-vn3387": {
    "id": "credit",
    "cv": "Credit CV",
@@ -8396,6 +8356,41 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-finatal-4500689056": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jobs-via-efinancialcareers-4500693122": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/finance-graduate-at-harrods-4500672444": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/finance-analyst-temporary/57669023": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/long-term-financial-planning-treasury-accountant/57669133": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127870642": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/assistant-quantity-surveyor-127870641": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
