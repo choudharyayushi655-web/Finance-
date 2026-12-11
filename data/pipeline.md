@@ -2442,5 +2442,22 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/investment-research-analyst/57676974 | Agreus Limited | Investment/Research Analyst | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/fp-a-data-modeller/57677119 | HW Finance | FP&A / Data Modeller | Manchester Airport, Cheshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57677096 | RD Financial Recruitment | Management Accountant | Windsor, Berkshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-targetjobs-uk-4500152552 | targetjobs UK | Graduate FP&A Analyst | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-analysis-analyst-at-gowling-wlg-4501364956 | Gowling WLG | Financial Reporting & Analysis Analyst | Birmingham, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-multiverse-4499185519 | Multiverse | Commercial Finance Analyst | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-filtronic-4501337987 | Filtronic | Finance Analyst | Sedgefield, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-broadcast-programming-production-at-news-uk-4501375735 | News UK | Management Accountant - Broadcast programming & production | Peterborough, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ratings-associate-structured-finance-group-at-moody-s-corporation-4501333868 | Moody's Corporation | Ratings Associate Structured Finance Group | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-strategy-analyst-at-barclays-4499182424 | Barclays | Credit Risk Strategy Analyst | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-accountant-%E2%80%93-asset-management-at-scot-lewis-associates-4501361882 | Scot Lewis Associates | Operational Accountant – Asset Management | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-integra-talent-group-4501346280 | Integra Talent Group | Management Accountant | Borehamwood, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-acuity-associates-4501372025 | Acuity Associates | Management Accountant | Manchester, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/trading-accountant/57678285 | Handpicked Recruitment Limited | Trading Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57678943 | Astute Recruitment Ltd | Assistant Management Accountant | Leicester, Leicestershire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57677450 | Tribal Tech Limited | Management Accountant | Borehamwood, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57678253 | Ethos Talent | Management Accountant | Northampton, Northamptonshire | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/finance-associate-2/ | via ScotJobsNet | Finance Associate | Midlothian, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/investment-analyst-fund-accounting-12-month-fixed-term-contract/ | via ScotJobsNet | Investment Analyst – Fund Accounting – 12 month Fixed Term Contract | Glasgow, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/eg263548-management-accountant/ | via ScotJobsNet | EG263548 – Management Accountant | Aberdeenshire, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
 
 ## Processed

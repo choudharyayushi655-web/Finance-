@@ -182,6 +182,11 @@
    "register_name": "Accu Limited",
    "match": "exact"
   },
+  "Acuity Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Addington Ball Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
@@ -491,6 +496,11 @@
    "licensed": true,
    "register_name": "AstraZeneca UK Limited",
    "match": "alias"
+  },
+  "Astute Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Atari": {
    "licensed": false,
@@ -1827,6 +1837,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ethos Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Euro Car Parts Ltd.": {
    "licensed": false,
    "register_name": null,
@@ -1901,6 +1916,11 @@
    "licensed": true,
    "register_name": "FIL Investment Management Limited",
    "match": "alias"
+  },
+  "Filtronic": {
+   "licensed": true,
+   "register_name": "Filtronic plc",
+   "match": "exact"
   },
   "Fin Search": {
    "licensed": false,
@@ -2733,6 +2753,11 @@
    "match": "none"
   },
   "Insite Energy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Integra Talent Group": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5413,6 +5438,11 @@
    "match": "exact"
   },
   "Trial Balance Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Tribal Tech Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"
