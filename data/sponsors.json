@@ -217,6 +217,11 @@
    "register_name": "Agora Talent Limited",
    "match": "exact"
   },
+  "Agreus Limited": {
+   "licensed": true,
+   "register_name": "Agreus Limited",
+   "match": "exact"
+  },
   "Aila Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -4357,6 +4362,11 @@
    "register_name": "RBC Group",
    "match": "exact"
   },
+  "RD Financial Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "RG Consultancy Ltd": {
    "licensed": false,
    "register_name": null,
@@ -5542,6 +5552,11 @@
    "register_name": "VANGUARD BUILDING COMPLIANCE LIMITED",
    "match": "alias"
   },
+  "Vanilla Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Vecta": {
    "licensed": false,
    "register_name": null,
@@ -5551,6 +5566,11 @@
    "licensed": true,
    "register_name": "Venn Partners LLP",
    "match": "prefix"
+  },
+  "Vennbridge": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Ventula Consulting": {
    "licensed": false,

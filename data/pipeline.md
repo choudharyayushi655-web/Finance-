@@ -2431,4 +2431,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-amp-a-analyst-at-william-grant-sons-4499712762 | William Grant & Sons | FP&amp;A Analyst | Richmond Upon Thames, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-broaden-4498742647 | Broaden | Management Accountant | Bristol, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 
+- [ ] https://marex.breezy.hr/p/00f28418fb5501-application-support-analyst-capital-markets | Marex | Application Support Analyst / Capital Markets | London, GB, United Kingdom, Remote | posted: 2026-12-11
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-vanilla-recruitment-4498706722 | Vanilla Recruitment | Financial Analyst | Oakham, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-gleeson-recruitment-group-4501335363 | Gleeson Recruitment Group | Finance Analyst | Warwickshire, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622 | Swiss Re | Portfolio Management Analyst - Graduate | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-controller-valuations-private-equity-at-93-mgmt-4500854148 | 93 MGMT | Fund Controller - Valuations | Private Equity | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-finance-analyst-private-equity-aca-at-93-mgmt-4500850132 | 93 MGMT | Fund Finance Analyst | Private Equity | ACA | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-hedge-fund-london-uk-at-vennbridge-4500839497 | Vennbridge | Assistant Accountant - Hedge Fund - London, UK | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-brewdog-4500132104 | BrewDog | Treasury Assistant | Aberdeenshire, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/investment-research-analyst/57676974 | Agreus Limited | Investment/Research Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fp-a-data-modeller/57677119 | HW Finance | FP&A / Data Modeller | Manchester Airport, Cheshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57677096 | RD Financial Recruitment | Management Accountant | Windsor, Berkshire | note: via Reed
+
 ## Processed

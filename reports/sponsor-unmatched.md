@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1193 firms checked, 566 matched, 627 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1197 firms checked, 567 matched, 630 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (627)
+## Not found (630)
 
 - 93 MGMT
 - AAA Global
@@ -463,6 +463,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Quanex
 - Quantum Search Group
 - Quilter Cheviot
+- RD Financial Recruitment
 - RG Consultancy Ltd
 - RJC Group
 - Radley Green
@@ -585,7 +586,9 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - VNI Finance
 - Valeo Foods UK
 - Valuations
+- Vanilla Recruitment
 - Vecta
+- Vennbridge
 - Ventula Consulting
 - Venture Recruitment Partners
 - Veolia
