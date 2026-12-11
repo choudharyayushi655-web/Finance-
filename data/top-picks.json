@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:58:09.109Z",
+ "generated_at": "2026-12-11T04:02:33.815Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 195,
+   "matching": 184,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 75,
+   "matching": 73,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 27,
+   "matching": 24,
    "picks": [
     {
      "title": "Bloomberg Intelligence European Autos Research Analyst",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 43,
+   "matching": 40,
    "picks": [
     {
      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
@@ -185,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 15,
+   "matching": 14,
    "picks": [
     {
      "title": "Investment Analyst - Real Estate",
@@ -217,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 16,
+   "matching": 14,
    "picks": [
     {
      "title": "Associate, Fund Accountant",
@@ -1512,11 +1512,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/fund-accountant-at-cobalt-recruitment-4487139838": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/fund-controller-private-credit-central-london-tc-up-to-%C2%A3140k-at-mondrian-alpha-4487144523": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2037,11 +2032,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-january-2027-at-tui-4489941298": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-colgate-palmolive-4488699009": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2541,16 +2531,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Customer-Data-Strategy-Consultant_R00346003": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-thg-4489561644": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-premier-foods-4472770244": {
    "id": "credit",
@@ -3862,11 +3842,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-associate-gp-stakes-fund-launches-at-edgworth-partners-4492047212": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-goodman-masson-4492138390": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3876,11 +3851,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/capital-investment-accountant-at-ivy-rock-partners-4492023368": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/management-accountant-welsh-desirable-at-acca-careers-4492149548": {
    "id": "finance",
@@ -5482,11 +5452,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 25
   },
-  "https://www.linkedin.com/jobs/view/research-analyst-at-impax-asset-management-4495013622": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/global-banking-markets-investment-banking-classic-tmt-analyst-london-at-goldman-sachs-4495019503": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5495,11 +5460,6 @@
   "https://www.linkedin.com/jobs/view/2027-global-investment-banking-analyst-program-full-time-london-at-jpmorganchase-4470666717": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-bruin-4493819517": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 15
   },
   "https://www.linkedin.com/jobs/view/emea-product-administration-nav-valuation-oversight-associate-at-jpmorganchase-4487505275": {
@@ -7582,11 +7542,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-amazon-leo-at-amazon-4499421119": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-spectrum-brands-uk-limited-4496465845": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7611,11 +7566,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 27
-  },
-  "https://www.linkedin.com/jobs/view/analyst-asset-management-private-equity-at-global-university-systems-4499254493": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-itv-4496479451": {
    "id": "finance",
@@ -8471,6 +8421,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://careers.moodys.com/en/job/london/ratings-associate-structured-finance-group/49841/104452649952": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/fp-amp-a-analyst-at-william-grant-sons-4499712762": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-broaden-4498742647": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

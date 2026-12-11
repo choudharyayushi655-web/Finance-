@@ -2427,4 +2427,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/interim-management-accountant/ | via ScotJobsNet | Interim Management Accountant | Lanarkshire, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/trainee-accountant/ | via ScotJobsNet | Trainee Accountant | Glasgow, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
 
+- [ ] https://careers.moodys.com/en/job/london/ratings-associate-structured-finance-group/49841/104452649952 | Moody's | Ratings Associate Structured Finance Group | London, England
+- [ ] https://www.linkedin.com/jobs/view/fp-amp-a-analyst-at-william-grant-sons-4499712762 | William Grant & Sons | FP&amp;A Analyst | Richmond Upon Thames, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-broaden-4498742647 | Broaden | Management Accountant | Bristol, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+
 ## Processed
