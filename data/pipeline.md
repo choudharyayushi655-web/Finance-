@@ -2478,5 +2478,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/business-rates-debt-management-officer-127882820 | S1Jobs | Business Rates Debt Management Officer | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/statutory-accountant-fully-qualified-127882175 | S1Jobs | Statutory Accountant Fully Qualified | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127880839 | S1Jobs | Managing Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-specialist-at-nhs-national-services-scotland-4501560092 | NHS National Services Scotland | Finance Analyst / Specialist | Edinburgh, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-partner-at-clarks-4499510061 | Clarks | Credit Partner | Street, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-risk-analyst-12-month-ftc-at-davies-north-america-4501521547 | Davies North America | Quantitative Risk Analyst (12 month FTC) | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-%E2%80%93-real-estate-capital-markets-at-anonymous-4499571388 | Anonymous | Associate – Real Estate Capital Markets | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-william-blair-4437622721 | William Blair | Investment Banking Associate, Technology | London, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/graduate-finance-analyst-2/ | via ScotJobsNet | Graduate Finance Analyst | Angus Forfar, Scotland | posted: 2026-12-12 | note: via ScotJobsNet
 
 ## Processed

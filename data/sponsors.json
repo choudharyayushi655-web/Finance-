@@ -352,6 +352,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Anonymous": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Anonymous Company Profile": {
    "licensed": false,
    "register_name": null,
@@ -1327,6 +1332,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Clarks": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Clarkson Owens Recruitment Limited": {
    "licensed": false,
    "register_name": null,
@@ -1601,6 +1611,11 @@
    "licensed": true,
    "register_name": "Datapharm Ltd",
    "match": "exact"
+  },
+  "Davies North America": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "De Beers Group": {
    "licensed": true,
@@ -3785,6 +3800,11 @@
   "NHS Ayrshire & Arran": {
    "licensed": true,
    "register_name": "NHS Ayrshire and Arran",
+   "match": "exact"
+  },
+  "NHS National Services Scotland": {
+   "licensed": true,
+   "register_name": "NHS National Services Scotland",
    "match": "exact"
   },
   "Nasdaq": {
