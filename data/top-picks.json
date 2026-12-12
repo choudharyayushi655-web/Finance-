@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:25:02.746Z",
+ "generated_at": "2026-12-12T11:39:53.701Z",
  "order": [
   "finance",
   "credit",
@@ -1899,11 +1899,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-sheridan-maine-accounting-audit-tax-recruitment-4487487470": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-the-university-of-manchester-4488392694": {
    "id": "finance",
@@ -5945,11 +5940,6 @@
    "cv": "Equity CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-marks-sattin-4494532405": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-anne-corder-recruitment-4496345011": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7640,11 +7630,6 @@
    "cv": "Credit CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/equity-research-associate-european-asset-management-firm-london-at-greenwich-partners-4499832732": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/corporate-finance-m-a-associate-at-headpoint-advisors-4499829508": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -8489,6 +8474,56 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/credit-risk-and-debt-investigator-at-clear-business-4500544041": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-stephenson-executive-search-4499156407": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57680029": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/portfolio-valuations-otc-derivatives-analyst/57666181": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/commercial-trading-analyst/57677804": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/postdoctoral-quantitative-researcher/57668761": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/project-accountant/57674695": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/business-rates-debt-management-officer-127882820": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/statutory-accountant-fully-qualified-127882175": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/managing-quantity-surveyor-127880839": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

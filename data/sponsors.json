@@ -1332,6 +1332,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Clear Business": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ClearBank": {
    "licensed": true,
    "register_name": "ClearBank Group Holdings Limited",
@@ -2627,6 +2632,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hyered": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hygen Energy": {
    "licensed": false,
    "register_name": null,
@@ -2836,6 +2846,11 @@
    "licensed": true,
    "register_name": "JAC Recruitment (UK) Limited",
    "match": "exact"
+  },
+  "JANE GORSE RECRUITMENT LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "JAS LETTINGS & MANAGEMENT LTD": {
    "licensed": false,
@@ -3151,6 +3166,11 @@
    "licensed": true,
    "register_name": "Leonardo UK Ltd",
    "match": "exact"
+  },
+  "Leonardo SpA": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Liberis": {
    "licensed": true,
@@ -4387,6 +4407,11 @@
    "register_name": "Qube Research & Technologies Limited",
    "match": "alias"
   },
+  "Quest Search and Selection Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Quilter": {
    "licensed": true,
    "register_name": "Quilter Business Services Ltd",
@@ -5032,6 +5057,11 @@
    "register_name": "Stephens Europe Limited",
    "match": "exact"
   },
+  "Stephenson Executive Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Stifel": {
    "licensed": true,
    "register_name": "Stifel Nicolaus Europe Limited",
@@ -5561,6 +5591,11 @@
    "licensed": true,
    "register_name": "Universal Music Operations Ltd",
    "match": "alias"
+  },
+  "University of Oxford": {
+   "licensed": true,
+   "register_name": "University of Oxford",
+   "match": "exact"
   },
   "VIA MATCH LIMITED": {
    "licensed": false,

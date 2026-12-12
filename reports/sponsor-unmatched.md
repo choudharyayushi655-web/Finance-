@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1207 firms checked, 571 matched, 636 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1214 firms checked, 572 matched, 642 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (636)
+## Not found (642)
 
 - 93 MGMT
 - AAA Global
@@ -153,6 +153,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - City Recruitment Associates
 - CityGrad
 - Clarkson Owens Recruitment Limited
+- Clear Business
 - ClearScore
 - Clearwater People Solutions Ltd
 - Client Server
@@ -302,6 +303,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Howden, A Chart Industries Company
 - Human Capital Partners Limited
 - Huntress
+- Hyered
 - Hygen Energy
 - IAG Transform
 - IFS
@@ -320,6 +322,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Interactive Investor (alias not on current register (interactive investor services ltd))
 - Inventum Group
 - Ivy Rock Partners
+- JANE GORSE RECRUITMENT LIMITED
 - JAS LETTINGS & MANAGEMENT LTD
 - JFD Global
 - JJ SEARCH LIMITED
@@ -354,6 +357,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Larbey Evans
 - Latus Group
 - Lemonade
+- Leonardo SpA
 - Liberty Bridge Partners
 - Lightsource bp
 - Lightspeed Commerce
@@ -467,6 +471,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Qh4 Consulting
 - Quanex
 - Quantum Search Group
+- Quest Search and Selection Ltd
 - Quilter Cheviot
 - RD Financial Recruitment
 - RG Consultancy Ltd
@@ -534,6 +539,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Spirax Group
 - Standard Life plc
 - Stanford Real Estate Partners
+- Stephenson Executive Search
 - Strand Hill
 - Succeed Recruitment Solutions
 - Summit Energy Europe

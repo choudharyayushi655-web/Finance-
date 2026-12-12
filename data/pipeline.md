@@ -2467,5 +2467,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-france-fig-associate-at-morgan-stanley-4466877888 | Morgan Stanley | Investment Banking - France FIG - Associate | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/qualified-management-accountant-at-ethos-4500544053 | Ethos | Qualified Management Accountant | Kettering, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/finance-business-partner-127877511 | ScotRail | Finance Business Partner | Glasgow Area, Scotland | posted: 2026-12-12 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-and-debt-investigator-at-clear-business-4500544041 | Clear Business | Credit Risk and Debt Investigator | Sale, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-stephenson-executive-search-4499156407 | Stephenson Executive Search | Management Accountant | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-music-entertainment-at-hyered-4501376530 | Hyered | Assistant Accountant | Music & Entertainment | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57680029 | JANE GORSE RECRUITMENT LIMITED | Assistant Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-valuations-otc-derivatives-analyst/57666181 | eFinancialCareers | Portfolio Valuations - OTC Derivatives Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/commercial-trading-analyst/57677804 | Quest Search and Selection Ltd | Commercial Trading Analyst | London | posted: 2026-12-11 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/postdoctoral-quantitative-researcher/57668761 | University of Oxford | Postdoctoral Quantitative Researcher | Oxford, Oxfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/project-accountant/57674695 | Leonardo SpA | Project Accountant | Edinburgh, Midlothian | posted: 2026-12-11 | note: via Reed
+- [ ] https://www.s1jobs.com/job/business-rates-debt-management-officer-127882820 | S1Jobs | Business Rates Debt Management Officer | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/statutory-accountant-fully-qualified-127882175 | S1Jobs | Statutory Accountant Fully Qualified | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127880839 | S1Jobs | Managing Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
