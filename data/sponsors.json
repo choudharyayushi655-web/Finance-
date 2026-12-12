@@ -1432,6 +1432,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Confidential Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Connect Recruitment Consultants Ltd.": {
    "licensed": false,
    "register_name": null,
@@ -1837,6 +1842,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ethos": {
+   "licensed": true,
+   "register_name": "Ethos-tech ltd",
+   "match": "prefix"
+  },
   "Ethos Talent": {
    "licensed": false,
    "register_name": null,
@@ -2101,6 +2111,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "GE Vernova": {
+   "licensed": true,
+   "register_name": "GE Vernova International LLC",
+   "match": "exact"
   },
   "GH Resourcing limited": {
    "licensed": false,
@@ -4496,6 +4511,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Rider Levett Bucknall RLB": {
+   "licensed": true,
+   "register_name": "Rider Levett Bucknall UK Limited",
+   "match": "similar (0.92)"
   },
   "Right People Recruitment Solutions": {
    "licensed": false,

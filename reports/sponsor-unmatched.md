@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1203 firms checked, 568 matched, 635 not found.
+Register: downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1207 firms checked, 571 matched, 636 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (635)
+## Not found (636)
 
 - 93 MGMT
 - AAA Global
@@ -164,6 +164,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Collins Aerospace
 - Computershare UK
 - Confidential
+- Confidential Global
 - Connect Recruitment Consultants Ltd.
 - Connells Survey and Valuation
 - Conrad Consulting
@@ -642,7 +643,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (77)
+## Matched automatically by close name; worth a glance (79)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -665,6 +666,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Duco → Duco Technology Limited (prefix)
 - EQT Group → EQT Partners Limited (prefix)
 - Element Materials Technology → ELEMENT MATERIALS TECHNOLOGY SHARED SERVICES LIMITED (prefix)
+- Ethos → Ethos-tech ltd (prefix)
 - Form3 → Form3 Technology Limited (prefix)
 - GP Bullhound → GP Bullhound Corporate Finance Ltd (prefix)
 - Griffin → Griffin Bank Ltd (prefix)
@@ -704,6 +706,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Plum → Plum Fintech (prefix)
 - Quantum → Quantum Services Management Ltd (prefix)
 - Radius → Radius Systems Limited (prefix)
+- Rider Levett Bucknall RLB → Rider Levett Bucknall UK Limited (similar (0.92))
 - SEI → SEI Investments (Europe) Ltd (prefix)
 - SMBC → SMBC Bank International plc (prefix)
 - Silverfin → Silverfin Software Ltd (prefix)

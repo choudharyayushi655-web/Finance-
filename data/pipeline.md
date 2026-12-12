@@ -2459,5 +2459,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/finance-associate-2/ | via ScotJobsNet | Finance Associate | Midlothian, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/investment-analyst-fund-accounting-12-month-fixed-term-contract/ | via ScotJobsNet | Investment Analyst – Fund Accounting – 12 month Fixed Term Contract | Glasgow, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/eg263548-management-accountant/ | via ScotJobsNet | EG263548 – Management Accountant | Aberdeenshire, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/fp-a-data-and-automation-analyst-at-rider-levett-bucknall-rlb-4473268159 | Rider Levett Bucknall RLB | FP&A Data and Automation Analyst | London, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-global-payments-inc-4501528767 | Global Payments Inc. | Credit Analyst | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-emerging-market-credit-at-confidential-global-4501385302 | Confidential Global | Investment Analyst – Emerging Market Credit | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/opportunistic-credit-investment-professional-london-at-confidential-global-4501392019 | Confidential Global | Opportunistic Credit, Investment Professional - London | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-development-m-a-associate-at-ge-vernova-4500179541 | GE Vernova | Business Development/M&A Associate | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-france-fig-associate-at-morgan-stanley-4466877888 | Morgan Stanley | Investment Banking - France FIG - Associate | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/qualified-management-accountant-at-ethos-4500544053 | Ethos | Qualified Management Accountant | Kettering, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/finance-business-partner-127877511 | ScotRail | Finance Business Partner | Glasgow Area, Scotland | posted: 2026-12-12 | note: via S1Jobs
 
 ## Processed
