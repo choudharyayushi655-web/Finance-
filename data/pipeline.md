@@ -2493,5 +2493,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57671645 | Hays Specialist Recruitment Limited | Assistant Management Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57670580 | Michael Page Finance | Interim Management Accountant | Tunbridge Wells, Kent | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57679786 | Bright Horizons | Finance Analyst | Northampton, Northamptonshire | posted: 2026-12-12 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-bruin-4499905113 | Bruin | Commercial Analyst | Salford, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-portfolio-group-xva-pricing-capital-solutions-emea-associate-at-jpmorganchase-4477860979 | JPMorganChase | Credit Portfolio Group - XVA Pricing & Capital Solutions EMEA - Associate | Greater London, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-leveraged-finance-capital-markets-at-wells-fargo-4501778628 | Wells Fargo | Analyst, Leveraged Finance Capital Markets | City Of London, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/qualified-accountant-%E2%80%93-cima-acca-aca-at-ethos-4500915542 | Ethos | Qualified Accountant – CIMA ACCA ACA | Weldon, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-baker-charles-4494643706 | Baker Charles | Financial Accountant | London Area, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526 | targetjobs UK | Graduate Trainee Accountant - ACA & ACA/CTA - September 2027 Start | Bristol, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-trader-graduate-2027-at-susquehanna-international-group-4438424006 | Susquehanna International Group | Quantitative Trader - Graduate: 2027 | London, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/project-accountant-127890005 | S1Jobs | Project Accountant | Scotland | note: via S1Jobs
 
 ## Processed

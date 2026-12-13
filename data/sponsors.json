@@ -5162,6 +5162,11 @@
    "register_name": "Susquehanna UK Limited",
    "match": "exact"
   },
+  "Susquehanna International Group": {
+   "licensed": true,
+   "register_name": "Susquehanna UK Limited",
+   "match": "exact"
+  },
   "Swiss Re": {
    "licensed": true,
    "register_name": "Swiss Re Services Ltd",
@@ -5871,6 +5876,11 @@
    "licensed": true,
    "register_name": "Wellington Management International Limited",
    "match": "alias"
+  },
+  "Wells Fargo": {
+   "licensed": true,
+   "register_name": "Wells Fargo Bank N.A.",
+   "match": "prefix"
   },
   "Wesco": {
    "licensed": false,
