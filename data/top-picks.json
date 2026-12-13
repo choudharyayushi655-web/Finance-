@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:57:39.045Z",
+ "generated_at": "2026-12-13T03:27:52.668Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 173,
+   "matching": 169,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 71,
+   "matching": 66,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 42,
+   "matching": 41,
    "picks": [
     {
      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
@@ -152,7 +152,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 11,
+   "matching": 10,
    "picks": [
     {
      "title": "Credit Risk Strategy Analyst",
@@ -215,7 +215,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 14,
+   "matching": 13,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -5545,11 +5545,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-henry-schein-one-uk-4495801566": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/credit-associate-leading-global-investment-platform-london-uk-at-per-4486759775": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5618,7 +5613,7 @@
   "https://www.reed.co.uk/jobs/debt-capital-transactions-analyst-london/57619552": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 12
+   "score": 9
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-de-beers-group-4495849162": {
    "id": "finance",
@@ -6124,11 +6119,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/real-estate-investment-analyst-associate-european-investor-london-at-edgworth-partners-4496390485": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-associate-greece-cyprus-coverage-at-bank-of-america-4496500107": {
    "id": "investment",
@@ -7040,11 +7030,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-equans-4495782077": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.s1jobs.com/job/quantity-surveyor-127844470": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -7239,11 +7224,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-the-list-the-services-business-network-4498967610": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-vero-recruitment-4497787925": {
    "id": "finance",
@@ -8534,6 +8514,46 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-risk-analyst-4499573564": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-ethos-4501713679": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-wmjobs-4500550299": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/junior-fp-a-analyst/57669911": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/finance-royalties-accountant/57671156": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.reed.co.uk/jobs/project-accountant/57674760": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 7
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57671645": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/interim-management-accountant/57670580": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }

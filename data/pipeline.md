@@ -2484,5 +2484,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-%E2%80%93-real-estate-capital-markets-at-anonymous-4499571388 | Anonymous | Associate – Real Estate Capital Markets | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-william-blair-4437622721 | William Blair | Investment Banking Associate, Technology | London, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/graduate-finance-analyst-2/ | via ScotJobsNet | Graduate Finance Analyst | Angus Forfar, Scotland | posted: 2026-12-12 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/investment-risk-analyst-4499573564 | Barclay Simson | Investment Risk Analyst | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-ethos-4501713679 | Ethos | Management Accountant | Geddington, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-wmjobs-4500550299 | WMJobs | Finance Business Partner | Tamworth, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/junior-fp-a-analyst/57669911 | Fin Search Ltd | Junior FP&A Analyst | Bradford, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-royalties-accountant/57671156 | Reading Industrial Pertemps | Finance & Royalties Accountant | Reading, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/project-accountant/57674760 | Telespazio | Project Accountant | Edinburgh, Midlothian | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57671645 | Hays Specialist Recruitment Limited | Assistant Management Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57670580 | Michael Page Finance | Interim Management Accountant | Tunbridge Wells, Kent | note: via Reed
 
 ## Processed

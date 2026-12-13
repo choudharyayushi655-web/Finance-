@@ -1,5 +1,5 @@
 {
- "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-12-06 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv",
+ "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv",
  "note": "A licence does not mean a given role will sponsor; check the advert.",
  "firms": {
   "10x Banking": {
@@ -528,9 +528,9 @@
    "match": "none"
   },
   "Atrium Workforce Solutions Ltd": {
-   "licensed": true,
-   "register_name": "Atrium Workforce Solutions UK Ltd",
-   "match": "exact"
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Attic Recruitment Limited": {
    "licensed": false,
@@ -746,6 +746,11 @@
    "licensed": true,
    "register_name": "Barclay Simpson Solutions",
    "match": "prefix"
+  },
+  "Barclay Simson": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Barclays": {
    "licensed": true,
@@ -1953,6 +1958,11 @@
    "match": "exact"
   },
   "Fin Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Fin Search Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4497,6 +4507,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Reading Industrial Pertemps": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Reckitt": {
    "licensed": false,
    "register_name": null,
@@ -5317,6 +5332,11 @@
    "register_name": "Telent Technology Services Limited",
    "match": "exact"
   },
+  "Telespazio": {
+   "licensed": true,
+   "register_name": "Telespazio UK Ltd",
+   "match": "exact"
+  },
   "Teneo": {
    "licensed": true,
    "register_name": "Teneo Business Consulting Ltd",
@@ -5791,6 +5811,11 @@
    "licensed": true,
    "register_name": "Wheatley Software Solutions Limited",
    "match": "prefix"
+  },
+  "WMJobs": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "WPP": {
    "licensed": true,
