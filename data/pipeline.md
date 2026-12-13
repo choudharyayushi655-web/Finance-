@@ -2492,5 +2492,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/project-accountant/57674760 | Telespazio | Project Accountant | Edinburgh, Midlothian | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57671645 | Hays Specialist Recruitment Limited | Assistant Management Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57670580 | Michael Page Finance | Interim Management Accountant | Tunbridge Wells, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57679786 | Bright Horizons | Finance Analyst | Northampton, Northamptonshire | posted: 2026-12-12 | note: via Reed
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:27:52.668Z",
+ "generated_at": "2026-12-13T08:46:36.019Z",
  "order": [
   "finance",
   "credit",
@@ -2100,11 +2100,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/graduate-finance-assistant-at-newlon-housing-trust-4489993409": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/market-liquidity-risk-analyst-12-month-ftc/57560021": {
    "id": "credit",
    "cv": "Credit CV",
@@ -3364,11 +3359,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-real-estate-private-equity-at-belmont-search-ltd-4491177792": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/analyst-portfolio-valuations-4491179811": {
    "id": "other",
@@ -5214,11 +5204,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
-  },
-  "https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/77172": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-euro-car-parts-ltd-4479249437": {
    "id": "finance",
@@ -8554,6 +8539,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.reed.co.uk/jobs/finance-analyst/57679786": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   }
  }
 }

@@ -942,6 +942,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Bright Horizons": {
+   "licensed": true,
+   "register_name": "UK Bright Horizons Limited",
+   "match": "exact"
+  },
   "BrightPath HR": {
    "licensed": false,
    "register_name": null,
