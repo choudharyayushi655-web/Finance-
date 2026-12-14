@@ -2508,5 +2508,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/part-time-management-accountant/57677224 | Hays Specialist Recruitment Limited | Part-Time Management Accountant | Telford, Shropshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/part-time-accountant/57677190 | Excelcare Holdings | Part-Time Accountant | Bromley, Kent | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57680926 | Impact Food Group | Financial Accountant | Woking, Surrey | posted: 2026-12-13 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-nec-software-solutions-4499924952 | NEC Software Solutions | Finance Business Partner | Handforth, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/managment-accountant-15063-at-brunel-university-of-london-4500959143 | Brunel University of London | Managment Accountant - 15063 | Uxbridge, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/technology-m-a-consultant-it-due-diligence-at-accenture-4499961111 | Accenture | Technology M&A Consultant (IT due diligence) | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-bae-systems-4501934054 | BAE Systems | Treasury Assistant | Frimley, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/asset-management-surveyor-ern06695-127893726 | S1Jobs | Asset Management Surveyor Ern06695 | Scotland | note: via S1Jobs
 
 ## Processed

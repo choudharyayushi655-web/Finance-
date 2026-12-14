@@ -1002,6 +1002,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Brunel University of London": {
+   "licensed": true,
+   "register_name": "Brunel University London",
+   "match": "similar (0.94)"
+  },
   "Bruntwood SciTech": {
    "licensed": false,
    "register_name": null,
@@ -3826,6 +3831,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "NEC Software Solutions": {
+   "licensed": true,
+   "register_name": "NEC Software Solutions UK Ltd",
+   "match": "exact"
   },
   "NET-A-PORTER": {
    "licensed": true,
