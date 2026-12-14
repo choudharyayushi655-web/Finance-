@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1232 firms checked, 580 matched, 652 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1242 firms checked, 582 matched, 660 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (652)
+## Not found (660)
 
 - 93 MGMT
 - AAA Global
@@ -187,6 +187,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Culina
 - Cumberland Farms UK
 - DFDS
+- DFS Group
 - DJH
 - Dana Incorporated
 - Datalink Recruitment
@@ -372,6 +373,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lochead Sandford Recruitment
 - Lookers Motor Group Limited
 - Lord Accounting & Finance
+- Lord Search & Selection
 - Lorien
 - Lorus Partners LTD
 - Lottie
@@ -416,6 +418,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Mondrian Delta
 - Monmouthshire Building Society
 - Montpellier Resourcing
+- Moonwalk Recruitment Solutions
 - Moore Walker Partners
 - Morgan Hunt Group Limited
 - Morgan Hunt Recruitment
@@ -479,6 +482,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Qh4 Consulting
 - Quanex
 - Quantum Search Group
+- Quantuma
 - Quest Search and Selection Ltd
 - Quilter Cheviot
 - RD Financial Recruitment
@@ -494,6 +498,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Recruiit
 - RecruitME
 - Reed
+- Regal Brooke Limited
 - Rendall & Rittner
 - Resourcery Group
 - Retirement Villages Group Ltd
@@ -596,6 +601,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Trial Balance Consulting
 - Tribal Tech Limited
 - Trinity Estates
+- Trostan Dene
 - UBS
 - UCEA - Family Office Group
 - UKPHARM LIMITED
@@ -630,6 +636,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Wade Macdonald
 - Walker Dendle Financial Recruitment
 - Warner Recruitment Limited
+- Warwick Employment Group
 - Watson-Marlow Fluid Technology Solutions
 - Wesco
 - West of England Mayoral Combined Authority
@@ -650,6 +657,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Zygo People
 - abrdn
 - deverellsmith
+- greenwellgleeson Ltd
 - hireful.
 - iMultiply
 - ivee
@@ -659,7 +667,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (81)
+## Matched automatically by close name; worth a glance (82)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -678,6 +686,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Carter Jonas → Carter Jonas Service Company (prefix)
 - Cedar → Cedar Capital Partners Ltd (prefix)
 - Cobalt → Cobalt Labs UK Limited (prefix)
+- Columbia Lake Partners → Columbia Lake Partners Manager, LLP (prefix)
 - Compass Group UK & Ireland Ltd → Compass Group UK & Ireland Limited Registered Office (prefix)
 - DS Smith → DS Smith Business Services Limited (prefix)
 - Duco → Duco Technology Limited (prefix)

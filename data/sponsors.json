@@ -1447,6 +1447,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Columbia Lake Partners": {
+   "licensed": true,
+   "register_name": "Columbia Lake Partners Manager, LLP",
+   "match": "prefix"
+  },
   "Compass Group UK & Ireland Ltd": {
    "licensed": true,
    "register_name": "Compass Group UK & Ireland Limited Registered Office",
@@ -1578,6 +1583,11 @@
    "match": "exact"
   },
   "DFDS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "DFS Group": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1891,6 +1901,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Euronext": {
+   "licensed": true,
+   "register_name": "Euronext London Limited",
+   "match": "exact"
   },
   "Evelyn Partners": {
    "licensed": true,
@@ -3312,6 +3327,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Lord Search & Selection": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lorien": {
    "licensed": false,
    "register_name": null,
@@ -3761,6 +3781,11 @@
    "licensed": true,
    "register_name": "MoonPay (UK) Limited",
    "match": "exact"
+  },
+  "Moonwalk Recruitment Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Moore Walker Partners": {
    "licensed": false,
@@ -4467,6 +4492,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Quantuma": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Qube Research & Technologies": {
    "licensed": true,
    "register_name": "Qube Research & Technologies Limited",
@@ -4573,6 +4603,11 @@
    "match": "exact"
   },
   "Reed": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Regal Brooke Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5597,6 +5632,11 @@
    "register_name": "Triple Point Servco Limited",
    "match": "prefix"
   },
+  "Trostan Dene": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "TrueLayer": {
    "licensed": true,
    "register_name": "TrueLayer Limited",
@@ -5887,6 +5927,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Warwick Employment Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Watson-Marlow Fluid Technology Solutions": {
    "licensed": false,
    "register_name": null,
@@ -6101,6 +6146,11 @@
    "licensed": true,
    "register_name": "eFinancialCareers Ltd",
    "match": "exact"
+  },
+  "greenwellgleeson Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "hireful.": {
    "licensed": false,

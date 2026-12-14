@@ -2514,4 +2514,38 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-bae-systems-4501934054 | BAE Systems | Treasury Assistant | Frimley, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/asset-management-surveyor-ern06695-127893726 | S1Jobs | Asset Management Surveyor Ern06695 | Scotland | note: via S1Jobs
 
+- [ ] https://marex.breezy.hr/p/0de43d1c955c01-solutions-product-controller-vn3250 | Marex | Solutions Product Controller (VN3250) | London, GB, United Kingdom | posted: 2026-12-14
+- [ ] https://careers.nomura.com/Nomura/job/London-Strategist-%28Quant-dev%29-STRC-Platform-&-AI-Lond-EC4R-3AB/1375202900/ | Nomura | Strategist (Quant dev) - STRC Platform & AI | London
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-fin-search-4499979953 | Fin Search | FP&A Analyst | Bradford, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dfs-group-4500965571 | DFS Group | Commercial Finance Analyst | Adwick Le Street, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-trostan-dene-4501975596 | Trostan Dene | Finance Business Partner | St Helens, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-mackie-myers-4501982004 | Mackie Myers | Financial Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-columbia-lake-partners-4496732192 | Columbia Lake Partners | Investment Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-at-euronext-4497569243 | Euronext | Quantitative Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-equity-research-analyst-tier-one-global-bank-london-at-greenwich-partners-4501951452 | Greenwich Partners | Trainee Equity Research Analyst - Tier One Global Bank - London | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-international-catalogue-management-business-music-london-hybrid-at-harmonic-finance%E2%84%A2-certified-b-corp-4501200027 | Harmonic Finance™ | Certified B Corp | Investment Analyst | International Catalogue Management Business (Music) | London / Hybrid | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592 | Moonwalk Recruitment Solutions | Investment Associate | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-corporate-finance-at-lord-search-selection-4499974042 | Lord Search & Selection | Associate, Corporate Finance | Birmingham, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/debt-advisory-analyst-at-metis-search-4496490920 | Metis Search | Debt Advisory Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-fig-fintech-at-liberty-bridge-partners-4501970462 | Liberty Bridge Partners | Investment Banking Associate - FIG/Fintech | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-ftc-15-months-at-triple-point-4501958102 | Triple Point | Accountant FTC (15 Months) | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-accountant-seo-perm-liverpool-newport-at-acca-careers-4500976906 | ACCA Careers | Operational Accountant, SEO, Perm, Liverpool/Newport | Bootle, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pension-fund-accountant-at-michael-page-4501937749 | Michael Page | Pension Fund Accountant | City Of London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4501926634 | Investigo | Financial Accountant | Northamptonshire, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-warwick-employment-group-weg-4501969665 | Warwick Employment Group (WEG) | Management Accountant | Coventry, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-greenwellgleeson-ltd-4501946189 | greenwellgleeson Ltd | Management Accountant | Oldbury, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-quantuma-4501238278 | Quantuma | Management Accountant | Bolton, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-15063-at-brunel-university-of-london-4500959143 | Brunel University of London | Management Accountant - 15063 | Uxbridge, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/trainee-investment-analyst/57682874 | Regal Brooke Limited | Trainee Investment Analyst | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-financial-accountant/57682934 | Robert Half | Interim Financial Accountant | Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-investment-management-associate/57682857 | Regal Brooke Limited | Graduate Investment Management Associate | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/pension-fund-accountant/57682001 | Michael Page Finance | Pension Fund Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57680771 | Kennedy Pearce Consulting | Financial Accountant | Slough, Berkshire | posted: 2026-12-13 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57681490 | Recruitment Solutions (North West) Ltd | Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/junior-management-accountant-14-month-ftc/57681858 | Robert Walters | Junior Management Accountant (14-Month FTC) | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-commercial-finance-consultant/57682823 | Regal Brooke Limited | Graduate Commercial Finance Consultant | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127894507 | S1Jobs | Assistant Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/associate-quantity-surveyor-127894500 | S1Jobs | Associate Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/finance-business-partner-127894498 | S1Jobs | Finance Business Partner | Scotland | note: via S1Jobs
+
 ## Processed
