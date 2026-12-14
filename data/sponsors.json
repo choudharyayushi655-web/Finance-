@@ -1902,6 +1902,11 @@
    "register_name": "Evergreen Garden Care (UK) Ltd",
    "match": "exact"
   },
+  "Excelcare Holdings": {
+   "licensed": true,
+   "register_name": "Excelcare Holdings",
+   "match": "exact"
+  },
   "Executive Talent Solutions": {
    "licensed": false,
    "register_name": null,
@@ -2342,6 +2347,11 @@
    "register_name": "Greystar Europe Holdings Ltd",
    "match": "exact"
   },
+  "Greywell Ventures": {
+   "licensed": true,
+   "register_name": "GREYWELL VENTURES LTD",
+   "match": "exact"
+  },
   "Griffin": {
    "licensed": true,
    "register_name": "Griffin Bank Ltd",
@@ -2756,6 +2766,11 @@
    "licensed": true,
    "register_name": "Ikarus Capital Advisory",
    "match": "prefix"
+  },
+  "Impact Food Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Impax Asset Management": {
    "licensed": true,
@@ -3293,6 +3308,11 @@
    "match": "none"
   },
   "Lorien": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Lorus Partners LTD": {
    "licensed": false,
    "register_name": null,
    "match": "none"

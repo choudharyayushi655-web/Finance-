@@ -2501,5 +2501,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526 | targetjobs UK | Graduate Trainee Accountant - ACA & ACA/CTA - September 2027 Start | Bristol, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-trader-graduate-2027-at-susquehanna-international-group-4438424006 | Susquehanna International Group | Quantitative Trader - Graduate: 2027 | London, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/project-accountant-127890005 | S1Jobs | Project Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-1-year-contract-part-time-full-time-at-s1jobs-4501903316 | s1jobs | Management Accountant - 1 year contract ( Part Time / Full Time ) | Westhill, Scotland, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-greywell-ventures-4501902541 | Greywell Ventures | Financial Controller | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57677376 | LHH Recruitment Solutions | Finance Business Partner | Bristol, Avon | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57678748 | Lorus Partners LTD | Finance Business Partner | Slough, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-time-management-accountant/57677224 | Hays Specialist Recruitment Limited | Part-Time Management Accountant | Telford, Shropshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-time-accountant/57677190 | Excelcare Holdings | Part-Time Accountant | Bromley, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57680926 | Impact Food Group | Financial Accountant | Woking, Surrey | posted: 2026-12-13 | note: via Reed
 
 ## Processed

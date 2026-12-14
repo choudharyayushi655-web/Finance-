@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1226 firms checked, 576 matched, 650 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1230 firms checked, 578 matched, 652 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (650)
+## Not found (652)
 
 - 93 MGMT
 - AAA Global
@@ -317,6 +317,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - IN2 Consult
 - ISS Facility Services UK
 - IVC Evidensia
+- Impact Food Group
 - In2 Consult
 - Infinite Talent
 - Infrassocs
@@ -372,6 +373,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lookers Motor Group Limited
 - Lord Accounting & Finance
 - Lorien
+- Lorus Partners LTD
 - Lottie
 - Lucy Developments
 - Lusona Consultancy
