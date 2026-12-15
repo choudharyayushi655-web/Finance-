@@ -2567,4 +2567,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/investment-banking-entry-level-opportunity/57682877 | Regal Brooke Limited | Investment Banking Entry-Level Opportunity | Manchester, Lancashire | posted: 2026-12-14 | note: via Reed
 - [ ] https://www.s1jobs.com/job/assistant-management-accountant-127894544 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
 
+- [ ] https://jobs.ashbyhq.com/allica-bank/a1d32b7a-9b62-4c37-b2c4-08e2c4365bc1 | Allica Bank | Treasury Operations Analyst | London Office · London · United Kingdom · Milton Keynes Office · Milton Keynes | posted: 2026-12-15
+- [ ] https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669 | Schroders | 2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme | London, United Kingdom | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-the-green-recruitment-company-4501480167 | The Green Recruitment Company | FP&A Analyst | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-softcat-4501466446 | Softcat | Financial Planning & Analysis Analyst | Marlow, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-uk-4502629831 | Universal Music Group UK | Commercial Insights & Finance Analyst | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-4502643173 | Universal Music Group | Commercial Insights & Finance Analyst | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-via-4502648547 | Via | Management Accountant | Uxbridge, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-cooper-parry-finance-recruitment-4502653521 | Cooper Parry Finance Recruitment | Assistant Management Accountant | Blairgowrie, Scotland, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-targetjobs-uk-4501426065 | targetjobs UK | Future Finance Graduate Programme | Bexhill, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/wealth-trainee-portfolio-management-at-rathbones-4500703939 | Rathbones | Wealth Trainee- Portfolio Management | Bournemouth, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/investment-analyst-music-rights-london-hybrid/57685787 | Harmonic Group Ltd | Investment Analyst, Music Rights, London/Hybrid | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/trainee-graduate-esg-investment-adviser/57686500 | Regal Brooke Limited | Trainee / Graduate ESG Investment Adviser | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-accountant/57686156 | The Curve Group | Investment Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57686299 | Mature Accountants ltd | Management Accountant | Epsom, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-treasury-settlement-officer-energy-sector/57686550 | People First | Graduate Treasury Settlement Officer (Energy Sector) | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/financial-accountant-127896388 | FT Recruitment Group | Financial Accountant | Aberdeen Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127896369 | Clarkson Owens Recruitment Limited | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/graduate-quantity-surveyor-assistant-quantity-surveyor-127896366 | S1Jobs | Graduate Quantity Surveyor Assistant Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

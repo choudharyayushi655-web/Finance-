@@ -3602,6 +3602,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Mature Accountants ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Maven Securities": {
    "licensed": true,
    "register_name": "Maven Securities Holding Limited.",
@@ -4592,6 +4597,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Rathbones": {
+   "licensed": true,
+   "register_name": "Rathbones Group Plc",
+   "match": "exact"
+  },
   "Raymond James, Thorpe Park Leeds": {
    "licensed": false,
    "register_name": null,
@@ -5087,6 +5097,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Softcat": {
+   "licensed": true,
+   "register_name": "Softcat plc",
+   "match": "exact"
+  },
   "Sony Europe": {
    "licensed": true,
    "register_name": "Sony Europe Limited",
@@ -5502,6 +5517,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Green Recruitment Company": {
+   "licensed": true,
+   "register_name": "TGRC Ltd trading as The Green Recruitment Company",
+   "match": "trading name"
+  },
   "The Honourable Society of the Middle Temple": {
    "licensed": false,
    "register_name": null,
@@ -5865,6 +5885,11 @@
   "Vertu Motors plc": {
    "licensed": true,
    "register_name": "Vertu Motors plc",
+   "match": "exact"
+  },
+  "Via": {
+   "licensed": true,
+   "register_name": "Via Inc Ltd",
    "match": "exact"
   },
   "Viatris": {
