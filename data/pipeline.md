@@ -2548,4 +2548,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/associate-quantity-surveyor-127894500 | S1Jobs | Associate Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/finance-business-partner-127894498 | S1Jobs | Finance Business Partner | Scotland | note: via S1Jobs
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/High-Yield-Credit-Sector-Specialist_261016713-1 | Citi | High Yield Credit Sector Specialist | London United Kingdom | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-marks-sattin-4500308460 | Marks Sattin | Group FP&A Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-royal-college-of-paediatrics-and-child-health-rcpch-4502202645 | Royal College of Paediatrics and Child Health (RCPCH) | Finance Analyst | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-awe-4502209445 | AWE | Finance Business Partner | Reading, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-robert-half-4500345698 | Robert Half | Commercial Finance Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-12-month-ftc-maternity-at-deckers-brands-4500309942 | Deckers Brands | Credit Analyst 12 Month FTC (Maternity) | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/deckers-brands-credit-analyst-12-month-ftc-maternity-at-bof-careers-4501409960 | BoF Careers | Deckers Brands Credit Analyst 12 Month FTC (Maternity) | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-k3-advisory-group-4501972847 | K3 Advisory Group | Management Accountant | Bolton, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-radius-4493668188 | Radius | Management Accountant | Crewe, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-res-4502246813 | RES | Management Accountant | Kings Langley, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57682837 | Vitae Financial Recruitment Limited | Finance Business Partner | Letchworth Garden City, Hertfordshire | posted: 2026-12-14 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57681934 | Robert Walters | Finance Business Partner | Birmingham, West Midlands (County) | posted: 2026-12-14 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner-fp-a/57684149 | Michael Page Finance | Finance Business Partner - FP&A | Richmond, Surrey, Surrey | posted: 2026-12-14 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-analyst/57684043 | Appcastenterprise | Portfolio Analyst | London | posted: 2026-12-14 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57683800 | TN Recruits | Management Accountant | Tunbridge Wells, Kent | posted: 2026-12-14 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant--independent-creative-agency/57683798 | Harmonic Group Ltd | Interim Management Accountant | Independent Creative Agency | London | posted: 2026-12-14 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-banking-entry-level-opportunity/57682877 | Regal Brooke Limited | Investment Banking Entry-Level Opportunity | Manchester, Lancashire | posted: 2026-12-14 | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127894544 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
+
 ## Processed

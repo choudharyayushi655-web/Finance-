@@ -117,6 +117,11 @@
    "register_name": "AVEVA Solutions Ltd",
    "match": "prefix"
   },
+  "AWE": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AXA UK": {
    "licensed": true,
    "register_name": "AXA UK Plc",
@@ -887,6 +892,11 @@
    "register_name": "BlueCrest Capital Management (UK) LLP",
    "match": "prefix"
   },
+  "BoF Careers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Boeing": {
    "licensed": false,
    "register_name": null,
@@ -1648,6 +1658,11 @@
    "match": "exact"
   },
   "Debenhams Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Deckers Brands": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3021,6 +3036,11 @@
    "licensed": true,
    "register_name": "Just Global UK Ltd",
    "match": "prefix"
+  },
+  "K3 Advisory Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "KBRA": {
    "licensed": false,
@@ -4527,6 +4547,11 @@
    "register_name": null,
    "match": "none"
   },
+  "RES": {
+   "licensed": true,
+   "register_name": "RES Ltd",
+   "match": "exact"
+  },
   "RG Consultancy Ltd": {
    "licensed": false,
    "register_name": null,
@@ -4708,6 +4733,11 @@
    "match": "none"
   },
   "Royal Caribbean Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Royal College of Paediatrics and Child Health": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5303,6 +5333,11 @@
    "match": "none"
   },
   "TMR Group Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "TN Recruits": {
    "licensed": false,
    "register_name": null,
    "match": "none"

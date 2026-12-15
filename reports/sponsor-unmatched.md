@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1242 firms checked, 582 matched, 660 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1249 firms checked, 583 matched, 666 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (660)
+## Not found (666)
 
 - 93 MGMT
 - AAA Global
@@ -20,6 +20,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ASDA
 - ATG
 - AUSTIN MATLEY
+- AWE
 - Abacus Careers
 - Abacus Consulting
 - Abercrombie & Fitch Co.
@@ -103,6 +104,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Blood Cancer UK
 - Bloom Money
 - Blue Arrow Ltd. Edinburgh
+- BoF Careers
 - Boeing
 - Bolton Associates
 - Booker
@@ -193,6 +195,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Datalink Recruitment
 - Davies North America
 - Debenhams Group
+- Deckers Brands
 - Destination Sport
 - Deutsche Asset Management
 - Deutsche Bank
@@ -344,6 +347,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Jobs via eFinancialCareers
 - Johnson Controls
 - Johnsons Workwear
+- K3 Advisory Group
 - KBRA
 - KBS Corporate
 - KDR Talent Solutions
@@ -509,6 +513,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Robertson Wright
 - Rothstein Recruitment
 - Royal Caribbean Group
+- Royal College of Paediatrics and Child Health
 - Rushlift GSE
 - Rutherford Briant
 - Rutherford Cross
@@ -566,6 +571,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - THG Ingenuity
 - TIME Appointments Ltd
 - TMR Group Ltd
+- TN Recruits
 - TRP Recruitment ltd
 - TUI
 - TVF Media
