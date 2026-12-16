@@ -2586,4 +2586,31 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127896369 | Clarkson Owens Recruitment Limited | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/graduate-quantity-surveyor-assistant-quantity-surveyor-127896366 | S1Jobs | Graduate Quantity Surveyor Assistant Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8986594002 | Tandem Bank | Assistant Management Accountant | Blackpool, United Kingdom; London, United Kingdom | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-v-a-funds-at-knight-frank-4502717605 | Knight Frank | Financial Analyst | V&A - Funds | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-lockheed-martin-4500719827 | Lockheed Martin | Financial Analyst | Havant, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-investigo-4502670601 | Investigo | Commercial Analyst | Leicester, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-investment-grade-at-mason-blake-4501493763 | Mason Blake | Credit Research Analyst, Investment Grade | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/structured-credit-associate-at-just-group-plc-4502676752 | Just Group plc | Structured Credit Associate | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-kbr-inc-4503006214 | KBR, Inc. | Risk Analyst | Leatherhead, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/automated-profiling-risk-analyst-at-entain-4502727691 | Entain | Automated Profiling Risk Analyst | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378 | Agreus | Investment/Research Analyst – Single Family Office | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-real-estate-at-metis-search-4500743782 | Metis Search | Investment Analyst - Real Estate | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-ai-analyst-recent-graduates-at-vela-software-4502748084 | Vela Software | M&A AI Analyst (Recent Graduates) | City Of Bristol, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-healthcare-at-cmc-consulting-ltd-4500705405 | CMC Consulting Ltd | M&A Healthcare | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/restructuring-analyst-investment-banking-at-eaton-recruitment-4500725786 | Eaton Recruitment | Restructuring Analyst - Investment Banking | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-treasury-at-heathrow-4500737967 | Heathrow | Finance Analyst, Treasury | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-financial-accountant-at-jss-4500726885 | JSS | Equity Financial Accountant | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-cma-recruitment-group-4500728370 | CMA Recruitment Group | Management Accountant | Fareham, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-employment-network-ten-4502688551 | The Employment Network (TEN) | Management Accountant | Kidlington, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/high-yield-credit-sector-specialist-citi/57687086 | eFinancialCareers | High Yield Credit Sector Specialist - Citi | London | posted: 2026-12-15 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/research-analyst/57687550 | Harris Federation | Research Analyst | London | posted: 2026-12-15 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/quant-researcher-alt-data-selby-jennings/57688092 | eFinancialCareers | Quant Researcher - Alt Data - Selby Jennings | London | posted: 2026-12-15 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/trading-assistant-poultry/57686923 | ASDA | Trading Assistant - Poultry | Leeds, West Yorkshire | posted: 2026-12-15 | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-127896437 | Oliver Smith Recruitment | Accountant | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/systems-accountant-3e-127896429 | Ashurst Perkins Coie | Systems Accountant 3e | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/interim-management-accountant-127896423 | Rutherford Cross | Interim Management Accountant | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-power-sector-127896384 | Clarkson Owens Recruitment Limited | Quantity Surveyor - Power Sector | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127896401 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
+
 ## Processed

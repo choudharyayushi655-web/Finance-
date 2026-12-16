@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1254 firms checked, 587 matched, 667 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1260 firms checked, 590 matched, 670 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (667)
+## Not found (670)
 
 - 93 MGMT
 - AAA Global
@@ -348,6 +348,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Johnson Controls
 - Johnsons Workwear
 - K3 Advisory Group
+- KBR, Inc.
 - KBRA
 - KBS Corporate
 - KDR Talent Solutions
@@ -589,6 +590,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Tether.io
 - The Automobile Association
 - The Business Connection Group
+- The Employment Network
 - The Global Institute for Health and Human Rights
 - The Honourable Society of the Middle Temple
 - The List - The Services Business Network
@@ -622,6 +624,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Valuations
 - Vanilla Recruitment
 - Vecta
+- Vela Software
 - Vennbridge
 - Ventula Consulting
 - Venture Recruitment Partners
