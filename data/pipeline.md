@@ -2619,4 +2619,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-reporting-controls-accountant/57687273 | Headstar | Financial Reporting & Controls Accountant | Leeds, West Yorkshire | posted: 2026-12-15 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/cis-accountant/57687905 | Mitchell Adam | CIS Accountant | Birmingham, West Midlands (County) | posted: 2026-12-15 | note: via Reed
 
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/London-Greater-London/Associate--Capital-Markets-Risk_R267540 | BlackRock | Associate, Capital Markets Risk | London, Greater London | posted: 2026-12-16
+- [ ] https://jobs.lever.co/octoenergy/c803cc80-b869-4382-ba46-bd95fbd31129 | Octopus Energy | Management Accountant (Arbelos Energy) | London (GB) | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-tailored-search-recruitment-4501147650 | Tailored Search Recruitment | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-howden-4502726326 | Howden | Financial Analyst | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-decisioning-analyst-at-aldermore-bank-4501164680 | Aldermore Bank | Credit Decisioning Analyst | Manchester, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mdg-4503071031 | mdg | Management Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-graduate-trainee-birmingham-september-2027-at-targetjobs-uk-4501861608 | targetjobs UK | Financial Planning Graduate Trainee - Birmingham - September 2027 | Birmingham, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-european-language-speaker-at-univar-solutions-4494126276 | Univar Solutions | Assistant Financial Accountant - European Language Speaker | Bradford, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-analyst/57690408 | Wade Macdonald | Financial Analyst | Bracknell, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57689912 | Robert Half | Assistant Accountant | Edinburgh, Midlothian | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-qualified-accountant/57689446 | Gleeson Recruitment Group | Part Qualified Accountant | Solihull, West Midlands (County) | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127901663 | Wilkinson and Associates | Assistant Accountant | City of Edinburgh, Scotland | posted: 2026-12-16 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/trainee-accountant-127901655 | Oliver Smith Recruitment | Trainee Accountant | Glasgow Area, Scotland | posted: 2026-12-16 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127901646 | Oliver Smith Recruitment | Assistant Accountant | Glasgow Area, Scotland | posted: 2026-12-16 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/part-time-management-accountant-127901368 | Cooper Parry Finance Recruitment | Part Time Management Accountant | Aberdeen Area, Scotland | posted: 2026-12-16 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127901614 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

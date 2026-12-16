@@ -6277,6 +6277,11 @@
    "register_name": null,
    "match": "none"
   },
+  "mdg": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "px Group": {
    "licensed": true,
    "register_name": "px Limited",
