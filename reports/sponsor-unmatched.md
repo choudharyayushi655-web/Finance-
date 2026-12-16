@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1261 firms checked, 590 matched, 671 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1268 firms checked, 593 matched, 675 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (671)
+## Not found (675)
 
 - 93 MGMT
 - AAA Global
@@ -169,6 +169,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Coinbase
 - Collective.work
 - Collins Aerospace
+- Colt Data Centre Services
 - Computershare UK
 - Confidential
 - Confidential Global
@@ -192,6 +193,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - DFS Group
 - DJH
 - Dana Incorporated
+- DataAnnotation
 - Datalink Recruitment
 - Davies North America
 - Debenhams Group
@@ -258,7 +260,9 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - GH Resourcing limited
 - GIC
 - GLOBAL HIGHLAND LIMITED
+- GMA Consulting
 - GP Fund Solutions
+- GPN Recruitment Ltd
 - GREENE KING BREWING & RETAILING
 - GSR Markets
 - Gemini
@@ -678,7 +682,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (82)
+## Matched automatically by close name; worth a glance (83)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -743,6 +747,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Plum → Plum Fintech (prefix)
 - Quantum → Quantum Services Management Ltd (prefix)
 - Radius → Radius Systems Limited (prefix)
+- Raymond James → Raymond James Financial International Ltd (prefix)
 - Rider Levett Bucknall RLB → Rider Levett Bucknall UK Limited (similar (0.92))
 - SEI → SEI Investments (Europe) Ltd (prefix)
 - SMBC → SMBC Bank International plc (prefix)

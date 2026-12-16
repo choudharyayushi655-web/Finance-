@@ -1462,6 +1462,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Colt Data Centre Services": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Columbia Lake Partners": {
    "licensed": true,
    "register_name": "Columbia Lake Partners Manager, LLP",
@@ -1641,6 +1646,11 @@
    "licensed": true,
    "register_name": "Dartmouth Partners Limited",
    "match": "exact"
+  },
+  "DataAnnotation": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Datalink Recruitment": {
    "licensed": false,
@@ -2217,12 +2227,22 @@
    "register_name": null,
    "match": "none"
   },
+  "GMA Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "GP Bullhound": {
    "licensed": true,
    "register_name": "GP Bullhound Corporate Finance Ltd",
    "match": "prefix"
   },
   "GP Fund Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "GPN Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3577,6 +3597,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Marsh": {
+   "licensed": true,
+   "register_name": "Marsh Services Ltd",
+   "match": "exact"
+  },
   "Marsh McLennan": {
    "licensed": true,
    "register_name": "Marsh & Partners Ltd",
@@ -4622,6 +4647,11 @@
    "register_name": "Rathbones Group Plc",
    "match": "exact"
   },
+  "Raymond James": {
+   "licensed": true,
+   "register_name": "Raymond James Financial International Ltd",
+   "match": "prefix"
+  },
   "Raymond James, Thorpe Park Leeds": {
    "licensed": false,
    "register_name": null,
@@ -5536,6 +5566,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "The Fedcap Group": {
+   "licensed": true,
+   "register_name": "Fedcap UK",
+   "match": "exact"
   },
   "The Global Institute for Health and Human Rights": {
    "licensed": false,

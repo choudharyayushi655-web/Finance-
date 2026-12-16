@@ -2636,4 +2636,27 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/part-time-management-accountant-127901368 | Cooper Parry Finance Recruitment | Part Time Management Accountant | Aberdeen Area, Scotland | posted: 2026-12-16 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127901614 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://job-boards.greenhouse.io/wpp/jobs/8986449002 | WPP | Treasury FX Dealer | London, United Kingdom | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-fp-a-at-altum-consulting-4503213732 | Altum Consulting | Finance Analyst - FP&A | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-and-business-partner-for-surrey-company-at-gma-consulting-4503232635 | GMA Consulting | Finance Analyst and Business Partner for Surrey company | Weybridge, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-major-builds-at-colt-data-centre-services-4503221984 | Colt Data Centre Services | Finance Analyst, Major Builds | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/emerging-markets-corporate-credit-analyst-hedge-fund-at-selby-jennings-4503205194 | Selby Jennings | Emerging Markets Corporate Credit Analyst - Hedge Fund | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-2026-programme-at-marsh-4503246195 | Marsh | Graduate Investment Platform Analyst 2026 Programme | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-tier-1-growth-private-equity-at-brock-decker-4503206207 | Brock & Decker | Investment Associate - Tier 1 Growth & Private Equity | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-ai-trainer-at-dataannotation-4502761945 | DataAnnotation | Equity Research Associate - AI Trainer | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-tech-enabled-services-at-william-blair-4501197528 | William Blair | Investment Banking Analyst, Tech Enabled Services | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-services-industrials-at-william-blair-4501195603 | William Blair | Investment Banking Analyst, Services & Industrials | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-fp-a-specialist-with-m-a-at-dartmouth-partners-4502140193 | Dartmouth Partners | Interim FP&A Specialist with M&A | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-i-chemicals-at-raymond-james-4502703454 | Raymond James | Investment Banking Associate I - Chemicals | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/middle-office-specialist-private-credit-at-attribution-search-4503064072 | Attribution Search | Middle Office Specialist - Private Credit | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-the-fedcap-group-4500843959 | The Fedcap Group | Financial Accountant | Stockton-On-Tees, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst-reporting-data-analytics/57691930 | Vitae Financial Recruitment Limited | Finance Analyst - Reporting & Data Analytics | Hemel Hempstead, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-analyst-global-ftse/57691974 | Michael Page Finance | Treasury Analyst - Global FTSE | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-banking-associate-financial-sponsors-financial-strategic-investors-group-citi/57690859 | eFinancialCareers | Investment Banking Associate - Financial Sponsors Financial & Strategic Investors Group - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57682412 | Michael Page Finance | Financial Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57690578 | GPN Recruitment Ltd | Management Accountant | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127898187 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/commercial-finance-assistant/ | via ScotJobsNet | Commercial Finance Assistant | Edinburgh, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/group-assistant-accountant-6-months-ftc/ | via ScotJobsNet | Group Assistant Accountant – 6 months FTC | Lanarkshire, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+
 ## Processed
