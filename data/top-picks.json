@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:07:11.032Z",
+ "generated_at": "2026-12-16T22:03:50.230Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 176,
+   "matching": 178,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 58,
+   "matching": 59,
    "picks": [
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
@@ -216,7 +216,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 11,
+   "matching": 12,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -2116,11 +2116,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-alexander-daniels-finance-recruitment-4490312589": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/accountant-convenience-ambient-at-morrisons-4479432493": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3421,11 +3416,6 @@
    "cv": "Equity CV",
    "score": 29
   },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-graduate-or-1-years-experience-buy-sell-side-at-rothschild-co-4492056400": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 28
-  },
   "https://www.linkedin.com/jobs/view/quantitative-equity-researcher-at-sei-4411772308": {
    "id": "equity",
    "cv": "Equity CV",
@@ -4335,11 +4325,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-cyp-dpbd-at-cambridgeshire-and-peterborough-nhs-foundation-trust-cpft-4493637780": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-programme-at-severn-trent-4493607755": {
    "id": "other",
@@ -6936,20 +6921,10 @@
    "cv": "Investment (IB / PE) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/leveraged-finance-investment-banking-associate-at-metis-search-4491914278": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 22
-  },
   "https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-hayfin-capital-management-llp-4498987018": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/junior-accountant-at-jas-lettings-management-ltd-4498934777": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/group-financial-controller/57653936": {
    "id": "finance",
@@ -8156,11 +8131,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/quantitative-risk-analyst-12-month-ftc-at-davies-north-america-4501521547": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/associate-%E2%80%93-real-estate-capital-markets-at-anonymous-4499571388": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -8995,6 +8965,71 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://jobs.ashbyhq.com/marshmallow/a6a7d01a-8e50-4622-8689-cfe3f41a1131": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-haberdashers-elstree-schools-4501178630": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/enterprise-risk-analyst-at-rokstone-underwriting-4501181837": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/finance-graduate-grp-2027-at-qinetiq-4502155919": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/graduate-treasury-analyst-at-halliday-marx-4501609199": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-equans-uk-ireland-4503264552": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/emerging-markets-corporate-credit-analyst-hedge-fund-selby-jennings/57692006": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/treasury-analyst/57692016": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://scotjobsnet.co.uk/job/finance-analyst-uki/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/finance-business-partner-group-functions-2/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://scotjobsnet.co.uk/job/fpa-analyst/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/systems-accountant-3e/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://scotjobsnet.co.uk/job/financial-accountant-uk/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

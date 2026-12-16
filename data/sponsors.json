@@ -1892,6 +1892,11 @@
    "register_name": "Epsilon International UK Limited",
    "match": "exact"
   },
+  "Equans UK & Ireland": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Equifind": {
    "licensed": false,
    "register_name": null,
@@ -2471,6 +2476,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Haberdashers' Elstree Schools": {
+   "licensed": true,
+   "register_name": "Haberdashers' Elstree Schools",
+   "match": "exact"
   },
   "Halliday Marx": {
    "licensed": false,
@@ -4537,6 +4547,11 @@
    "register_name": null,
    "match": "none"
   },
+  "QinetiQ": {
+   "licensed": true,
+   "register_name": "QinetiQ Group Plc",
+   "match": "exact"
+  },
   "Quadrature Capital": {
    "licensed": true,
    "register_name": "Quadrature Capital Limited",
@@ -4768,6 +4783,11 @@
    "match": "none"
   },
   "Robertson Wright": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Rokstone Underwriting": {
    "licensed": false,
    "register_name": null,
    "match": "none"

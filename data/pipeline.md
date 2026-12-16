@@ -2659,4 +2659,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/commercial-finance-assistant/ | via ScotJobsNet | Commercial Finance Assistant | Edinburgh, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/group-assistant-accountant-6-months-ftc/ | via ScotJobsNet | Group Assistant Accountant – 6 months FTC | Lanarkshire, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 
+- [ ] https://jobs.ashbyhq.com/marshmallow/a6a7d01a-8e50-4622-8689-cfe3f41a1131 | Marshmallow | Technical Accountant | London · United Kingdom | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-haberdashers-elstree-schools-4501178630 | Haberdashers' Elstree Schools | Finance Analyst | Elstree, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/enterprise-risk-analyst-at-rokstone-underwriting-4501181837 | Rokstone Underwriting | Enterprise Risk Analyst | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-grp-2027-at-qinetiq-4502155919 | QinetiQ | Finance Graduate - GRP 2027 | Farnborough, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-treasury-analyst-at-halliday-marx-4501609199 | Halliday Marx | Graduate Treasury Analyst | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-equans-uk-ireland-4503264552 | Equans UK & Ireland | Finance Analyst | Islington, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/emerging-markets-corporate-credit-analyst-hedge-fund-selby-jennings/57692006 | eFinancialCareers | Emerging Markets Corporate Credit Analyst - Hedge Fund - Selby Jennings | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-analyst/57692016 | Michael Page Finance | Treasury Analyst | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/finance-analyst-uki/ | via ScotJobsNet | Finance Analyst – UK&I | Dunbartonshire, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/finance-business-partner-group-functions-2/ | via ScotJobsNet | Finance Business Partner – Group Functions | Aberdeenshire, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/fpa-analyst/ | via ScotJobsNet | FP&A Analyst | Glasgow, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/systems-accountant-3e/ | via ScotJobsNet | Systems Accountant (3E) | Glasgow, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/financial-accountant-uk/ | via ScotJobsNet | Financial Accountant – UK | Edinburgh, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+
 ## Processed
