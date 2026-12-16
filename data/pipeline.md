@@ -2613,4 +2613,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-power-sector-127896384 | Clarkson Owens Recruitment Limited | Quantity Surveyor - Power Sector | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/assistant-management-accountant-127896401 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
 
+- [ ] https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Commercial-Insights---Finance-Analyst_UMG-28469 | Universal Music UK | Commercial Insights & Finance Analyst | Kings Cross, London | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680 | Goodman Masson | Finance Analyst – Portfolio Monitoring & Valuations | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57686070 | Robert Half | Financial Accountant | London | posted: 2026-12-15 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-reporting-controls-accountant/57687273 | Headstar | Financial Reporting & Controls Accountant | Leeds, West Yorkshire | posted: 2026-12-15 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/cis-accountant/57687905 | Mitchell Adam | CIS Accountant | Birmingham, West Midlands (County) | posted: 2026-12-15 | note: via Reed
+
 ## Processed

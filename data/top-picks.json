@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:44:36.901Z",
+ "generated_at": "2026-12-16T06:43:45.216Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 168,
+   "matching": 171,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -216,8 +216,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 10,
+   "matching": 11,
    "picks": [
+    {
+     "title": "Finance Analyst – Portfolio Monitoring & Valuations",
+     "company": "Goodman Masson",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-15",
+     "url": "https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680",
+     "score": 22,
+     "why": [
+      "Portfolio Monitoring"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Pension Fund Accountant",
      "company": "Michael Page",
@@ -227,18 +239,6 @@
      "score": 18,
      "why": [
       "Fund Accountant"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Investment Operations Analyst",
-     "company": "London LGPS CIV Limited",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-11-27",
-     "url": "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-london-lgps-civ-limited-4495330963",
-     "score": 18,
-     "why": [
-      "Investment Operations"
      ],
      "sponsor": true
     }
@@ -470,11 +470,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Derby/Quantum-Computational-Science-Specialist_JR6155409-1": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://landsecurities.wd3.myworkdayjobs.com/landseccareers/job/London/Finance-Analyst---Cost-Insights---Performance_R0003866": {
    "id": "finance",
@@ -2321,11 +2316,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 2
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-analyst-at-malvern-panalytical-4489510214": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/corporate-graduate-programme-2027-%E2%80%93-etf-capital-markets-product-at-targetjobs-uk-4489524244": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -3686,11 +3676,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/commercial-financial-analyst-at-dignity-group-4491633427": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-south-west-water-4492186621": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3700,11 +3685,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-%E2%80%93-credit-at-marshall-machado-recruitment-services-ltd-4491625171": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-aries-global-4486385283": {
    "id": "investment",
@@ -8885,6 +8865,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Commercial-Insights---Finance-Analyst_UMG-28469": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant/57686070": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/financial-reporting-controls-accountant/57687273": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/cis-accountant/57687905": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
