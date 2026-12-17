@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:06:11.093Z",
+ "generated_at": "2026-12-17T10:43:25.955Z",
  "order": [
   "finance",
   "credit",
@@ -1345,11 +1345,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-private-equity-at-goodman-masson-4487640427": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/credit-risk-analyst-6-months-maternity-cover-at-harley-davidson-motor-company-4479358900": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1720,11 +1715,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-ai-researcher-at-alignerr-4489189865": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.reed.co.uk/jobs/associate-credit-risk-consultant/57551993": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1874,11 +1864,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://bdouk.wd3.myworkdayjobs.com/bdo_careers/job/London---Baker-Street/Quantitative-Solutions-Executive_R20990": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2006": {
    "id": "credit",
@@ -2570,20 +2555,10 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/global-research-credit-research-analyst-retail-consumer-analyst-or-associate-at-jpmorganchase-4456174490": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-integrity360-4481691915": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ocs-4491099863": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.reed.co.uk/jobs/quantitative-analyst/57568736": {
    "id": "other",
@@ -4130,11 +4105,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 20
   },
-  "https://www.linkedin.com/jobs/view/project-accountant-at-lockheed-martin-4492367034": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-family-office-at-aria-partners-4490314348": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4509,11 +4479,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-pq-at-hays-4494311850": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.s1jobs.com/job/accountant-127795530": {
    "id": "finance",
@@ -5354,11 +5319,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-the-newt-in-somerset-4495846038": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/management-partnership-accountant-at-cedar-4495099978": {
    "id": "finance",
@@ -6679,11 +6639,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/portfolio-finance-associate-at-inventum-group-4496120300": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/month-end-accountant-insurance-asset-management-at-miryco-consultants-ltd-4498535152": {
    "id": "finance",
@@ -8949,6 +8904,21 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/treasury-specialist-at-halliday-marx-4501661693": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 3
+  },
+  "https://www.reed.co.uk/jobs/commercial-finance-analyst/57692894": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 24
+  },
+  "https://www.s1jobs.com/job/debt-recovery-assistant-127903354": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }

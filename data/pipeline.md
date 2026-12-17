@@ -2680,5 +2680,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146 | Aztec Group | Trainee Fund Accountant | Southampton | posted: 2026-12-16
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Investment-Banking-Associate---Financial-Sponsors--Financial---Strategic-Investors-Group-_261014960 | Citi | Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group) | London United Kingdom | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-halliday-marx-4501661693 | Halliday Marx | Treasury Specialist | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57692894 | Cygnet | Commercial Finance Analyst | West Malling, Kent | note: via Reed
+- [ ] https://www.s1jobs.com/job/debt-recovery-assistant-127903354 | S1Jobs | Debt Recovery Assistant | Scotland | note: via S1Jobs
 
 ## Processed
