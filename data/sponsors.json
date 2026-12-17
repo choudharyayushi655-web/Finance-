@@ -2977,6 +2977,11 @@
    "register_name": null,
    "match": "none"
   },
+  "JEGI LEONIS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "JFD Global": {
    "licensed": false,
    "register_name": null,
@@ -5636,6 +5641,11 @@
    "licensed": true,
    "register_name": "One Retail Group Limited",
    "match": "prefix"
+  },
+  "The Opportunity Provider Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Roof Gardens": {
    "licensed": false,

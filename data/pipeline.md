@@ -2673,4 +2673,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/systems-accountant-3e/ | via ScotJobsNet | Systems Accountant (3E) | Glasgow, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/financial-accountant-uk/ | via ScotJobsNet | Financial Accountant – UK | Edinburgh, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 
+- [ ] https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1 | Diageo | Junior Commercial Finance Business Partner SBH | London, England | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-at-the-opportunity-provider-ltd-top-4502188682 | The Opportunity Provider Ltd (TOP) | Financial Planning & Analysis | Shoreham-By-Sea, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/leveraged-finance-underwriting-%E2%80%93-analyst-at-citi-4502195853 | Citi | Leveraged Finance Underwriting – Analyst | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-jegi-leonis-4502196763 | JEGI LEONIS | Investment Banking Analyst | Greater London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+
 ## Processed
