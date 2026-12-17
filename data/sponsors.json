@@ -3197,6 +3197,11 @@
    "register_name": "Kier Group plc",
    "match": "exact"
   },
+  "Kingdom Services Group Ltd": {
+   "licensed": true,
+   "register_name": "Kingdom Energy Limited",
+   "match": "prefix"
+  },
   "Klarna": {
    "licensed": false,
    "register_name": null,
