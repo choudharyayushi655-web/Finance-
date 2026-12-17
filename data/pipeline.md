@@ -2678,4 +2678,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/leveraged-finance-underwriting-%E2%80%93-analyst-at-citi-4502195853 | Citi | Leveraged Finance Underwriting – Analyst | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-jegi-leonis-4502196763 | JEGI LEONIS | Investment Banking Analyst | Greater London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 
+- [ ] https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146 | Aztec Group | Trainee Fund Accountant | Southampton | posted: 2026-12-16
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Investment-Banking-Associate---Financial-Sponsors--Financial---Strategic-Investors-Group-_261014960 | Citi | Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group) | London United Kingdom | posted: 2026-12-16
+
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:18:56.863Z",
+ "generated_at": "2026-12-17T03:00:05.068Z",
  "order": [
   "finance",
   "credit",
@@ -120,7 +120,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 44,
+   "matching": 45,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -215,7 +215,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 10,
+   "matching": 11,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -230,12 +230,12 @@
      "sponsor": true
     },
     {
-     "title": "Pension Fund Accountant",
-     "company": "Michael Page",
-     "location": "City Of London, England, United Kingdom",
-     "posted": "2026-12-14",
-     "url": "https://www.linkedin.com/jobs/view/pension-fund-accountant-at-michael-page-4501937749",
-     "score": 18,
+     "title": "Trainee Fund Accountant",
+     "company": "Aztec Group",
+     "location": "Southampton",
+     "posted": "2026-12-16",
+     "url": "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146",
+     "score": 21,
      "why": [
       "Fund Accountant"
      ],
@@ -1409,11 +1409,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-socotec-uk-ireland-4487664048": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.reed.co.uk/jobs/management-accountant/57539782": {
    "id": "finance",
@@ -2735,11 +2730,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-fp-a-at-element-materials-technology-4489761941": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 27
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-culina-4489783593": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2768,11 +2758,6 @@
   "https://www.linkedin.com/jobs/view/pension-fund-accountant-at-xps-group-4490686616": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-frontier-agriculture-4490670888": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 10
   },
   "https://www.linkedin.com/jobs/view/treasury-analyst-at-arup-4489748521": {
@@ -4930,11 +4915,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://nasdaq.wd1.myworkdayjobs.com/global_external_site/job/CA-Toronto-York-St-2425/Capital-Markets-Analyst_R0027362": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-euro-car-parts-ltd-4479249437": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6675,11 +6655,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://visa.wd5.myworkdayjobs.com/visa/job/GB---London-United-Kingdom/Treasury-Analyst_REF090945W": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/investment-associate-%E2%80%93-private-equity-secondaries-at-carnegie-consulting-4496125175": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -7499,11 +7474,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/debt-analyst-central-london-offices-at-chattertons-recruitment-4500247310": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/credit-risk-analyst-12-month-ftc-at-zenith-vehicles-4500278240": {
    "id": "credit",
@@ -9006,6 +8976,16 @@
    "score": 22
   },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-jegi-leonis-4502196763": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
+  },
+  "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 21
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Investment-Banking-Associate---Financial-Sponsors--Financial---Strategic-Investors-Group-_261014960": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 19
