@@ -2707,5 +2707,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/valuation-surveyor-127907796 | Peace Recruitment | Valuation Surveyor | Glasgow Area, Scotland | posted: 2026-12-17 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/graduate-financial-control-analyst-127907784 | Hampden Bank | Graduate Financial Control Analyst | City of Edinburgh, Scotland | posted: 2026-12-17 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127907561 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/high-yield-credit-analyst-at-blacklock-group-4502009600 | Blacklock Group | High Yield Credit Analyst | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trading-market-risk-advisor-eame-crude-at-exxonmobil-4451504983 | ExxonMobil | Trading Market Risk Advisor - EAME Crude | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-alfa-ai-4494555694 | Alfa AI | Assistant Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-controller-finance-at-mobilize-financial-services-4503728572 | Mobilize Financial Services | Graduate Controller - Finance | Maple Cross, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127906996 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed

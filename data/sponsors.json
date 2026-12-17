@@ -877,6 +877,11 @@
    "register_name": "Blackrock Construction Group Ltd",
    "match": "alias"
   },
+  "Blacklock Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Blackstone": {
    "licensed": true,
    "register_name": "BLACKSTONE AGENTS LTD",
@@ -2001,6 +2006,11 @@
    "licensed": true,
    "register_name": "EXPERIAN LIMITED",
    "match": "alias"
+  },
+  "ExxonMobil": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "F5": {
    "licensed": false,
@@ -3826,6 +3836,11 @@
    "licensed": true,
    "register_name": "Mizuho Bank, Ltd.",
    "match": "alias"
+  },
+  "Mobilize Financial Services": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Modaxo": {
    "licensed": true,
