@@ -2684,4 +2684,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57692894 | Cygnet | Commercial Finance Analyst | West Malling, Kent | note: via Reed
 - [ ] https://www.s1jobs.com/job/debt-recovery-assistant-127903354 | S1Jobs | Debt Recovery Assistant | Scotland | note: via S1Jobs
 
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801836617&domain=morganstanley.com | Morgan Stanley | Finance Associate | Glasgow, United Kingdom | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-real-estate-at-psd-group-4503492431 | PSD Group | Portfolio Analyst (Real Estate) | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-spence-partners-limited-4503477720 | Spence & Partners Limited | Fund Accountant | United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-at-premier-foods-4503480564 | Premier Foods | Graduate - Finance | St Albans, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/systems-accountant-power-bi/57693464 | ABPM Recruitment Ltd | Systems Accountant (Power BI) | Leicester, Leicestershire | note: via Reed
+- [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127907582 | S1Jobs | Managing Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127907572 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

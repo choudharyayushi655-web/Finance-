@@ -37,6 +37,11 @@
    "register_name": "ABB Limited",
    "match": "exact"
   },
+  "ABPM Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ACCA Careers": {
    "licensed": false,
    "register_name": null,
@@ -4277,6 +4282,11 @@
    "register_name": null,
    "match": "none"
   },
+  "PSD Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Pacific Life Re": {
    "licensed": true,
    "register_name": "Pacific Life Re Services Limited",
@@ -5221,6 +5231,11 @@
    "licensed": true,
    "register_name": "Speedy Hire PLC",
    "match": "exact"
+  },
+  "Spence & Partners Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Spencer Clarke Group": {
    "licensed": false,

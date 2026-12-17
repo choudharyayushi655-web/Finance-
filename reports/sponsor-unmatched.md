@@ -1,13 +1,14 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1275 firms checked, 595 matched, 680 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1278 firms checked, 595 matched, 683 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (680)
+## Not found (683)
 
 - 93 MGMT
 - AAA Global
+- ABPM Recruitment Ltd
 - ACCA Careers
 - ACL Partners
 - ACS Recruitment Solutions Ltd
@@ -470,6 +471,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - PGS LTD
 - PHMG
 - PRATAP PARTNERSHIP LTD
+- PSD Group
 - Paddle (alias not on current register (paddle com market limited))
 - Page Group
 - Palatine Talent
@@ -564,6 +566,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - South West Water
 - Sowena Group
 - Spectacled Bear AI
+- Spence & Partners Limited
 - Spencer Clarke Group
 - Spirax Group
 - Standard Life plc
