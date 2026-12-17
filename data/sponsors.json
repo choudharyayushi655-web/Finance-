@@ -122,6 +122,11 @@
    "register_name": "AVEVA Solutions Ltd",
    "match": "prefix"
   },
+  "AWD online": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AWE": {
    "licensed": false,
    "register_name": null,
@@ -231,6 +236,11 @@
    "licensed": true,
    "register_name": "Agora Talent Limited",
    "match": "exact"
+  },
+  "Agratas – A Tata Enterprise": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Agreus": {
    "licensed": true,
@@ -842,6 +852,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Biffa": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BioticNRG": {
    "licensed": false,
    "register_name": null,
@@ -981,6 +996,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "British Solar Renewables": {
+   "licensed": true,
+   "register_name": "British Solar Renewables Limited",
+   "match": "exact"
   },
   "Broaden": {
    "licensed": false,
@@ -2497,6 +2517,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hampden Bank": {
+   "licensed": true,
+   "register_name": "Hampden & Co plc (trading as Hampden Bank)",
+   "match": "trading name"
+  },
   "Handle Recruitment": {
    "licensed": true,
    "register_name": "Handle Recruitment",
@@ -3683,6 +3708,11 @@
    "match": "alias"
   },
   "McGinnis Loy Associates Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "McKesson": {
    "licensed": false,
    "register_name": null,
    "match": "none"

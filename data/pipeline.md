@@ -2692,4 +2692,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127907582 | S1Jobs | Managing Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127907572 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8487400 | Monzo | Credit Data Commercial Specialist | Cardiff, London or Remote (UK) | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-analayst-at-biffa-4503497916 | Biffa | Graduate Finance Analayst | High Wycombe, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-supply-chain-capital-equipment-uk-at-agratas-%E2%80%93-a-tata-enterprise-4479072913 | Agratas – A Tata Enterprise | Finance Analyst - Supply Chain & Capital Equipment UK | Bridgwater, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-business-partner-at-mckesson-4487509596 | McKesson | FP&A Business Partner | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-equity-long-short-hedge-fund-london-at-greenwich-partners-4503705176 | Greenwich Partners | Equity Research Analyst, Equity Long / Short Hedge Fund , London | Greater London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-british-solar-renewables-4502010196 | British Solar Renewables | Investment Associate | Shepton Mallet, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-analyst-motion-services-europe-or-india-at-abb-4503739085 | ABB | M&A Analyst, Motion Services (Europe or India) | Warrington, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-trostan-dene-4503244038 | Trostan Dene | Management Accountant | Wythenshawe, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-financial-control-analyst-at-s1jobs-4503720901 | s1jobs | Graduate Financial Control Analyst | Edinburgh, Scotland, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant-finance-business-partner/57694642 | AWD online | Management Accountant / Finance Business Partner | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/leveraged-finance-underwriting-analyst-citi/57694152 | eFinancialCareers | Leveraged Finance Underwriting - Analyst - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57694534 | LHH Recruitment Solutions | Management Accountant | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/valuation-surveyor-127907796 | Peace Recruitment | Valuation Surveyor | Glasgow Area, Scotland | posted: 2026-12-17 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/graduate-financial-control-analyst-127907784 | Hampden Bank | Graduate Financial Control Analyst | City of Edinburgh, Scotland | posted: 2026-12-17 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127907561 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

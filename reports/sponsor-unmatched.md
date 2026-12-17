@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1278 firms checked, 595 matched, 683 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1284 firms checked, 597 matched, 687 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (683)
+## Not found (687)
 
 - 93 MGMT
 - AAA Global
@@ -21,6 +21,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ASDA
 - ATG
 - AUSTIN MATLEY
+- AWD online
 - AWE
 - Abacus Careers
 - Abacus Consulting
@@ -35,6 +36,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Addington Ball Recruitment Ltd
 - Adyen
 - Agility
+- Agratas – A Tata Enterprise
 - Aila Recruitment
 - Alan Mitchell
 - Aldermore Bank
@@ -99,6 +101,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Berkeley Croft
 - Better Placed
 - Bield Housing Association
+- Biffa
 - BioticNRG
 - Bis Henderson
 - Blockchain.com
@@ -415,6 +418,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Matched Group
 - Mature Accountants ltd
 - McGinnis Loy Associates Ltd
+- McKesson
 - Media Geeks Recruitment
 - Mediq UK
 - Medlock Partners
