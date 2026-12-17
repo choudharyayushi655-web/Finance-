@@ -2713,4 +2713,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-controller-finance-at-mobilize-financial-services-4503728572 | Mobilize Financial Services | Graduate Controller - Finance | Maple Cross, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127906996 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Corporate-Strategy-Consultant--Specialist_184674 | Vanguard | Corporate Strategy Consultant, Specialist | London, United Kingdom | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-llc-4502449794 | Standish Management, LLC | Fund Accounting Associate | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-uk-4502447970 | Standish Management UK | Fund Accounting Associate | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-systems-accountant-analyst/57695135 | Michael Page Finance | Finance Systems Accountant/Analyst | Brighton, East Sussex | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/company-accountant/57695136 | Headstar | Company Accountant | Bradford, West Yorkshire | note: via Reed
+
 ## Processed

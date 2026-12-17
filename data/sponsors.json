@@ -5317,6 +5317,16 @@
    "register_name": null,
    "match": "none"
   },
+  "Standish Management UK": {
+   "licensed": true,
+   "register_name": "Standish Management (UK) Ltd",
+   "match": "exact"
+  },
+  "Standish Management, LLC": {
+   "licensed": true,
+   "register_name": "Standish Management (UK) Ltd",
+   "match": "exact"
+  },
   "Stanford Real Estate Partners": {
    "licensed": false,
    "register_name": null,
