@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1291 firms checked, 600 matched, 691 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1298 firms checked, 603 matched, 695 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (691)
+## Not found (695)
 
 - 93 MGMT
 - AAA Global
@@ -79,6 +79,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Attic Recruitment Limited
 - Attribution Search
 - Austin Rose Associates
+- Autoglass®
 - Aviary Consulting
 - Avove Utilities
 - Axon Moore Group Ltd
@@ -241,6 +242,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ExxonMobil
 - F5
 - FT Recruitment Group
+- Farnell Global
 - Farrer Barnes Limited
 - Fin Search
 - Fin Search Ltd
@@ -271,6 +273,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - GMA Consulting
 - GP Fund Solutions
 - GPN Recruitment Ltd
+- GRAYCE
 - GREENE KING BREWING & RETAILING
 - GSR Markets
 - Gambit Search
@@ -449,6 +452,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Murphy
 - NC Associates
 - NCR Atleos
+- NFP People Limited
 - Natixis Corporate & Investment Banking
 - New Avenues
 - Newlon Housing Trust
@@ -698,7 +702,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (84)
+## Matched automatically by close name; worth a glance (85)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -755,6 +759,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ohme → Ohme Operations UK Limited (prefix)
 - Oliver James → Oliver James Homes Ltd (prefix)
 - Orbit Group → Orbit Partners Limited (prefix)
+- Outsized → OUTSIZED VENTURES LIMITED (prefix)
 - PEAK International Group → Peak Retail Ltd (prefix)
 - Pantheon → Pantheon Platform UK Limited (prefix)
 - Paxos → Paxos Technology Limited (prefix)

@@ -2732,4 +2732,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/finance-business-partner-127910774 | S1Jobs | Finance Business Partner | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/regional-financial-controller-1-year-fixed-term-127909871 | S1Jobs | Regional Financial Controller 1 Year Fixed Term | Scotland | note: via S1Jobs
 
+- [ ] https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20868 | Phoenix Group | Investment Analyst, Private Markets | London, England, United Kingdom · Hybrid | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-autoglass%C2%AE-4503978717 | Autoglass® | Finance Business Partner | Bedford, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-analyst-at-grayce-4504100030 | GRAYCE | Graduate Finance Analyst | Manchester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-betsi-cadwaladr-university-health-board-4503975602 | Betsi Cadwaladr University Health Board | Financial Analyst | Bangor, Wales, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-private-markets-at-standard-life-plc-4503979739 | Standard Life plc | Investment Analyst, Private Markets | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cards-payments-credit-risk-consultant-at-outsized-4503995083 | Outsized | Cards & Payments Credit Risk Consultant | England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-development-capital-markets-associate-at-camino-search-4502534198 | Camino Search | Corporate Development & Capital Markets Associate | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-uk-strategic-advisory-us-elite-boutique-at-dartmouth-partners-4502907849 | Dartmouth Partners | Investment Banking Associate - UK Strategic Advisory | US Elite Boutique. | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-claranet-4503986973 | Claranet | Management Accountant | Gloucester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-farnell-global-4503736156 | Farnell Global | Management Accountant | Leeds, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-programme-at-radius-4503972345 | Radius | Finance Graduate Programme | Crewe, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/regulation-and-accreditation-officer/57697385 | NFP People Limited | Regulation and Accreditation Officer | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/freelance-quantity-surveyor-127911963 | S1Jobs | Freelance Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

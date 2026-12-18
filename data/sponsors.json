@@ -577,6 +577,11 @@
    "register_name": "Autotrader Limited",
    "match": "alias"
   },
+  "Autoglass®": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Autotrader": {
    "licensed": true,
    "register_name": "Autotrader Limited",
@@ -841,6 +846,11 @@
    "licensed": true,
    "register_name": "Berkeley Research Group (UK) Limited",
    "match": "alias"
+  },
+  "Betsi Cadwaladr University Health Board": {
+   "licensed": true,
+   "register_name": "The Betsi Cadwaladr University Health Board",
+   "match": "exact"
   },
   "Better Placed": {
    "licensed": false,
@@ -1391,6 +1401,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Claranet": {
+   "licensed": true,
+   "register_name": "Claranet Ltd",
+   "match": "exact"
   },
   "Clarks": {
    "licensed": false,
@@ -2037,6 +2052,11 @@
    "register_name": "Fairbanks Environmental Limited",
    "match": "exact"
   },
+  "Farnell Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Farrer Barnes Limited": {
    "licensed": false,
    "register_name": null,
@@ -2288,6 +2308,11 @@
    "match": "none"
   },
   "GPN Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "GRAYCE": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4017,6 +4042,11 @@
    "register_name": "NET-A-PORTER GROUP Ltd",
    "match": "exact"
   },
+  "NFP People Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "NHS Ayrshire & Arran": {
    "licensed": true,
    "register_name": "NHS Ayrshire and Arran",
@@ -4276,6 +4306,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Outsized": {
+   "licensed": true,
+   "register_name": "OUTSIZED VENTURES LIMITED",
+   "match": "prefix"
   },
   "P&L Recruitment Ltd": {
    "licensed": false,
