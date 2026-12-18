@@ -2765,4 +2765,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-bank-of-america-4504138384 | Bank of America | Finance Analyst | Chester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/accountant-hscp-finance-resources-wdn06880-127912990 | S1Jobs | Accountant Hscp Finance Resources Wdn06880 | Scotland | note: via S1Jobs
 
+- [ ] https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864 | Houlihan Lokey (Campus) | Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London | London, UK | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/tprm-risk-analyst-at-hargreaves-lansdown-4504109855 | Hargreaves Lansdown | TPRM Risk Analyst | Bristol, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/development-project-accountant-at-notting-hill-genesis-4502972207 | Notting Hill Genesis | Development Project Accountant | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+
 ## Processed

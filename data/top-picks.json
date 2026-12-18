@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:25:06.896Z",
+ "generated_at": "2026-12-18T21:18:36.455Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 52,
+   "matching": 53,
    "picks": [
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -137,14 +137,14 @@
      "sponsor": true
     },
     {
-     "title": "Investment Banking Analyst, Tech Enabled Services",
-     "company": "William Blair",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-16",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-tech-enabled-services-at-william-blair-4501197528",
+     "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
+     "company": "Houlihan Lokey",
+     "location": "London, UK",
+     "posted": "2026-12-18",
+     "url": "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864",
      "score": 22,
      "why": [
-      "Investment Banking"
+      "Valuation"
      ],
      "sponsor": true
     }
@@ -153,7 +153,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 10,
+   "matching": 11,
    "picks": [
     {
      "title": "Credit Risk Strategy Analyst",
@@ -185,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 12,
+   "matching": 13,
    "picks": [
     {
      "title": "Portfolio Analyst Real Estate - PSD",
@@ -3611,11 +3611,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/analyst-financial-planning-analysis-at-e-l-f-beauty-4466533411": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-hdi-global-se-4491921583": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3630,11 +3625,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/m-a-analyst-at-marktlink-4492918810": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-howden-a-chart-industries-company-4483412862": {
    "id": "finance",
@@ -7376,11 +7366,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-manpower-uk-4500802370": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-your-golf-travel-4499707604": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7426,20 +7411,10 @@
    "cv": "Investment (IB / PE) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/corporate-finance-exec-m-a-at-austin-rose-associates-4498718281": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 21
-  },
   "https://www.linkedin.com/jobs/view/ceemea-emerging-markets-investment-banking-associate-at-deutsche-bank-4500894005": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-brellis-recruitment-limited-4498769123": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/business-unit-management-accountant-peterborough-uk-at-hwm-global-4492054656": {
    "id": "finance",
@@ -7911,11 +7886,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/associate-corporate-finance-at-lord-search-selection-4499974042": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -7940,11 +7910,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/pension-fund-accountant-at-michael-page-4501937749": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4501926634": {
    "id": "finance",
@@ -9000,6 +8965,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/tprm-risk-analyst-at-hargreaves-lansdown-4504109855": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/development-project-accountant-at-notting-hill-genesis-4502972207": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }
