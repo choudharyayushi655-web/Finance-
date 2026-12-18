@@ -2632,6 +2632,11 @@
    "register_name": "Harris Federation",
    "match": "exact"
   },
+  "HarrisonParrott Ltd": {
+   "licensed": true,
+   "register_name": "Harrison/Parrott Ltd",
+   "match": "exact"
+  },
   "Harrods": {
    "licensed": true,
    "register_name": "Harrods Ltd",
@@ -6166,6 +6171,11 @@
    "licensed": true,
    "register_name": "Wheatley Software Solutions Limited",
    "match": "prefix"
+  },
+  "WILDERNESS WAY": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "WMJobs": {
    "licensed": false,

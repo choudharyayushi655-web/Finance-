@@ -2746,4 +2746,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/regulation-and-accreditation-officer/57697385 | NFP People Limited | Regulation and Accreditation Officer | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/freelance-quantity-surveyor-127911963 | S1Jobs | Freelance Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://job-boards.greenhouse.io/drweng/jobs/8497710 | DRW | Risk Analyst - Risk Management | London | posted: 2026-12-18
+- [ ] https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/77740 | Next | Assistant Finance Analyst - 7 month FTC | Leicester, Leicestershire, United Kingdom | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/liquid-credit-investment-associate-global-credit-fund-at-confidential-global-4504115094 | Confidential Global | Liquid Credit Investment Associate - Global Credit Fund | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-mathematician-quant-hedge-fund-london-uk-at-vennbridge-4500839497 | Vennbridge | Junior Accountant/Mathematician - Quant Hedge Fund - London, UK | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-b2b-nutrition-at-thg-4486893627 | THG | Assistant Management Accountant - B2B | Nutrition | Manchester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-wilderness-way-4502013529 | WILDERNESS WAY | Management Accountant | Penrith, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/qualified-accountant-part-time-temporary/57698182 | HarrisonParrott Ltd | Qualified Accountant - Part time, Temporary | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/financial-reporting-control-analyst-2/ | via ScotJobsNet | Financial Reporting & Control Analyst | Midlothian, Scotland | posted: 2026-12-18 | note: via ScotJobsNet
+
 ## Processed
