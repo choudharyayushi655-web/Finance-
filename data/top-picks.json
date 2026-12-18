@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:24:42.130Z",
+ "generated_at": "2026-12-18T09:50:22.890Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 159,
+   "matching": 161,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -41,15 +41,15 @@
      "sponsor": true
     },
     {
-     "title": "Junior Commercial Finance Business Partner SBH",
-     "company": "Diageo",
-     "location": "London, England",
-     "posted": "2026-12-15",
-     "url": "https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1",
+     "title": "Commercial Finance Analyst - Retail Costs / Shrink",
+     "company": "Sainsbury's",
+     "location": "London, London, United Kingdom",
+     "posted": "2026-12-18",
+     "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813",
      "score": 32,
      "why": [
-      "Commercial Finance",
-      "Finance Business Partner"
+      "Finance Analyst",
+      "Commercial Finance"
      ],
      "sponsor": true
     }
@@ -599,11 +599,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-lottie-4486294694": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-transunion-4479373904": {
    "id": "finance",
@@ -4220,11 +4215,6 @@
    "cv": "Equity CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-walker-hamill-4492644616": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medlock-partners-4493660229": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7210,20 +7200,10 @@
    "cv": "Credit CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/underwriting-portfolio-analyst-at-broaden-4486901371": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/group-financial-analyst-at-vni-finance-4497665508": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/associate-accountant-finance-associate-at-wood-4497417876": {
    "id": "finance",
@@ -8941,6 +8921,36 @@
    "score": 8
   },
   "https://www.s1jobs.com/job/accountant-mor12486-127908061": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 32
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-analyst-at-biffa-4503497916": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-%E2%80%93-leasing-at-triple-point-4503957466": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-baker-charles-4503974041": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.s1jobs.com/job/finance-business-partner-127910774": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.s1jobs.com/job/regional-financial-controller-1-year-fixed-term-127909871": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
