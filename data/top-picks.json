@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:31:38.576Z",
+ "generated_at": "2026-12-18T07:24:42.130Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 160,
+   "matching": 159,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 52,
+   "matching": 51,
    "picks": [
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
@@ -3260,11 +3260,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/research-analyst-credit-investments-group-at-ubs-4491870349": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/group-risk-associate-analyst-at-arrow-global-group-4492036651": {
    "id": "credit",
    "cv": "Credit CV",
@@ -6415,16 +6410,6 @@
    "cv": "Real Estate CV",
    "score": 4
   },
-  "https://centrica.wd3.myworkdayjobs.com/centrica/job/Reading/Treasury-Accountant---12-month-FTC_R0089765": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://centrica.wd3.myworkdayjobs.com/centrica/job/Dublin/Associate-Credit---Collections-Analyst--maternity-cover-_R0091093": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
-  },
   "https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Financial-Controller_UMG-28169": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8944,6 +8929,21 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/2027-graduate-programme-quantitative-credit-risk-trader-at-targetjobs-uk-4502904842": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.reed.co.uk/jobs/graduate-trainee-aca-accountant--canterbury/57696007": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/accountant-mor12486-127908061": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }
