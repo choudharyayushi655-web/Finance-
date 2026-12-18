@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:08:47.638Z",
+ "generated_at": "2026-12-18T02:31:38.576Z",
  "order": [
   "finance",
   "credit",
@@ -1365,11 +1365,6 @@
    "cv": "Equity CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/buy-side-investment-analyst-assistent-at-oak-life-science-ltd-4488781457": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-brown-brown-4427951209": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1569,11 +1564,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-accountable-recruitment-limited-4488871991": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-thrive-childcare-and-education-4487168867": {
    "id": "finance",
@@ -8949,6 +8939,11 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/restructuring-investment-analyst-at-gambit-search-4503715342": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
   }
  }
 }

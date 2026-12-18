@@ -2720,5 +2720,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/company-accountant/57695136 | Headstar | Company Accountant | Bradford, West Yorkshire | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-kingdom-services-group-ltd-4502421562 | Kingdom Services Group Ltd | Assistant Management Accountant | Newton-Le-Willows, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070 | eFinancialCareers | Portfolio Analyst Real Estate - PSD | London | posted: 2026-12-17 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/restructuring-investment-analyst-at-gambit-search-4503715342 | Gambit Search | Restructuring Investment Analyst | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed

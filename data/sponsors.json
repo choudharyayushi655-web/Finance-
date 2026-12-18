@@ -2317,6 +2317,11 @@
    "register_name": "Galliford Try Plc",
    "match": "exact"
   },
+  "Gambit Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Gemini": {
    "licensed": false,
    "register_name": null,

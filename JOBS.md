@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 18 Dec, 01:08** (UK time) · **1741 open roles** at 846 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 18 Dec, 02:31** (UK time) · **1740 open roles** at 846 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 18 Dec, 01:04** · hourly scan · checked 202 boards · **1 new role**
+**Fri 18 Dec, 02:27** · hourly scan · checked 202 boards · **1 new role**
 
-### Real Estate CV: 1
+### Equity CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-17 | [Portfolio Analyst Real Estate - PSD](https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070) | eFinancialCareers | London | ✅ |
+| 2026-12-17 | [Restructuring Investment Analyst](https://www.linkedin.com/jobs/view/restructuring-investment-analyst-at-gambit-search-4503715342) | Gambit Search | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<details>
+<summary><b>02:27</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-17 | [Restructuring Investment Analyst](https://www.linkedin.com/jobs/view/restructuring-investment-analyst-at-gambit-search-4503715342) | Gambit Search | London Area, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>01:04</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
@@ -939,9 +950,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (999)](#finance-fpa-cv-999) · [Credit (219)](#credit-cv-219) · [Equity (79)](#equity-cv-79) · [Investment (154)](#investment-ib--pe-cv-154) · [Consulting (20)](#consulting-cv-20) · [Real Estate (22)](#real-estate-cv-22) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (998)](#finance-fpa-cv-998) · [Credit (219)](#credit-cv-219) · [Equity (79)](#equity-cv-79) · [Investment (154)](#investment-ib--pe-cv-154) · [Consulting (20)](#consulting-cv-20) · [Real Estate (22)](#real-estate-cv-22) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
-### Finance (FP&A) CV: 999
+### Finance (FP&A) CV: 998
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1808,7 +1819,6 @@ Everything matched so far, newest first within each CV: [Finance (999)](#finance
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57544693) | Pennon Group | Exeter, Devon | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57544356) | VIA MATCH LIMITED | London | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57545445) | Randstad Finance | South East London, London | ❔ |
-| 2026-11-09 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-accountable-recruitment-limited-4488871991) | Accountable Recruitment Limited | Warrington, England, United Kingdom | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57546546) | Altum Consulting | London | ❔ |
 | 2026-11-09 | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57543913) | Agility | Leeds, West Yorkshire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57540093) | Kenneth Brian Associates Limited | Surbiton, Surrey | ❔ |
@@ -2174,6 +2184,7 @@ Everything matched so far, newest first within each CV: [Finance (999)](#finance
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-17 | [Equity Research Analyst, Equity Long / Short Hedge Fund , London](https://www.linkedin.com/jobs/view/equity-research-analyst-equity-long-short-hedge-fund-london-at-greenwich-partners-4503705176) | Greenwich Partners | Greater London, England, United Kingdom | ❔ |
+| 2026-12-17 | [Restructuring Investment Analyst](https://www.linkedin.com/jobs/view/restructuring-investment-analyst-at-gambit-search-4503715342) | Gambit Search | London Area, United Kingdom | ❔ |
 | 2026-12-15 | [Investment/Research Analyst – Single Family Office](https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378) | Agreus | London Area, United Kingdom | ✅ |
 | 2026-12-15 | [Research Analyst](https://www.reed.co.uk/jobs/research-analyst/57687550) | Harris Federation | London | ✅ |
 | 2026-12-15 | [Equity Research Associate - AI Trainer](https://www.linkedin.com/jobs/view/equity-research-associate-ai-trainer-at-dataannotation-4502761945) | DataAnnotation | United Kingdom | ❔ |
@@ -2240,7 +2251,6 @@ Everything matched so far, newest first within each CV: [Finance (999)](#finance
 | 2026-11-10 | [Bloomberg Intelligence European Quantitative Equity Research Strategist](https://www.linkedin.com/jobs/view/bloomberg-intelligence-european-quantitative-equity-research-strategist-at-bloomberg-4487806859) | Bloomberg | London, England, United Kingdom | ✅ |
 | — | [Growth Equity - Investment Associate - eFinancialCareers](https://www.reed.co.uk/jobs/growth-equity-investment-associate-efinancialcareers/57546014) | eFinancialCareers | London | ✅ |
 | 2026-11-08 | [Buy side investment analyst](https://www.linkedin.com/jobs/view/buy-side-investment-analyst-at-oak-life-science-ltd-4488788086) | OAK LIFE SCIENCE LTD | London, England, United Kingdom | ❔ |
-| 2026-11-08 | [Buy side investment analyst assistent](https://www.linkedin.com/jobs/view/buy-side-investment-analyst-assistent-at-oak-life-science-ltd-4488781457) | OAK LIFE SCIENCE LTD | London, England, United Kingdom | ❔ |
 | — | [AIM Research Analyst - Quilter](https://www.reed.co.uk/jobs/aim-research-analyst-quilter/57527886) | eFinancialCareers | London | ✅ |
 | — | [Cash Equity Quant Researcher / London/ New York - Open](https://www.reed.co.uk/jobs/cash-equity-quant-researcher-london-new-york-open/57527927) | eFinancialCareers | London | ✅ |
 | — | [Quantitative Researcher - Systematic Equities](https://www.reed.co.uk/jobs/quantitative-researcher-systematic-equities/57527870) | eFinancialCareers | London | ✅ |
@@ -2725,10 +2735,12 @@ Everything matched so far, newest first within each CV: [Finance (999)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>177 roles taken off the list because the firm closed the posting</summary>
+<summary>179 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 18 Dec, 02:28 | Buy side investment analyst assistent | OAK LIFE SCIENCE LTD |
+| Fri 18 Dec, 02:27 | Assistant Management Accountant | Accountable Recruitment Limited |
 | Fri 18 Dec, 01:08 | Treasury Capital Analyst | Trafigura |
 | Fri 18 Dec, 01:08 | Management Accountant | AUSTIN MATLEY |
 | Fri 18 Dec, 01:07 | Junior Financial Analyst | The Citco Group Limited |

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1290 firms checked, 600 matched, 690 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1291 firms checked, 600 matched, 691 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (690)
+## Not found (691)
 
 - 93 MGMT
 - AAA Global
@@ -273,6 +273,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - GPN Recruitment Ltd
 - GREENE KING BREWING & RETAILING
 - GSR Markets
+- Gambit Search
 - Gemini
 - Gen II Fund Services
 - Get Recruited
