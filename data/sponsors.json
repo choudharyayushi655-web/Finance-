@@ -1647,6 +1647,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Cytiva": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "DCA Design International": {
    "licensed": true,
    "register_name": "DCA Design International",
@@ -3037,6 +3042,11 @@
    "register_name": "IRIS Group Limited",
    "match": "exact"
   },
+  "Ithaca Energy": {
+   "licensed": true,
+   "register_name": "Ithaca Energy (UK) Limited",
+   "match": "exact"
+  },
   "Ivy Rock Partners": {
    "licensed": false,
    "register_name": null,
@@ -3226,6 +3236,11 @@
    "licensed": true,
    "register_name": "KEPLIN GROUP LIMITED",
    "match": "exact"
+  },
+  "Kersia, inventing a food safe world": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Kier Group": {
    "licensed": true,
@@ -6241,6 +6256,11 @@
    "licensed": true,
    "register_name": "Wells Fargo Bank N.A.",
    "match": "prefix"
+  },
+  "Welltower™ Inc.": {
+   "licensed": true,
+   "register_name": "HCN UK Management Services Limited T/a Welltower",
+   "match": "trading name"
   },
   "Wesco": {
    "licensed": false,

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1300 firms checked, 604 matched, 696 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1304 firms checked, 606 matched, 698 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (696)
+## Not found (698)
 
 - 93 MGMT
 - AAA Global
@@ -196,6 +196,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Culina
 - Cumberland Farms UK
 - Cygnet
+- Cytiva
 - DFDS
 - DFS Group
 - DJH
@@ -376,6 +377,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Kennedy Pearce Consulting
 - Kenneth Brian Associates Limited
 - Kenton Black Finance
+- Kersia, inventing a food safe world
 - Klarna
 - Klipboard
 - Knights

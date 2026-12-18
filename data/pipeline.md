@@ -2755,4 +2755,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/qualified-accountant-part-time-temporary/57698182 | HarrisonParrott Ltd | Qualified Accountant - Part time, Temporary | London | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/financial-reporting-control-analyst-2/ | via ScotJobsNet | Financial Reporting & Control Analyst | Midlothian, Scotland | posted: 2026-12-18 | note: via ScotJobsNet
 
+- [ ] https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland/Associate-Front-Office-Quantitative-Analyst---Commodities--Capital-Markets--London-_R-0000195529-2 | RBC | Associate Front Office Quantitative Analyst - Commodities, Capital Markets (London) | London, United Kingdom of Great Britain and Northern Ireland | posted: 2026-12-17
+- [ ] https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544 | Rothschild & Co | Equity Research Analyst | London | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-d-m-at-cytiva-4502528971 | Cytiva | FP&A Analyst, D&M | Little Chalfont, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-ncr-atleos-4502968095 | NCR Atleos | Finance Analyst | Dundee, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fp-a-at-welltower%E2%84%A2-inc-nyse-well-4504119291 | Welltower™ Inc. (NYSE:WELL) | Associate, FP&A | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-m-f-at-kersia-inventing-a-food-safe-world-4504125575 | Kersia, inventing a food safe world | Management Accountant (M/F) | Bury, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-ithaca-energy-4504103849 | Ithaca Energy | Finance Graduate | Aberdeen, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-bank-of-america-4504138384 | Bank of America | Finance Analyst | Chester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/accountant-hscp-finance-resources-wdn06880-127912990 | S1Jobs | Accountant Hscp Finance Resources Wdn06880 | Scotland | note: via S1Jobs
+
 ## Processed
