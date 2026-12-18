@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:58:07.536Z",
+ "generated_at": "2026-12-18T01:08:47.638Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 168,
+   "matching": 160,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 55,
+   "matching": 52,
    "picks": [
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 20,
+   "matching": 21,
    "picks": [
     {
      "title": "Investment/Research Analyst – Single Family Office",
@@ -120,7 +120,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 47,
+   "matching": 43,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -184,8 +184,20 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 10,
+   "matching": 11,
    "picks": [
+    {
+     "title": "Portfolio Analyst Real Estate - PSD",
+     "company": "eFinancialCareers",
+     "location": "London",
+     "posted": "2026-12-17",
+     "url": "https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070",
+     "score": 22,
+     "why": [
+      "Real Estate"
+     ],
+     "sponsor": true
+    },
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
      "company": "Schroders",
@@ -195,18 +207,6 @@
      "score": 16,
      "why": [
       "Lending"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Investment Analyst",
-     "company": "Columbia Lake Partners",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-12-14",
-     "url": "https://www.linkedin.com/jobs/view/investment-analyst-at-columbia-lake-partners-4496732192",
-     "score": 14,
-     "why": [
-      "Investment Analyst"
      ],
      "sponsor": true
     }
@@ -2384,16 +2384,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/junior-financial-analyst-at-the-citco-group-limited-4488970190": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/treasury-capital-analyst-at-trafigura-4488961130": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/management-accountant/57566333": {
    "id": "finance",
@@ -5495,11 +5485,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-austin-matley-4496334469": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/financial-planning-analyst/57623815": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6645,11 +6630,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/private-credit-investment-specialist-at-macquarie-group-4494845196": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 3
-  },
   "https://www.s1jobs.com/job/systems-accountant-127857745": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6990,20 +6970,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-gtm-finance-at-ifs-4497405710": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-james-fisher-and-sons-plc-4499859333": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/credit-research-analyst-commodities-sector-hedge-fund-at-selby-jennings-4499834114": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/real-time-risk-analyst-in-play-at-entain-4499873105": {
    "id": "credit",
@@ -8974,6 +8944,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 22
   }
  }
 }
