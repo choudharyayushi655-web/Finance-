@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:18:36.455Z",
+ "generated_at": "2026-12-18T23:15:16.719Z",
  "order": [
   "finance",
   "credit",
@@ -2261,11 +2261,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/London-United-Kingdom/Associate--Investments-Client-Group---Asset-Management_R158225": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 6
-  },
   "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Non-Financial-Risk-Analyst--11-month-FTC-_R20521": {
    "id": "credit",
    "cv": "Credit CV",
@@ -3351,20 +3346,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/corporate-credit-associate-at-quantum-search-group-4492133811": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/global-equities-financial-reporting-analysis-control-associate-at-jpmorganchase-4372709633": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-welsh-desirable-at-acca-careers-4492149548": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-burman-recruitment-4492297561": {
    "id": "finance",
@@ -4361,20 +4346,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-adecco-4493009037": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/credit-analyst-high-yield-at-mason-blake-4472529321": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-at-walker-hamill-4482532313": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-at-bnp-paribas-4494150826": {
    "id": "other",
