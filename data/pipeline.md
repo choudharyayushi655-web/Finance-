@@ -2782,5 +2782,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384 | targetjobs UK | Graduate Executive – Financial Reporting | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57699212 | Harper May Ltd | FP&A Analyst | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729 | S1Jobs | Trainee Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/finance-associate-127916555 | S1Jobs | Finance Associate | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127916260 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
