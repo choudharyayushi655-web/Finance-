@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1305 firms checked, 607 matched, 698 not found.
+Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1306 firms checked, 607 matched, 699 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (698)
+## Not found (699)
 
 - 93 MGMT
 - AAA Global
@@ -496,6 +496,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Payhawk
 - Peace Recruitment
 - Pearse Portfolio
+- Perrigo Company plc
 - Pertemps Network Group
 - Pertemps Scotland
 - Pharos Search Partners

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:42:11.818Z",
+ "generated_at": "2026-12-19T02:49:48.403Z",
  "order": [
   "finance",
   "credit",
@@ -3130,16 +3130,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-corecruitment-ltd-4492002854": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-palatine-talent-4491823625": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/management-accountant/57586989": {
    "id": "finance",
@@ -8101,11 +8091,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8986594002": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-lockheed-martin-4500719827": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8920,6 +8905,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 27
+  },
+  "https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-perrigo-company-plc-4502553080": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

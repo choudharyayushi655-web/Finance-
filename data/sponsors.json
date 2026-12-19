@@ -4532,6 +4532,11 @@
    "register_name": "PERIGUS ENERGY UK LIMITED",
    "match": "exact"
   },
+  "Perrigo Company plc": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Pertemps Network Group": {
    "licensed": false,
    "register_name": null,
