@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:36:38.461Z",
+ "generated_at": "2026-12-19T19:01:58.992Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 46,
+   "matching": 47,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -2642,11 +2642,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/finance-graduate-at-murphy-4490689907": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/fp-a-analyst/57579760": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3871,11 +3866,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/client-accountant-at-csc-4466692857": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-uk-4423005627": {
    "id": "finance",
@@ -7077,11 +7067,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-fin-search-4497986731": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 24
-  },
   "https://www.linkedin.com/jobs/view/credit-underwriter-corporates-credit-at-bank-of-america-4497992822": {
    "id": "credit",
    "cv": "Credit CV",
@@ -7606,11 +7591,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-bruin-4499905113": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/credit-portfolio-group-xva-pricing-capital-solutions-emea-associate-at-jpmorganchase-4477860979": {
    "id": "credit",
@@ -8921,6 +8901,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/analyst-ii-restructuring-at-kroll-4477716412": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-france-benelux-ecm-analyst-london-at-jpmorganchase-4504356827": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }
