@@ -2773,4 +2773,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-perrigo-company-plc-4502553080 | Perrigo Company plc | Accountant | Wrafton, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-credit-lending-london-at-targetjobs-uk-4503307888 | targetjobs UK | 2027 BNY Analyst Program – Credit & Lending (London) | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814 | JPMorgan Chase | Wholesale Credit Risk – EMEA Emerging Markets - Associate | LONDON, United Kingdom | posted: 2026-12-18
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818299 | JPMorgan Chase | Market Risk Coverage Associate – Equities | LONDON, United Kingdom | posted: 2026-12-18
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815501 | JPMorgan Chase | Strategy Associate | LONDON, LONDON, United Kingdom | posted: 2026-12-17
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817345 | JPMorgan Chase | Investment Banking - EMEA Business Services - Analyst - London | LONDON, LONDON, United Kingdom | posted: 2026-12-17
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817848 | JPMorgan Chase | Global Corporate Banking- Mid Cap Sponsors Coverage – Senior Analyst/Junior Associate - London | LONDON, United Kingdom | posted: 2026-12-17
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818236 | JPMorgan Chase | Investment Banking - France & BeNeLux ECM - Analyst - London | LONDON, LONDON, United Kingdom | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384 | targetjobs UK | Graduate Executive – Financial Reporting | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57699212 | Harper May Ltd | FP&A Analyst | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729 | S1Jobs | Trainee Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

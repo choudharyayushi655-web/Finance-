@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:26:30.393Z",
+ "generated_at": "2026-12-19T08:57:34.907Z",
  "order": [
   "finance",
   "credit",
@@ -58,8 +58,21 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 53,
+   "matching": 56,
    "picks": [
+    {
+     "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
+     "company": "JPMorgan Chase",
+     "location": "LONDON, United Kingdom",
+     "posted": "2026-12-18",
+     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814",
+     "score": 29,
+     "why": [
+      "Credit Risk",
+      "Wholesale Credit"
+     ],
+     "sponsor": true
+    },
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
      "company": "Schroders",
@@ -71,25 +84,13 @@
       "Lending"
      ],
      "sponsor": true
-    },
-    {
-     "title": "Credit Risk Strategy Analyst",
-     "company": "Barclays",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-11",
-     "url": "https://www.linkedin.com/jobs/view/credit-risk-strategy-analyst-at-barclays-4499182424",
-     "score": 20,
-     "why": [
-      "Credit Risk"
-     ],
-     "sponsor": true
     }
    ]
   },
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 23,
+   "matching": 24,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -121,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 42,
+   "matching": 45,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -153,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 12,
+   "matching": 13,
    "picks": [
     {
      "title": "Credit Risk Strategy Analyst",
@@ -168,15 +169,14 @@
      "sponsor": true
     },
     {
-     "title": "Strategy Associate Consultant, Generalist (M, F, D) – (Hybrid Arrangement)",
-     "company": "L.E.K. Consulting",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-12-08",
-     "url": "https://www.linkedin.com/jobs/view/strategy-associate-consultant-generalist-m-f-d-%E2%80%93-hybrid-arrangement-at-l-e-k-consulting-4478950065",
+     "title": "Strategy Associate",
+     "company": "JPMorgan Chase",
+     "location": "LONDON, LONDON, United Kingdom",
+     "posted": "2026-12-17",
+     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815501",
      "score": 19,
      "why": [
-      "Strategy Associate",
-      "Consultant"
+      "Strategy Associate"
      ],
      "sponsor": true
     }
@@ -5266,11 +5266,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-anne-corder-recruitment-4496345011": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/revenue-pricing-analyst-at-investigo-4496327771": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8236,11 +8231,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-tailored-search-recruitment-4501147650": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-howden-4502726326": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8910,6 +8900,51 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 23
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 29
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818299": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815501": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 19
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817345": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 22
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817848": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818236": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.reed.co.uk/jobs/fp-a-analyst/57699212": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
