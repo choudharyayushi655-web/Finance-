@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:01:58.992Z",
+ "generated_at": "2026-12-19T22:19:23.227Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 153,
+   "matching": 152,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 13,
+   "matching": 12,
    "picks": [
     {
      "title": "Portfolio Analyst Real Estate - PSD",
@@ -272,11 +272,6 @@
    "cv": "Credit CV",
    "score": 15
   },
-  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Associate--Private-Credit-Portfolio-Analytics---Reporting--PFS---Edinburgh_R265409": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
   "https://mfs.wd1.myworkdayjobs.com/mfs-careers/job/London/EMEA-Rates-Trader_MFS-231851": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -311,11 +306,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 18
-  },
-  "https://icg.wd3.myworkdayjobs.com/external_careers/job/London/Associate--Private-Equity-Fund-Investments_R3274": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 19
   },
   "https://wellington.wd5.myworkdayjobs.com/external/job/London-United-Kingdom/EMEA-Financing-Trader_R94724-1": {
    "id": "other",
@@ -3522,11 +3512,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-johnson-controls-4483404082": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/graduate-finance-programme-at-targetjobs-uk-4492551053": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -5012,11 +4997,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/management-partnership-accountant-at-cedar-4495099978": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-telent-technology-services-ltd-4493997953": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6261,11 +6241,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/month-end-accountant-insurance-asset-management-at-miryco-consultants-ltd-4498535152": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/management-accountant/57653036": {
    "id": "finance",
@@ -8911,6 +8886,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/market-risk-coverage-associate-equities-at-jpmorganchase-4504355808": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 10
   }
  }
 }

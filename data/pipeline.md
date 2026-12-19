@@ -2793,5 +2793,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/group-finance-business-partner-at-m-group-4504354727 | M Group | Group Finance Business Partner | Stevenage, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-ii-restructuring-at-kroll-4477716412 | Kroll | Analyst II, Restructuring | Manchester, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-france-benelux-ecm-analyst-london-at-jpmorganchase-4504356827 | JPMorganChase | Investment Banking - France & BeNeLux ECM - Analyst - London | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968 | targetjobs UK | Portfolio Management Analyst - Graduate | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/market-risk-coverage-associate-equities-at-jpmorganchase-4504355808 | JPMorganChase | Market Risk Coverage Associate - Equities | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed
