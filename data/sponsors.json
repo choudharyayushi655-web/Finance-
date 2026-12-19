@@ -3207,6 +3207,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Kainos": {
+   "licensed": true,
+   "register_name": "Kainos Software Ltd",
+   "match": "prefix"
+  },
   "Keeler Recruitment": {
    "licensed": false,
    "register_name": null,

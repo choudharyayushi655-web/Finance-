@@ -2768,5 +2768,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864 | Houlihan Lokey (Campus) | Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London | London, UK | posted: 2026-12-18
 - [ ] https://www.linkedin.com/jobs/view/tprm-risk-analyst-at-hargreaves-lansdown-4504109855 | Hargreaves Lansdown | TPRM Risk Analyst | Bristol, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/development-project-accountant-at-notting-hill-genesis-4502972207 | Notting Hill Genesis | Development Project Accountant | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-consultant%C2%A0-at-kainos-4504302004 | Kainos | Financial Planning & Analysis (FP&A) Consultant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
