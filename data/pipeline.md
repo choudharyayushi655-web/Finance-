@@ -2771,5 +2771,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-consultant%C2%A0-at-kainos-4504302004 | Kainos | Financial Planning & Analysis (FP&A) Consultant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948 | BAE Systems | Project Finance Analyst | Portsmouth, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-perrigo-company-plc-4502553080 | Perrigo Company plc | Accountant | Wrafton, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-credit-lending-london-at-targetjobs-uk-4503307888 | targetjobs UK | 2027 BNY Analyst Program – Credit & Lending (London) | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed

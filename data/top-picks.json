@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:49:48.403Z",
+ "generated_at": "2026-12-19T06:26:30.393Z",
  "order": [
   "finance",
   "credit",
@@ -2891,11 +2891,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/investment-accountant-nged-at-national-grid-4490457206": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-galliford-try-4483635189": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4500,11 +4495,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 11
-  },
-  "https://aig.wd1.myworkdayjobs.com/aig/job/London/Capital-Modelling-Risk-Analyst_JR2604773-1": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/m-a-associate-at-sumer-4484208673": {
    "id": "investment",
@@ -8915,6 +8905,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-credit-lending-london-at-targetjobs-uk-4503307888": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 23
   }
  }
 }
