@@ -1852,6 +1852,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ETRA Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "EY": {
    "licensed": true,
    "register_name": "Ernst & Young",

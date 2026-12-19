@@ -2784,5 +2784,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729 | S1Jobs | Trainee Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/finance-associate-127916555 | S1Jobs | Finance Associate | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127916260 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/market-risk-analyst-at-etra-talent-4502576919 | ETRA Talent | Market Risk Analyst | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127919195 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/asset-management-supervisor-127919188 | S1Jobs | Asset Management Supervisor | Scotland | note: via S1Jobs
 
 ## Processed

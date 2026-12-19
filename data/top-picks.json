@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:24:46.145Z",
+ "generated_at": "2026-12-19T14:50:38.080Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 153,
+   "matching": 152,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -3212,11 +3212,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-the-curve-group-4492042127": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/global-graduate-programme-2027-finance-at-bat-4483851925": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -6242,11 +6237,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-marshalls-plc-4496122108": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-frasers-group-4497330677": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6986,11 +6976,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/emea-finance-analyst-at-spirax-group-4499093380": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-business-partner-at-datapharm-4499043756": {
    "id": "finance",
@@ -8926,6 +8911,21 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/market-risk-analyst-at-etra-talent-4502576919": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 17
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127919195": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/asset-management-supervisor-127919188": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 4
   }
  }
 }
