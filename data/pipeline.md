@@ -2787,5 +2787,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/market-risk-analyst-at-etra-talent-4502576919 | ETRA Talent | Market Risk Analyst | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127919195 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/asset-management-supervisor-127919188 | S1Jobs | Asset Management Supervisor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/emea-equity-research-aerospace-defence-analyst-or-associate-at-jpmorganchase-4504361578 | JPMorganChase | EMEA Equity Research - Aerospace & Defence - Analyst or Associate | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-emea-business-services-analyst-london-at-jpmorganchase-4504376048 | JPMorganChase | Investment Banking - EMEA Business Services - Analyst - London | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-division-industrials-associate-at-morgan-stanley-4409716524 | Morgan Stanley | Investment Banking Division - Industrials - Associate | London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-finance-business-partner-at-m-group-4504354727 | M Group | Group Finance Business Partner | Stevenage, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed

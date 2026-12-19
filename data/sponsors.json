@@ -3552,6 +3552,11 @@
    "register_name": "Lyle & Scott ltd.",
    "match": "exact"
   },
+  "M Group": {
+   "licensed": true,
+   "register_name": "M GROUP (SERVICES) LIMITED",
+   "match": "exact"
+  },
   "M&G": {
    "licensed": true,
    "register_name": "M & G PlC",
