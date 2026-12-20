@@ -2795,5 +2795,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-france-benelux-ecm-analyst-london-at-jpmorganchase-4504356827 | JPMorganChase | Investment Banking - France & BeNeLux ECM - Analyst - London | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968 | targetjobs UK | Portfolio Management Analyst - Graduate | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/market-risk-coverage-associate-equities-at-jpmorganchase-4504355808 | JPMorganChase | Market Risk Coverage Associate - Equities | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-banking-associate-metals-mining-uk-industrials-at-citi-4486907860 | Citi | Corporate Banking Associate - Metals & Mining (UK Industrials) | London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-tmt-at-robertson-wright-4504378658 | Robertson Wright | Investment Banking Associate - TMT | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57699223 | Harper May Ltd | Financial Controller | Waltham Cross, Hertfordshire | posted: 2026-12-19 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57694456 | Cpl UK | Finance Business Partner | Darlington, County Durham | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57698387 | Headstar | Assistant Management Accountant | Leeds, West Yorkshire | posted: 2026-12-19 | note: via Reed
 
 ## Processed

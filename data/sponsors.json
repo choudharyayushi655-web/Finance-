@@ -1,5 +1,5 @@
 {
- "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv",
+ "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv",
  "note": "A licence does not mean a given role will sponsor; check the advert.",
  "firms": {
   "10x Banking": {
@@ -1606,6 +1606,11 @@
    "licensed": true,
    "register_name": "Coventry University",
    "match": "exact"
+  },
+  "Cpl UK": {
+   "licensed": true,
+   "register_name": "CPL Global Ltd",
+   "match": "prefix"
   },
   "Creative Artists Agency": {
    "licensed": true,
@@ -3893,9 +3898,9 @@
    "match": "none"
   },
   "Miryco Consultants Ltd": {
-   "licensed": true,
-   "register_name": "Miryco Consultants Ltd",
-   "match": "exact"
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Mitchell Adam": {
    "licensed": false,
@@ -4599,7 +4604,7 @@
   },
   "Pleo": {
    "licensed": true,
-   "register_name": "Pleo Technologies Limited",
+   "register_name": "Pleo Technologies Ltd",
    "match": "alias"
   },
   "Pliant": {

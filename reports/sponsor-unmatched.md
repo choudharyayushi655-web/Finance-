@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-13 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 1308 firms checked, 608 matched, 700 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1309 firms checked, 608 matched, 701 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (700)
+## Not found (701)
 
 - 93 MGMT
 - AAA Global
@@ -439,6 +439,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Michael Page Finance
 - Milton Keynes City Council
 - Mint Velvet
+- Miryco Consultants Ltd
 - Mitchell Adam
 - Mobilize Financial Services
 - Mollie
@@ -707,7 +708,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (86)
+## Matched automatically by close name; worth a glance (87)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -728,6 +729,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cobalt → Cobalt Labs UK Limited (prefix)
 - Columbia Lake Partners → Columbia Lake Partners Manager, LLP (prefix)
 - Compass Group UK & Ireland Ltd → Compass Group UK & Ireland Limited Registered Office (prefix)
+- Cpl UK → CPL Global Ltd (prefix)
 - DS Smith → DS Smith Business Services Limited (prefix)
 - Duco → Duco Technology Limited (prefix)
 - EQT Group → EQT Partners Limited (prefix)
