@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:33:12.121Z",
+ "generated_at": "2026-12-20T13:56:54.623Z",
  "order": [
   "finance",
   "credit",
@@ -3126,11 +3126,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-investigo-4492065051": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/group-risk-associate-analyst-at-arrow-global-group-4492036651": {
    "id": "credit",
