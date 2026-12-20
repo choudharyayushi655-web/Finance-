@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 01:10** (UK time) · **1733 open roles** at 821 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 01:36** (UK time) · **1732 open roles** at 821 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,33 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 01:07** · hourly scan · checked 202 boards · **5 new roles**
+**Sun 20 Dec, 01:31** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57698387) | Headstar | Leeds, West Yorkshire | ❔ |
-| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57694456) | Cpl UK | Darlington, County Durham | ✅ |
-| 2026-12-19 | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57699223) | Harper May Ltd | Waltham Cross, Hertfordshire | ❔ |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Corporate Banking Associate - Metals & Mining (UK Industrials)](https://www.linkedin.com/jobs/view/corporate-banking-associate-metals-mining-uk-industrials-at-citi-4486907860) | Citi | London, England, United Kingdom | ✅ |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Investment Banking Associate - TMT](https://www.linkedin.com/jobs/view/investment-banking-associate-tmt-at-robertson-wright-4504378658) | Robertson Wright | London Area, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sun 20 Dec, 01:07** (5: Finance 3 · Credit 1 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (149 matching)
+**Finance (FP&A) CV** (148 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
@@ -76,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<sub>Nothing new at: 01:31</sub>
 
 <details>
 <summary><b>01:07</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 1 · Investment 1</summary>
@@ -1121,9 +1105,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (987)](#finance-fpa-cv-987) · [Credit (221)](#credit-cv-221) · [Equity (77)](#equity-cv-77) · [Investment (157)](#investment-ib--pe-cv-157) · [Consulting (21)](#consulting-cv-21) · [Real Estate (22)](#real-estate-cv-22) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (986)](#finance-fpa-cv-986) · [Credit (221)](#credit-cv-221) · [Equity (77)](#equity-cv-77) · [Investment (157)](#investment-ib--pe-cv-157) · [Consulting (21)](#consulting-cv-21) · [Real Estate (22)](#real-estate-cv-22) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 987
+### Finance (FP&A) CV: 986
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1413,7 +1397,6 @@ Everything matched so far, newest first within each CV: [Finance (987)](#finance
 | 2026-12-07 | [The Finance Pathway of Impact - CIPFA Trainee Accountant](https://www.linkedin.com/jobs/view/the-finance-pathway-of-impact-cipfa-trainee-accountant-at-buckinghamshire-council-4498497257) | Buckinghamshire Council | Aylesbury, England, United Kingdom | ❔ |
 | 2026-12-07 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-subsea7-4499261027) | Subsea7 | Aberdeen, Scotland, United Kingdom | ✅ |
 | 2026-12-07 | [Client Accountant (Client Finance - Birmingham)](https://www.linkedin.com/jobs/view/client-accountant-client-finance-birmingham-at-bnp-paribas-real-estate-4496496242) | BNP Paribas Real Estate | Birmingham, England, United Kingdom | ✅ |
-| 2026-12-07 | [Client Accountant (Client Finance - Birmingham)](https://www.linkedin.com/jobs/view/client-accountant-client-finance-birmingham-at-bnp-paribas-4499276396) | BNP Paribas | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-07 | [Financial Services Accountant](https://scotjobsnet.co.uk/job/financial-services-accountant/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
 | 2026-12-07 | [Qualified Accountant](https://www.s1jobs.com/job/qualified-accountant-127859678) | Lochead Sandford Recruitment | Glasgow Area, Scotland | ❔ |
 | — | [Accountant](https://www.s1jobs.com/job/accountant-127832018) | S1Jobs | Scotland | ❔ |
@@ -2899,10 +2882,11 @@ Everything matched so far, newest first within each CV: [Finance (987)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>217 roles taken off the list because the firm closed the posting</summary>
+<summary>218 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 01:32 | Client Accountant (Client Finance - Birmingham) | BNP Paribas |
 | Sun 20 Dec, 01:09 | Management Accountant | Burman Recruitment |
 | Sun 20 Dec, 01:09 | Finance Analyst | Boots UK |
 | Sat 19 Dec, 22:19 | Month-End Accountant - Insurance/Asset Management | Miryco Consultants Ltd |
