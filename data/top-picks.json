@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:33:50.099Z",
+ "generated_at": "2026-12-20T07:15:20.558Z",
  "order": [
   "finance",
   "credit",
@@ -456,11 +456,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://landsecurities.wd3.myworkdayjobs.com/landseccareers/job/London/Finance-Analyst---Cost-Insights---Performance_R0003866": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041": {
    "id": "fund",
@@ -2462,11 +2457,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-maternity-cover-at-circana-4480694747": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.reed.co.uk/jobs/market-risk-product-analyst/57562979": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2546,11 +2536,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-and-adaptive-planning-analyst-at-select-tech-4491507238": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/shipping-accountant-at-richard-james-recruitment-specialists-ltd-4491293805": {
    "id": "finance",
@@ -2861,11 +2846,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-summit-energy-europe-4490409871": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-galliford-try-4483635189": {
    "id": "finance",
@@ -3336,21 +3316,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 20
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-allianz-commercial-4492498788": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-south-west-water-4492186621": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analysis-specialist-global-revenue-team-at-sapiens-4492446853": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-aries-global-4486385283": {
    "id": "investment",
@@ -8896,6 +8861,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.reed.co.uk/jobs/graduate-pricing-analyst/57699823": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
