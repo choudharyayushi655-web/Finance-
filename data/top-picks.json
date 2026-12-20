@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:36:32.865Z",
+ "generated_at": "2026-12-20T19:06:34.955Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 150,
+   "matching": 149,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -2917,11 +2917,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://abrdn.wd3.myworkdayjobs.com/abrdn/job/Edinburgh/Risk-Analyst--Private-Markets_R0074255": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
-  },
   "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107014": {
    "id": "equity",
    "cv": "Equity CV",
@@ -2936,11 +2931,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/m-a-analyst-fig-at-alan-mitchell-4480787999": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/investment-banking-emea-strategic-investors-group-sig-analyst-associate-london-at-jpmorganchase-4490194192": {
    "id": "investment",
@@ -3391,11 +3381,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/model-risk-analyst-divisional-at-pacific-life-re-4492529361": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
   },
   "https://www.reed.co.uk/jobs/change-ba-market-risk-ccr-frtb-python-crisil/57590182": {
    "id": "credit",
@@ -8781,11 +8766,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/group-finance-business-partner-at-m-group-4504354727": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/analyst-ii-restructuring-at-kroll-4477716412": {
    "id": "investment",
