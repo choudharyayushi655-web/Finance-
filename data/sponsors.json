@@ -3357,10 +3357,20 @@
    "register_name": "Badenoch and Clark Limited T/A LHH Recruitment Solutions",
    "match": "trading name"
   },
+  "LMAX Group": {
+   "licensed": true,
+   "register_name": "LMAX Limited",
+   "match": "exact"
+  },
   "LSEG": {
    "licensed": true,
    "register_name": "London Stock Exchange Group plc",
    "match": "alias"
+  },
+  "LSL Property Services plc": {
+   "licensed": true,
+   "register_name": "LSL Property Services PLC",
+   "match": "exact"
   },
   "Lagardère Travel Retail": {
    "licensed": false,
@@ -5756,6 +5766,11 @@
    "licensed": true,
    "register_name": "Dune Advisors Limited",
    "match": "prefix"
+  },
+  "The Emerald Group Ltd, Search and Selection": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Employment Network": {
    "licensed": false,

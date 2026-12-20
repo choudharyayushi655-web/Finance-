@@ -2805,5 +2805,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-corporate-travel-management-ctm-group-4495312339 | Corporate Travel Management (CTM) Group | Financial Accountant | London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127923607 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/finance-systems-graduate-127920542 | S1Jobs | Finance Systems Graduate | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/fp-a-partner-at-lsl-property-services-plc-4503607556 | LSL Property Services plc | FP&A Partner | Kettering, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-associate-1-year-maternity-cover-at-lmax-group-4504506976 | LMAX Group | Finance Associate - 1 Year Maternity Cover | London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703 | targetjobs UK | FS Business Risk Services Graduate Programme | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/model-risk-analyst-divisional-30168-at-the-emerald-group-ltd-search-and-selection-4479812891 | The Emerald Group Ltd, Search and Selection | MODEL RISK ANALYST, DIVISIONAL | 30168 | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quant-model-risk-associate-rates-at-jpmorganchase-4418459935 | JPMorganChase | Quant Model Risk Associate - Rates | Greater London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-sf-partners-4502836357 | SF Partners | Financial Accountant | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-icaew-chartered-accountant-%E2%80%93-aca-graduate-scheme-at-targetjobs-uk-4503621016 | targetjobs UK | Trainee ICAEW Chartered Accountant – ACA (Graduate Scheme) | Milton Keynes, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed
