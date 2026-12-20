@@ -2812,5 +2812,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quant-model-risk-associate-rates-at-jpmorganchase-4418459935 | JPMorganChase | Quant Model Risk Associate - Rates | Greater London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-sf-partners-4502836357 | SF Partners | Financial Accountant | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/trainee-icaew-chartered-accountant-%E2%80%93-aca-graduate-scheme-at-targetjobs-uk-4503621016 | targetjobs UK | Trainee ICAEW Chartered Accountant – ACA (Graduate Scheme) | Milton Keynes, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-analyst-at-robertson-wright-4504540267 | Robertson Wright | Corporate Finance Analyst | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4504535433 | Robertson Wright | Investment Banking Associate - Elite Boutique | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4504523856 | Fram Search | Investment Associate - Venture Capital | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed

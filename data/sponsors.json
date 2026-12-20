@@ -2222,6 +2222,11 @@
    "register_name": "Fox's Burton's Companies (FBC) UK Limited",
    "match": "exact"
   },
+  "Fram Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Franklin Templeton": {
    "licensed": true,
    "register_name": "Franklin Templeton Global Investors Limited",
