@@ -1597,6 +1597,11 @@
    "register_name": "Corona Energy Limited",
    "match": "exact"
   },
+  "Corporate Travel Management (CTM) Group": {
+   "licensed": true,
+   "register_name": "Corporate Travel Management (United Kingdom) Limited",
+   "match": "exact"
+  },
   "Corriculo Ltd": {
    "licensed": false,
    "register_name": null,

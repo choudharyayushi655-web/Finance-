@@ -2801,5 +2801,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57694456 | Cpl UK | Finance Business Partner | Darlington, County Durham | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57698387 | Headstar | Assistant Management Accountant | Leeds, West Yorkshire | posted: 2026-12-19 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/graduate-pricing-analyst/57699823 | The Automobile Association | Graduate Pricing Analyst | Basingstoke, Hampshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/global-corporate-banking-mid-cap-sponsors-coverage-senior-analyst-junior-associate-london-at-jpmorganchase-4504364423 | JPMorganChase | Global Corporate Banking- Mid Cap Sponsors Coverage - Senior Analyst/Junior Associate - London | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-corporate-travel-management-ctm-group-4495312339 | Corporate Travel Management (CTM) Group | Financial Accountant | London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127923607 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/finance-systems-graduate-127920542 | S1Jobs | Finance Systems Graduate | Scotland | note: via S1Jobs
 
 ## Processed
