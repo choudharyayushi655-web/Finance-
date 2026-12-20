@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 22:35** (UK time) · **1725 open roles** at 811 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 23:08** (UK time) · **1725 open roles** at 811 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 22:31** · hourly scan · checked 202 boards · **3 new roles**
+**Sun 20 Dec, 23:06** · hourly scan · checked 202 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-20 | [Corporate Finance Analyst](https://www.linkedin.com/jobs/view/corporate-finance-analyst-at-robertson-wright-4504540267) | Robertson Wright | London Area, United Kingdom | ❔ |
-
-### Investment (IB / PE) CV: 2
+### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-20 | [Investment Banking Associate - Elite Boutique](https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4504535433) | Robertson Wright | London Area, United Kingdom | ❔ |
-| 2026-12-20 | [Investment Associate - Venture Capital](https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4504523856) | Fram Search | London Area, United Kingdom | ❔ |
+| 2026-12-20 | [Graduate Finance Broker Programme - London March 2027](https://www.linkedin.com/jobs/view/graduate-finance-broker-programme-london-march-2027-at-vecta-4504526843) | Vecta | Greater London, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -69,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<details>
+<summary><b>23:06</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-20 | [Graduate Finance Broker Programme - London March 2027](https://www.linkedin.com/jobs/view/graduate-finance-broker-programme-london-march-2027-at-vecta-4504526843) | Vecta | Greater London, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>22:31</b> · hourly scan · <b>3 new</b> → Finance 1 · Investment 2</summary>
@@ -1128,9 +1132,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (980)](#finance-fpa-cv-980) · [Credit (219)](#credit-cv-219) · [Equity (76)](#equity-cv-76) · [Investment (157)](#investment-ib--pe-cv-157) · [Consulting (21)](#consulting-cv-21) · [Real Estate (22)](#real-estate-cv-22) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (979)](#finance-fpa-cv-979) · [Credit (219)](#credit-cv-219) · [Equity (76)](#equity-cv-76) · [Investment (157)](#investment-ib--pe-cv-157) · [Consulting (21)](#consulting-cv-21) · [Real Estate (22)](#real-estate-cv-22) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
 
-### Finance (FP&A) CV: 980
+### Finance (FP&A) CV: 979
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1755,7 +1759,6 @@ Everything matched so far, newest first within each CV: [Finance (980)](#finance
 | 2026-11-20 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-giacom-4492802795) | Giacom | Nelson, England, United Kingdom | ✅ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57598009) | Hays Specialist Recruitment Limited | Manchester, Lancashire | ❔ |
 | — | [Commercial Finance Analyst - 12m FTC](https://www.reed.co.uk/jobs/commercial-finance-analyst-12m-ftc/57598538) | Axon Moore Group Ltd | Manchester, Lancashire | ❔ |
-| 2026-11-20 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-itrs-4491698786) | ITRS | London, England, United Kingdom | ✅ |
 | 2026-11-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hdi-global-se-4491921583) | HDI Global SE | London Area, United Kingdom | ✅ |
 | 2026-11-20 | [M&A Finance Analyst](https://www.linkedin.com/jobs/view/m-a-finance-analyst-at-arcadis-4491942338) | Arcadis | London, England, United Kingdom | ✅ |
 | 2026-11-20 | [Management Accountant / Junior Financial Controller](https://www.linkedin.com/jobs/view/management-accountant-junior-financial-controller-at-cooper-parry-finance-recruitment-4492950018) | Cooper Parry Finance Recruitment | Nottingham, England, United Kingdom | ❔ |
@@ -2685,13 +2688,14 @@ Everything matched so far, newest first within each CV: [Finance (980)](#finance
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 205
+### Other (fits no CV closely, may still be worth a look): 206
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127923607) | S1Jobs | Scotland | ❔ |
 | — | [Finance Systems Graduate](https://www.s1jobs.com/job/finance-systems-graduate-127920542) | S1Jobs | Scotland | ❔ |
 | 2026-12-20 | [FS Business Risk Services Graduate Programme](https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703) | targetjobs UK | London Area, United Kingdom | ❔ |
+| 2026-12-20 | [Graduate Finance Broker Programme - London March 2027](https://www.linkedin.com/jobs/view/graduate-finance-broker-programme-london-march-2027-at-vecta-4504526843) | Vecta | Greater London, England, United Kingdom | ❔ |
 | — | [Trainee Quantity Surveyor](https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127916260) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127919195) | S1Jobs | Scotland | ❔ |
@@ -2898,10 +2902,11 @@ Everything matched so far, newest first within each CV: [Finance (980)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>214 roles taken off the list because the firm closed the posting</summary>
+<summary>215 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 23:07 | FP&A Analyst | ITRS |
 | Sun 20 Dec, 22:34 | Finance Business Partner (FTSE 250- multi role campaign) | JSS |
 | Sun 20 Dec, 22:34 | Finance Graduate | Dŵr Cymru Welsh Water |
 | Sun 20 Dec, 19:06 | Group Finance Business Partner | M Group |

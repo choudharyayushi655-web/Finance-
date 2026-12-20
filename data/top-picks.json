@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:35:37.096Z",
+ "generated_at": "2026-12-20T23:08:40.828Z",
  "order": [
   "finance",
   "credit",
@@ -3421,11 +3421,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-itrs-4491698786": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-amey-4484950367": {
    "id": "finance",
@@ -8871,6 +8866,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-broker-programme-london-march-2027-at-vecta-4504526843": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

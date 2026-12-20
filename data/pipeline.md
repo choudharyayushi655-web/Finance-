@@ -2815,5 +2815,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-analyst-at-robertson-wright-4504540267 | Robertson Wright | Corporate Finance Analyst | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4504535433 | Robertson Wright | Investment Banking Associate - Elite Boutique | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4504523856 | Fram Search | Investment Associate - Venture Capital | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-broker-programme-london-march-2027-at-vecta-4504526843 | Vecta | Graduate Finance Broker Programme - London March 2027 | Greater London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed
