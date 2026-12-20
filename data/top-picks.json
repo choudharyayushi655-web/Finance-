@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:36:03.918Z",
+ "generated_at": "2026-12-20T06:33:50.099Z",
  "order": [
   "finance",
   "credit",
@@ -2496,11 +2496,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-foodbuy-group-at-foodbuy-group-4483356378": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/quantitative-research-analyst-pimco/57569658": {
    "id": "equity",
@@ -5921,11 +5916,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/m-a-associate-tmt-at-robertson-wright-4498234734": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008": {
    "id": "fund",
