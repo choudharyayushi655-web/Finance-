@@ -2828,5 +2828,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/r2r-accountant-at-sse-plc-4504561556 | SSE plc | R2R Accountant | Perth, Scotland, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035 | G4S | SPV Accountant IS | Tewkesbury, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-boots-4504568233 | Boots | Finance Graduate Scheme | Nottingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-x4-technology-4502857800 | X4 Technology | Credit Risk Analyst | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-hedge-funds-at-lgps-central-4503660585 | LGPS Central | Investment Analyst - Hedge Funds | Wolverhampton, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-vwa-ltd-4504562965 | VWA Ltd | Mergers and Acquisitions Associate | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed

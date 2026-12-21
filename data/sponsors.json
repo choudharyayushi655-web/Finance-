@@ -6107,6 +6107,11 @@
    "register_name": null,
    "match": "none"
   },
+  "VWA Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Valeo Foods UK": {
    "licensed": false,
    "register_name": null,
@@ -6431,6 +6436,11 @@
    "licensed": true,
    "register_name": "WorldWide Clinical Trials",
    "match": "exact"
+  },
+  "X4 Technology": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "XPS Group": {
    "licensed": false,
