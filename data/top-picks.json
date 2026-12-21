@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:20:01.812Z",
+ "generated_at": "2026-12-21T02:50:34.211Z",
  "order": [
   "finance",
   "credit",
@@ -8326,11 +8326,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-equity-long-short-hedge-fund-london-at-greenwich-partners-4503705176": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 27
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-british-solar-renewables-4502010196": {
    "id": "investment",
