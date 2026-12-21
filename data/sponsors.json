@@ -487,6 +487,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ascend Learning Trust": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ascent Recruitment Limited": {
    "licensed": false,
    "register_name": null,
@@ -4313,6 +4318,11 @@
    "match": "exact"
   },
   "Nuveen, a TIAA company": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Nxtgen Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"

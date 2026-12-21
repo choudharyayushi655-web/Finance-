@@ -2867,5 +2867,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/project-quantity-surveyor-127926247 | HAYS | Project Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-21 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/technical-accountant-127926020 | Rutherford Cross | Technical Accountant | Falkirk, Scotland | posted: 2026-12-21 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/accountant-abc14042-127926184 | S1Jobs | Accountant Abc14042 | Scotland | note: via S1Jobs
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57702505 | Ascend Learning Trust | Assistant Management Accountant | Swindon, Wiltshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57704540 | Nxtgen Recruitment | Management Accountant | Norwich, Norfolk | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57704522 | No1 Legal and Professional | Assistant Management Accountant | Bristol, Avon | note: via Reed
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:12:14.207Z",
+ "generated_at": "2026-12-21T19:40:32.618Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 156,
+   "matching": 155,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 24,
+   "matching": 23,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 14,
+   "matching": 13,
    "picks": [
     {
      "title": "Portfolio Analyst Real Estate - PSD",
@@ -5037,11 +5037,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-alternatives-at-lgps-central-4495914919": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/private-equity-secondaries-2-3-years-at-pearse-partners-4495926675": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -6606,11 +6601,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-michael-page-4500016386": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-corestone-talent-4499865898": {
    "id": "finance",
@@ -9021,6 +9011,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57702505": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57704540": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57704522": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
