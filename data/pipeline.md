@@ -2824,5 +2824,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant-erp-experience/57700063 | No1 Legal and Professional | Management Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-20 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant-6m-contract/57697546 | Marks Sattin | Management Accountant - 6m Contract | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant-part-time/57696664 | Morgan McKinley | Management Accountant - Part-time | Bristol, Avon | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/credit-data-commercial-specialist-new%0Acardiff-london-or-remote-uk-at-monzo9-4503640244 | Monzo9 | Credit Data Commercial Specialist New Cardiff, London or Remote (UK) | Cardiff, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/r2r-accountant-at-sse-plc-4504561556 | SSE plc | R2R Accountant | Perth, Scotland, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035 | G4S | SPV Accountant IS | Tewkesbury, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-boots-4504568233 | Boots | Finance Graduate Scheme | Nottingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed

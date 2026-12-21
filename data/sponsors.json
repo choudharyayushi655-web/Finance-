@@ -952,6 +952,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Boots": {
+   "licensed": true,
+   "register_name": "The Boots Group Services Limited",
+   "match": "exact"
+  },
   "Boots UK": {
    "licensed": true,
    "register_name": "The Boots Group Services Limited",
@@ -2293,6 +2298,11 @@
    "match": "none"
   },
   "G-Research": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "G4S": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4012,6 +4022,11 @@
    "register_name": "Monzo Bank Ltd",
    "match": "alias"
   },
+  "Monzo9": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Moody's": {
    "licensed": true,
    "register_name": "Moody's Analytics UK Ltd",
@@ -5111,6 +5126,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "SSE plc": {
+   "licensed": true,
+   "register_name": "SSE Plc",
+   "match": "exact"
   },
   "STEP Fusion": {
    "licensed": false,
