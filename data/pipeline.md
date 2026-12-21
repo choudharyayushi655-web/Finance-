@@ -2816,5 +2816,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4504535433 | Robertson Wright | Investment Banking Associate - Elite Boutique | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4504523856 | Fram Search | Investment Associate - Venture Capital | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-finance-broker-programme-london-march-2027-at-vecta-4504526843 | Vecta | Graduate Finance Broker Programme - London March 2027 | Greater London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-buro-happold-4504549255 | Buro Happold | Associate FP&A Analyst | Bath, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/wholesale-finance-business-partner-at-morrisons-4502849006 | Morrisons | Wholesale Finance Business Partner | Bradford, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/europe-lac-retail-finance-business-partner-at-millerknoll-4503635318 | MillerKnoll | Europe & LAC Retail Finance Business Partner | Melksham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fund-controller-10bn-pan-european-credit-fund-95000-100000-up-to-50-bonus/57698552 | eFinancialCareers | Fund Controller - £10bn Pan-European Credit Fund - £95,000-£100,000 up to 50 bonus | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57699324 | Precept Recruit | Assistant Management Accountant | Derby, Derbyshire | posted: 2026-12-20 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant-erp-experience/57700063 | No1 Legal and Professional | Management Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-20 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant-6m-contract/57697546 | Marks Sattin | Management Accountant - 6m Contract | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant-part-time/57696664 | Morgan McKinley | Management Accountant - Part-time | Bristol, Avon | note: via Reed
 
 ## Processed

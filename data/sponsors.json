@@ -1087,6 +1087,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Buro Happold": {
+   "licensed": true,
+   "register_name": "Buro Happold Engineers Limited",
+   "match": "prefix"
+  },
   "Butler Rose": {
    "licensed": false,
    "register_name": null,
@@ -3907,6 +3912,11 @@
    "register_name": "Millennium Capital Management Limited",
    "match": "alias"
   },
+  "MillerKnoll": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Milton Keynes City Council": {
    "licensed": false,
    "register_name": null,
@@ -4653,6 +4663,11 @@
    "match": "exact"
   },
   "Portman Finance Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Precept Recruit": {
    "licensed": false,
    "register_name": null,
    "match": "none"

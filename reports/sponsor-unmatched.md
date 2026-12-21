@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1314 firms checked, 611 matched, 703 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1317 firms checked, 612 matched, 705 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (703)
+## Not found (705)
 
 - 93 MGMT
 - AAA Global
@@ -438,6 +438,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Metis Search
 - Michael Page Banking
 - Michael Page Finance
+- MillerKnoll
 - Milton Keynes City Council
 - Mint Velvet
 - Miryco Consultants Ltd
@@ -508,6 +509,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Platinum Recruitment Group Ltd
 - Point One - Hedge Fund Talent
 - Portman Finance Group
+- Precept Recruit
 - Puma Capital Group
 - Pure Resourcing Solutions
 - Pure Search
@@ -710,7 +712,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (87)
+## Matched automatically by close name; worth a glance (88)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -725,6 +727,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BlueCrest Capital → BlueCrest Capital Management (UK) LLP (prefix)
 - Brookfield → Brookfield Global Asset Management Limited (prefix)
 - Brunel University of London → Brunel University London (similar (0.94))
+- Buro Happold → Buro Happold Engineers Limited (prefix)
 - CSC → CSC MANAGEMENT SERVICES (UK) LIMITED (prefix)
 - Carter Jonas → Carter Jonas Service Company (prefix)
 - Cedar → Cedar Capital Partners Ltd (prefix)
