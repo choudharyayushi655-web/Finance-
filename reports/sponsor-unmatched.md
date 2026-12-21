@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1323 firms checked, 614 matched, 709 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1338 firms checked, 617 matched, 721 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (709)
+## Not found (721)
 
 - 93 MGMT
 - AAA Global
@@ -85,6 +85,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Axon Moore Group Ltd
 - B&Q
 - BAT
+- BCA UK
 - BCG Platinion
 - BNP Paribas Personal Finance
 - BOC UK & Ireland
@@ -106,6 +107,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BioticNRG
 - Bis Henderson
 - Blacklock Group
+- Block MB
 - Blockchain.com
 - Blood Cancer UK
 - Bloom Money
@@ -131,6 +133,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Buckley Prichard
 - Bucks and Berks Recruitment
 - Burman Recruitment
+- Buro Happold Engineer India Private Limited
 - Butler Rose
 - CAMMACH BRYANT LIMITED
 - CB3 Associates Ltd
@@ -156,6 +159,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Carnegie Consulting
 - Carousel Consultancy Ltd
 - Carr Lyons Search & Selection
+- Centralis Group
 - Chalk Hill Group
 - Chambers and Partners
 - Chattertons Recruitment
@@ -176,6 +180,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Collective.work
 - Collins Aerospace
 - Colt Data Centre Services
+- Communicate Recruitment Solutions LTD
 - Computershare UK
 - Confidential
 - Confidential Global
@@ -258,6 +263,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Fleximize
 - Flynn and Chase
 - Foodbuy Group
+- Fordham Talent Partnership
 - Forge Talent
 - Found-U
 - Foundation Recruitment
@@ -299,6 +305,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Greenwich Partners
 - HB Partners Limited
 - HFG Insurance Recruitment
+- HS2 (High Speed Two) Ltd
 - HSBC Innovation Banking
 - HW Finance
 - HWM Global
@@ -375,6 +382,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - KDR Talent Solutions
 - KFM
 - KOS International Talent Group
+- Kearney
 - Keeler Recruitment
 - Keepmoat
 - Kennedy Pearce Consulting
@@ -490,6 +498,8 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - PFC Careers Limited
 - PGS LTD
 - PHMG
+- PMDX - Private Markets Data Exchange
+- PMR
 - PRATAP PARTNERSHIP LTD
 - PSD Group
 - Paddle (alias not on current register (paddle com market limited))
@@ -598,6 +608,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Succeed Recruitment Solutions
 - Summit Energy Europe
 - Swoop Funding
+- Synthires
 - T2M Resourcing
 - T2M Resourcing Ltd
 - TCR
@@ -648,6 +659,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Trostan Dene
 - UBS
 - UCEA - Family Office Group
+- UK Regulators' Network
 - UKPHARM LIMITED
 - Ultimate Banking
 - Undisclosed

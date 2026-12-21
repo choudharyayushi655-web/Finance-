@@ -542,6 +542,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Atlas Copco Group": {
+   "licensed": true,
+   "register_name": "Atlas Copco UK Holdings Ltd",
+   "match": "exact"
+  },
   "Atlassian Williams F1 Team": {
    "licensed": false,
    "register_name": null,
@@ -651,6 +656,11 @@
    "licensed": true,
    "register_name": "Banco Bilbao Vizcaya Argentaria S.A.",
    "match": "alias"
+  },
+  "BCA UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "BCG Platinion": {
    "licensed": false,
@@ -902,6 +912,11 @@
    "register_name": "Blenheim Chalcot LTF Limited",
    "match": "alias"
   },
+  "Block MB": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Blockchain.com": {
    "licensed": false,
    "register_name": null,
@@ -1096,6 +1111,11 @@
    "licensed": true,
    "register_name": "Buro Happold Engineers Limited",
    "match": "prefix"
+  },
+  "Buro Happold Engineer India Private Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Butler Rose": {
    "licensed": false,
@@ -1327,6 +1347,11 @@
    "register_name": "CENTALION UK LIMITED",
    "match": "exact"
   },
+  "Centralis Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Centre People Appointments": {
    "licensed": true,
    "register_name": "Centre People Appointments Limited",
@@ -1526,6 +1551,11 @@
    "licensed": true,
    "register_name": "Columbia Lake Partners Manager, LLP",
    "match": "prefix"
+  },
+  "Communicate Recruitment Solutions LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Compass Group UK & Ireland Ltd": {
    "licensed": true,
@@ -2202,6 +2232,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Fordham Talent Partnership": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Forge Talent": {
    "licensed": false,
    "register_name": null,
@@ -2553,6 +2588,11 @@
    "match": "exact"
   },
   "HFG Insurance Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "HS2 (High Speed Two) Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3246,6 +3286,11 @@
    "licensed": true,
    "register_name": "Kainos Software Ltd",
    "match": "prefix"
+  },
+  "Kearney": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Keeler Recruitment": {
    "licensed": false,
@@ -4452,6 +4497,21 @@
    "register_name": "PKF hospitality Ltd",
    "match": "alias"
   },
+  "PMDX - Private Markets Data Exchange": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "PMR": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "PRA Group": {
+   "licensed": true,
+   "register_name": "PRA",
+   "match": "exact"
+  },
   "PRATAP PARTNERSHIP LTD": {
    "licensed": false,
    "register_name": null,
@@ -5382,6 +5442,11 @@
    "register_name": "Softcat plc",
    "match": "exact"
   },
+  "Solutions Driven": {
+   "licensed": true,
+   "register_name": "Solutions Driven Ltd",
+   "match": "exact"
+  },
   "Sony Europe": {
    "licensed": true,
    "register_name": "Sony Europe Limited",
@@ -5586,6 +5651,11 @@
    "licensed": true,
    "register_name": "Synthesia Limited",
    "match": "exact"
+  },
+  "Synthires": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Sysco": {
    "licensed": true,
@@ -6023,6 +6093,11 @@
    "match": "none"
   },
   "UCEA - Family Office Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "UK Regulators' Network": {
    "licensed": false,
    "register_name": null,
    "match": "none"

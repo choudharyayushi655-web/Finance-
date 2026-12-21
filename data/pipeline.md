@@ -2835,4 +2835,37 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bdouk.wd3.myworkdayjobs.com/bdo_careers/job/Edinburgh/Transaction-Services-Executive---Scotland_R21914 | BDO UK | Transaction Services Executive - Scotland | Edinburgh · Glasgow | posted: 2026-12-21
 - [ ] https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/78571 | Next | Finance Analyst - 12 month FTC | Leicester, Leicestershire, United Kingdom | posted: 2026-12-21
 
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102788 | Sainsbury's | Value & Pricing Analyst | London, London, United Kingdom | posted: 2026-12-21
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102792 | Sainsbury's | Value & Pricing Analyst (12m FTC) | London, London, United Kingdom | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-jss-4502889089 | JSS | FP&A Analyst | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-mi-and-reporting-analyst-at-hs2-high-speed-two-ltd-4504801425 | HS2 (High Speed Two) Ltd | Financial Planning and Analysis MI and Reporting Analyst | Birmingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-buro-happold-engineer-india-private-limited-4504573710 | Buro Happold Engineer India Private Limited | Associate FP&A Analyst | Bath, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-sowena-group-4504585808 | Sowena Group | Commercial Finance Analyst | Manchester, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-jss-4502873024 | JSS | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-accountant-at-culina-4502874295 | Culina | Operational Accountant | Appleton Roebuck, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-sf-partners-4502870974 | SF Partners | Credit Risk Analyst | Leicestershire, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-german-speaking-at-block-mb-4504586231 | Block MB | Credit Analyst - German Speaking | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuations-analyst-at-pra-group-nasdaq-praa-4503675371 | PRA Group (Nasdaq: PRAA) | Valuations Analyst | Greater London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-%E2%80%93-supervision-at-uk-regulators-%E2%80%8B-network-4503100399 | UK Regulators' Network | Risk Analyst – Supervision | Birmingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-stressed-distressed-opportunistic-credit-at-undisclosed-4504033788 | Undisclosed | Investment Analyst - Stressed, Distressed & Opportunistic Credit | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-analyst-remote-%24400k%E2%80%93%24800k-year-at-synthires-4502881504 | Synthires | Private Equity Analyst (Remote | $400K–$800K/year) | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-research-analyst-remote-%24400k%E2%80%93%24800k-year-at-synthires-4502890213 | Synthires | Investment Banking Research Analyst (Remote | $400K–$800K/year) | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/uk-fig-m-a-associate-at-alvarez-marsal-4496347253 | Alvarez & Marsal | UK FIG M&A - Associate | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/wealth-asset-management-fig-m-a-associate-at-alvarez-marsal-4496340338 | Alvarez & Marsal | Wealth & Asset Management FIG M&A - Associate | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-financial-accountant-vct-at-trace-expert-accountancy-finance-recruitment-4502873860 | Trace | Expert Accountancy & Finance Recruitment | Fund Financial Accountant - VCT | City Of London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-markets-data-associate-at-pmdx-private-markets-data-exchange-4504592762 | PMDX - Private Markets Data Exchange | Private Markets Data Associate | Greater Northampton Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/regulatory-reporting-accountant-at-fordham-talent-partnership-4489423981 | Fordham Talent Partnership | Regulatory Reporting Accountant | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/client-services-accountant-at-centralis-group-4413037386 | Centralis Group | Client Services Accountant | Didcot, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-bca-uk-4502877899 | BCA UK | 2027 Finance Graduate Programme | Hook, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784 | Atlas Copco Group | Junior Management Accountant | Deeside, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/general-ledger-accountant-at-solutions-driven-4502884440 | Solutions Driven | General Ledger Accountant | Leicester, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/treasury-analyst/57702769 | Communicate Recruitment Solutions LTD | Treasury Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst-clear-progression-route-to-finance-business-partner/57702886 | Axon Moore Group Ltd | FP&A Analyst - Clear progression route to Finance Business Partner | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fund-financial-accountant/57703034 | Trace | Expert Accountancy & Finance Recruitment | Fund Financial Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-family-office-investments/57702743 | Michael Page Banking | Financial Accountant - Family Office / Investments | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/residential-service-charge-accountant/57704376 | PMR | Residential Service Charge Accountant | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.s1jobs.com/job/project-quantity-surveyor-127926247 | HAYS | Project Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-21 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/technical-accountant-127926020 | Rutherford Cross | Technical Accountant | Falkirk, Scotland | posted: 2026-12-21 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-abc14042-127926184 | S1Jobs | Accountant Abc14042 | Scotland | note: via S1Jobs
+
 ## Processed
