@@ -1,11 +1,12 @@
-# Discovery report: 2026-12-15 02:44 UTC
+# Discovery report: 2026-12-21 16:15 UTC
 
 Checked 139 companies that the name lookup could not resolve.
-Added to portals.yml: **0**. Still not scannable: **130**.
+Added to portals.yml: **2**. Still not scannable: **130**.
 
 ## Added
 
-- none this run
+- **Bank of America**: avature → https://bac.avature.net/careers
+- **Kearney**: workday → https://kearney.wd504.myworkdayjobs.com/external
 
 ## Not scannable automatically
 
@@ -17,7 +18,6 @@ Set a job alert on their own site, or follow them on LinkedIn.
 | HSBC | no hiring system link found | https://www.hsbc.com/careers |
 | Standard Chartered | no hiring system link found | https://www.sc.com/en/careers/ |
 | Goldman Sachs | no hiring system link found | https://higher.gs.com/ |
-| Bank of America | tal.net | https://careers.bankofamerica.com/ |
 | Deutsche Bank | no hiring system link found | https://careers.db.com/ |
 | UBS | no hiring system link found | https://www.ubs.com/global/en/careers.html |
 | BNP Paribas | no hiring system link found | https://group.bnpparibas/en/careers |
@@ -56,7 +56,7 @@ Set a job alert on their own site, or follow them on LinkedIn.
 | FTI Consulting | no hiring system link found | https://www.fticonsulting.com/careers |
 | TP ICAP | no hiring system link found | tpicap.com |
 | Plus500 | no hiring system link found | plus500.com |
-| KPMG UK | no hiring system link found | https://www.kpmgcareers.co.uk/ |
+| KPMG UK | cornerstone | https://www.instagram.com/kpmgukcareers/ |
 | Grant Thornton UK | no hiring system link found | grantthornton.co.uk |
 | Forvis Mazars | no hiring system link found | forvismazars.com |
 | RSM UK | no hiring system link found | rsmuk.com |
@@ -70,7 +70,6 @@ Set a job alert on their own site, or follow them on LinkedIn.
 | Simon-Kucher | cornerstone | https://www.simon-kucher.com |
 | Charles River Associates | no hiring system link found | crai.com |
 | Frontier Economics | no hiring system link found | frontier-economics.com |
-| Kearney | no hiring system link found | https://www.kearney.com/careers |
 | Roland Berger | no hiring system link found | https://www.rolandberger.com/en/Join-Us/ |
 | IBM | no hiring system link found | https://www.ibm.com/careers/search |
 | Cognizant | no hiring system link found | https://careers.cognizant.com/global-en/ |
@@ -117,11 +116,13 @@ Set a job alert on their own site, or follow them on LinkedIn.
 | Capula | no hiring system link found | capulaglobal.com |
 | Rokos Capital | no hiring system link found | rokoscapital.com |
 | Optiver | no hiring system link found | optiver.com |
+| Susquehanna | no hiring system link found | sig.com |
 | Admiral | no hiring system link found | admiraljobs.co.uk |
 | Direct Line Group | no hiring system link found | directlinegroup.co.uk |
-| Beazley | brassring | https://careers.beazley.com |
+| Beazley | no hiring system link found | beazley.com |
 | Allianz UK | no hiring system link found | allianz.co.uk |
 | Zurich UK | no hiring system link found | zurich.co.uk |
+| Aon | no hiring system link found | aon.com |
 | WTW | no hiring system link found | wtwco.com |
 | American Express | no hiring system link found | https://www.americanexpress.com/en-us/careers/ |
 | The Co-operative Bank | no hiring system link found | co-operativebank.co.uk |
@@ -145,96 +146,88 @@ Set a job alert on their own site, or follow them on LinkedIn.
 | National Grid | no hiring system link found | nationalgrid.com |
 | SSE | no hiring system link found | sse.com |
 
-## Boards that could not be read this week (89)
+## Boards that could not be read this week (81)
 
 The hourly scan keeps trying these, but they return nothing until fixed. Usually the company moved to a new careers site.
 
-- **Lloyds Banking Group (Graduates)**: HTTP 429 Too Many Requests
-- **Skipton Building Society**: HTTP 429 Too Many Requests
-- **RBC (Early Talent)**: HTTP 429 Too Many Requests
 - **Barclays**: HTTP 429 Too Many Requests
+- **BMO**: HTTP 429 Too Many Requests
+- **Santander**: HTTP 429 Too Many Requests
 - **NatWest Group**: HTTP 429 Too Many Requests
-- **MUFG**: HTTP 429 Too Many Requests
-- **Julius Baer**: HTTP 429 Too Many Requests
-- **Moelis (University)**: HTTP 429 Too Many Requests
+- **Lloyds Banking Group (Graduates)**: HTTP 429 Too Many Requests
+- **Lloyds Banking Group**: HTTP 429 Too Many Requests
+- **RBC (Early Talent)**: HTTP 429 Too Many Requests
+- **RBC**: HTTP 429 Too Many Requests
+- **Skipton Building Society**: HTTP 429 Too Many Requests
 - **Moelis**: HTTP 429 Too Many Requests
 - **PJT Partners**: HTTP 429 Too Many Requests
-- **Lombard Odier**: HTTP 429 Too Many Requests
-- **Rothschild & Co**: HTTP 429 Too Many Requests
+- **Moelis (University)**: HTTP 429 Too Many Requests
 - **BlackRock**: HTTP 429 Too Many Requests
-- **Invesco**: HTTP 429 Too Many Requests
+- **MUFG**: HTTP 429 Too Many Requests
+- **Rothschild & Co**: HTTP 429 Too Many Requests
+- **Lombard Odier**: HTTP 429 Too Many Requests
+- **Julius Baer**: HTTP 429 Too Many Requests
 - **abrdn**: HTTP 429 Too Many Requests
-- **Invesco (Early Careers)**: HTTP 429 Too Many Requests
 - **Fidelity International**: HTTP 429 Too Many Requests
-- **Aviva Investors**: HTTP 429 Too Many Requests
-- **Vanguard**: HTTP 429 Too Many Requests
 - **Baillie Gifford**: HTTP 429 Too Many Requests
-- **Franklin Templeton**: HTTP 429 Too Many Requests
 - **Baillie Gifford (Early Careers)**: HTTP 429 Too Many Requests
-- **T. Rowe Price**: HTTP 429 Too Many Requests
-- **Wellington Management**: HTTP 429 Too Many Requests
 - **Wellington Management (Campus)**: HTTP 429 Too Many Requests
-- **PIMCO**: HTTP 429 Too Many Requests
-- **MFS**: HTTP 429 Too Many Requests
 - **Dimensional Fund Advisors**: HTTP 429 Too Many Requests
 - **Blackstone**: HTTP 429 Too Many Requests
-- **Blackstone (Campus)**: HTTP 429 Too Many Requests
 - **Ares Management**: HTTP 429 Too Many Requests
 - **Hargreaves Lansdown**: HTTP 429 Too Many Requests
 - **Bain Capital**: HTTP 429 Too Many Requests
 - **ICG**: HTTP 429 Too Many Requests
 - **Ardian**: HTTP 429 Too Many Requests
 - **Man Group**: HTTP 429 Too Many Requests
-- **Brevan Howard**: HTTP 429 Too Many Requests
 - **S&P Global**: HTTP 429 Too Many Requests
-- **CME Group**: HTTP 429 Too Many Requests
+- **Brevan Howard**: HTTP 429 Too Many Requests
 - **LSEG (Graduates)**: HTTP 429 Too Many Requests
 - **LSEG**: HTTP 429 Too Many Requests
 - **CMC Markets**: HTTP 429 Too Many Requests
-- **Aviva**: HTTP 429 Too Many Requests
-- **AIG**: HTTP 429 Too Many Requests
 - **Simply Business**: HTTP 429 Too Many Requests
 - **Hiscox**: HTTP 429 Too Many Requests
-- **Lloyd's of London**: HTTP 429 Too Many Requests
-- **PwC (Experienced)**: HTTP 429 Too Many Requests
-- **BDO UK**: HTTP 429 Too Many Requests
-- **PwC (Campus)**: HTTP 429 Too Many Requests
 - **Marsh McLennan**: HTTP 429 Too Many Requests
+- **PwC (Campus)**: HTTP 429 Too Many Requests
 - **Revolut**: HTTP 429 Too Many Requests
+- **Accenture**: HTTP 429 Too Many Requests
 - **Lendable**: HTTP 404 Not Found
+- **Visa**: HTTP 429 Too Many Requests
 - **Mastercard**: HTTP 429 Too Many Requests
 - **PayPal**: HTTP 429 Too Many Requests
-- **Visa**: HTTP 429 Too Many Requests
-- **Accenture**: HTTP 429 Too Many Requests
 - **Worldpay**: HTTP 429 Too Many Requests
-- **AstraZeneca**: HTTP 429 Too Many Requests
-- **Unilever**: HTTP 429 Too Many Requests
+- **GSK**: HTTP 429 Too Many Requests
 - **AstraZeneca (Emerging Talent)**: HTTP 429 Too Many Requests
-- **Unilever (Early Careers)**: HTTP 429 Too Many Requests
 - **Diageo**: HTTP 429 Too Many Requests
 - **Shell**: HTTP 429 Too Many Requests
 - **Centrica**: HTTP 429 Too Many Requests
-- **Rolls-Royce**: HTTP 429 Too Many Requests
 - **Houlihan Lokey (Campus)**: HTTP 429 Too Many Requests
-- **Houlihan Lokey (Lateral)**: HTTP 429 Too Many Requests
+- **Rolls-Royce**: HTTP 429 Too Many Requests
 - **Sky**: HTTP 429 Too Many Requests
+- **Houlihan Lokey (Lateral)**: HTTP 429 Too Many Requests
 - **BBVA**: HTTP 429 Too Many Requests
-- **Starling Bank**: HTTP 429 Too Many Requests
 - **Howden (Hyperion)**: HTTP 429 Too Many Requests
-- **TrueLayer**: HTTP 404 Not Found
 - **MS Amlin**: HTTP 429 Too Many Requests
+- **Starling Bank**: HTTP 429 Too Many Requests
 - **Aztec Group**: HTTP 429 Too Many Requests
+- **TrueLayer**: HTTP 404 Not Found
 - **Ayvens**: HTTP 429 Too Many Requests
 - **Landsec**: HTTP 429 Too Many Requests
+- **Universal Music UK**: HTTP 429 Too Many Requests
+- **OSB Group**: fetch failed
+- **Mizuho**: HTTP 429 Too Many Requests
 - **Citi**: HTTP 429 Too Many Requests
 - **Interpath Advisory**: HTTP 429 Too Many Requests
-- **Mizuho**: HTTP 429 Too Many Requests
-- **State Street**: HTTP 429 Too Many Requests
 - **Northern Trust**: HTTP 429 Too Many Requests
+- **State Street**: HTTP 429 Too Many Requests
 - **Interactive Investor**: HTTP 429 Too Many Requests
-- **10x Banking**: HTTP 429 Too Many Requests
+- **MSCI**: fetch failed
 - **Berkeley Research Group**: HTTP 429 Too Many Requests
-- **Moneyfarm**: HTTP 429 Too Many Requests
+- **IG Group**: HTTP 429 Too Many Requests
 - **M&G**: HTTP 429 Too Many Requests
+- **10x Banking**: HTTP 429 Too Many Requests
+- **Moneyfarm**: HTTP 429 Too Many Requests
 - **BP**: HTTP 429 Too Many Requests
-- **ICF**: HTTP 429 Too Many Requests
+- **AXA UK**: fetch failed
+- **Bank of America**: HTTP 403 Forbidden
+- **BT Group**: This operation was aborted

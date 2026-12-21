@@ -2832,4 +2832,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-hedge-funds-at-lgps-central-4503660585 | LGPS Central | Investment Analyst - Hedge Funds | Wolverhampton, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-vwa-ltd-4504562965 | VWA Ltd | Mergers and Acquisitions Associate | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://bdouk.wd3.myworkdayjobs.com/bdo_careers/job/Edinburgh/Transaction-Services-Executive---Scotland_R21914 | BDO UK | Transaction Services Executive - Scotland | Edinburgh · Glasgow | posted: 2026-12-21
+- [ ] https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/78571 | Next | Finance Analyst - 12 month FTC | Leicester, Leicestershire, United Kingdom | posted: 2026-12-21
+
 ## Processed

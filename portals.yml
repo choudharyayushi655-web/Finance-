@@ -995,3 +995,9 @@ tracked_companies:
     careers_url: https://careers.capgemini.com
     provider: successfactors
     # added by find-ats (successfactors) 2026-12-07
+  - name: "Bank of America"
+    careers_url: https://bac.avature.net/careers
+    # added by find-ats (avature) 2026-12-21
+  - name: "Kearney"
+    careers_url: https://kearney.wd504.myworkdayjobs.com/external
+    # added by find-ats (workday) 2026-12-21
