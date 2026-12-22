@@ -2889,4 +2889,36 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57705331 | Mitchell Adam | Interim Management Accountant | Coventry, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-financial-management-accountant-music-events/57705298 | Handle Recruitment | Interim Financial/Management Accountant - Music & Events | London | note: via Reed
 
+- [ ] https://jobs.ashbyhq.com/oaknorth/3321d6f8-a844-45ce-8914-5f80022a58e8 | OakNorth | Associate - Debt Finance | Birmingham | posted: 2026-12-22
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate---Aviation_261018102 | Citi | Corporate Banking Associate - Aviation | London United Kingdom | posted: 2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-achieve-together-4505414057 | Achieve together | Financial Analyst | Leatherhead, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-vni-finance-4505175623 | VNI Finance | Finance Business Partner | Glasgow, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-business-borrowing-at-monzo-4495924728 | Monzo | Credit Analyst, Business Borrowing | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-risk-analyst-at-undisclosed-4505185720 | Undisclosed | Quantitative Risk Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/it-risk-analyst-at-collinson-group-4503198271 | Collinson Group | IT Risk Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-michael-page-4505179635 | Michael Page | Research Analyst | City Of London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-fig-m-a-investment-bank-acas-considered-at-greenwich-partners-4505177074 | Greenwich Partners | Analyst, FIG M&A, Investment Bank- ACAs considered | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-accountant-at-north-east-mayoral-strategic-authority-4503109840 | North East Mayoral Strategic Authority | Corporate Accountant | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-accountant-at-trinitybridge-4504446308 | TrinityBridge | Treasury Accountant | Chester, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-listers-group-4503188723 | Listers Group | Management Accountant | Stratford-Upon-Avon, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-accountant-at-the-est%C3%A9e-lauder-companies-inc-4503660907 | The Estée Lauder Companies Inc. | Operations Accountant | Ham, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-m-f-at-kersia-uk-4504125575 | Kersia UK | Management Accountant (M/F) | Bury, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-vargo-group-4494665477 | Vargo Group | Management Accountant | Cardiff, Wales, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4505156946 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-saras-technology-limited-4505419013 | SARAS TECHNOLOGY LIMITED | Accountant | Leeds, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57705580 | High Finance (UK) Limited T/A HFG | FP&A Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/change-analyst-business-readiness-asset-management/57707337 | Akkodis | Change Analyst - Business Readiness & Asset Management | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-analyst/57706203 | WEALTHLINK RECRUITMENT LTD | Investment Analyst | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-analyst-restructuring-special-sits/57705790 | Stonebridge Executive Search | Investment Analyst (Restructuring/Special Sits) | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/research-analyst-usa/57706212 | Chambers and Partners | Research Analyst - USA | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/research-analyst-michael-page/57706835 | eFinancialCareers | Research Analyst - Michael Page | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57706355 | Brewer Morris | Management Accountant | Newcastle Upon Tyne, Tyne and Wear | note: via Reed
+- [ ] https://www.s1jobs.com/job/qualified-accountant-127929359 | S1Jobs | Qualified Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-accountant-127929353 | S1Jobs | Financial Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127929347 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-nec-127929341 | S1Jobs | Quantity Surveyor Nec | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127929336 | S1Jobs | Assistant Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127929314 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544 | S1Jobs | Quantity Surveyor Allan Water House 102674 499262 | Scotland | note: via S1Jobs
+
 ## Processed

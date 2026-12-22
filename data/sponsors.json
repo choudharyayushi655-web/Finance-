@@ -197,6 +197,11 @@
    "register_name": "Accu Limited",
    "match": "exact"
   },
+  "Achieve together": {
+   "licensed": true,
+   "register_name": "Achieve together Limited",
+   "match": "exact"
+  },
   "Acuity Associates": {
    "licensed": false,
    "register_name": null,
@@ -261,6 +266,11 @@
    "licensed": true,
    "register_name": "Airwallex (UK) Limited",
    "match": "alias"
+  },
+  "Akkodis": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Alan Mitchell": {
    "licensed": false,
@@ -1556,6 +1566,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Collinson Group": {
+   "licensed": true,
+   "register_name": "The Collinson Group Limited",
+   "match": "exact"
   },
   "Colt Data Centre Services": {
    "licensed": false,
@@ -3347,6 +3362,11 @@
    "register_name": "KEPLIN GROUP LIMITED",
    "match": "exact"
   },
+  "Kersia UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Kersia, inventing a food safe world": {
    "licensed": false,
    "register_name": null,
@@ -3686,6 +3706,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "MCS Group": {
+   "licensed": true,
+   "register_name": "THE MCS SERVICE COMPANY LIMITED T/A MCS",
+   "match": "trading name"
   },
   "MDM Resourcing": {
    "licensed": false,
@@ -4303,6 +4328,11 @@
    "match": "exact"
   },
   "North": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "North East Mayoral Strategic Authority": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5157,6 +5187,11 @@
    "register_name": null,
    "match": "none"
   },
+  "SARAS TECHNOLOGY LIMITED": {
+   "licensed": true,
+   "register_name": "SARAS Technology Limited",
+   "match": "exact"
+  },
   "SCG Connected": {
    "licensed": false,
    "register_name": null,
@@ -5612,6 +5647,11 @@
    "register_name": "Stifel Nicolaus Europe Limited",
    "match": "alias"
   },
+  "Stonebridge Executive Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Strand Hill": {
    "licensed": false,
    "register_name": null,
@@ -5922,6 +5962,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Estée Lauder Companies Inc.": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The Fedcap Group": {
    "licensed": true,
    "register_name": "Fedcap UK",
@@ -6102,6 +6147,11 @@
    "register_name": "Trinity House",
    "match": "exact"
   },
+  "TrinityBridge": {
+   "licensed": true,
+   "register_name": "TrinityBridge Holdings Limited",
+   "match": "exact"
+  },
   "Triple Point": {
    "licensed": true,
    "register_name": "Triple Point Servco Limited",
@@ -6247,6 +6297,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Vargo Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Vecta": {
    "licensed": false,
    "register_name": null,
@@ -6378,6 +6433,11 @@
    "match": "none"
   },
   "Vonage": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "WEALTHLINK RECRUITMENT LTD": {
    "licensed": false,
    "register_name": null,
    "match": "none"

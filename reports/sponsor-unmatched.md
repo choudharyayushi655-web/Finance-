@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1345 firms checked, 618 matched, 727 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1357 firms checked, 623 matched, 734 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (727)
+## Not found (734)
 
 - 93 MGMT
 - AAA Global
@@ -38,6 +38,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Agility
 - Agratas – A Tata Enterprise
 - Aila Recruitment
+- Akkodis
 - Alan Mitchell
 - Aldermore Bank
 - Alexander Chapman
@@ -392,6 +393,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Kennedy Pearce Consulting
 - Kenneth Brian Associates Limited
 - Kenton Black Finance
+- Kersia UK
 - Kersia, inventing a food safe world
 - Klarna
 - Klipboard
@@ -481,6 +483,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Nick Buick Associates
 - No1 Legal and Professional
 - North
+- North East Mayoral Strategic Authority
 - NoteMachine UK Ltd
 - Novuna
 - Nucleus Commercial Finance
@@ -610,6 +613,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Standard Life plc
 - Stanford Real Estate Partners
 - Stephenson Executive Search
+- Stonebridge Executive Search
 - Strand Hill
 - Succeed Recruitment Solutions
 - Summit Energy Europe
@@ -642,6 +646,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Business Connection Group
 - The Emerald Group Ltd, Search and Selection
 - The Employment Network
+- The Estée Lauder Companies Inc.
 - The Global Institute for Health and Human Rights
 - The Honourable Society of the Middle Temple
 - The List - The Services Business Network
@@ -677,6 +682,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Valeo Foods UK
 - Valuations
 - Vanilla Recruitment
+- Vargo Group
 - Vecta
 - Vela Software
 - Vennbridge
@@ -695,6 +701,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vitae Financial Recruitment Limited
 - VodafoneThree
 - Vonage
+- WEALTHLINK RECRUITMENT LTD
 - WILDERNESS WAY
 - WMJobs
 - WTW
