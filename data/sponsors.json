@@ -1327,6 +1327,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Carey Olsen": {
+   "licensed": true,
+   "register_name": "Carey Olsen LLP",
+   "match": "exact"
+  },
   "Carlsquare": {
    "licensed": true,
    "register_name": "Carlsquare Ltd",
@@ -5987,6 +5992,11 @@
    "register_name": "Fedcap UK",
    "match": "exact"
   },
+  "The Fidelis Partnership": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The Global Institute for Health and Human Rights": {
    "licensed": false,
    "register_name": null,
@@ -6091,6 +6101,11 @@
    "licensed": true,
    "register_name": "Together Group Holdings Limited",
    "match": "exact"
+  },
+  "Tokio Marine HCC International": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Tower Research Capital": {
    "licensed": true,

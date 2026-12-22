@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:23:39.070Z",
+ "generated_at": "2026-12-22T22:09:50.590Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 153,
+   "matching": 154,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 53,
+   "matching": 54,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -74,14 +74,15 @@
      "sponsor": true
     },
     {
-     "title": "Credit Analyst, Business Borrowing",
-     "company": "Monzo",
-     "location": "London, England, United Kingdom",
+     "title": "Junior Credit Risk Analyst - Business Banking",
+     "company": "HSBC",
+     "location": "Leeds, England, United Kingdom",
      "posted": "2026-12-22",
-     "url": "https://www.linkedin.com/jobs/view/credit-analyst-business-borrowing-at-monzo-4495924728",
-     "score": 22,
+     "url": "https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328",
+     "score": 25,
      "why": [
-      "Credit Analyst"
+      "Credit Risk",
+      "Risk Analyst"
      ],
      "sponsor": true
     }
@@ -8737,11 +8738,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/europe-lac-retail-finance-business-partner-at-millerknoll-4503635318": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.reed.co.uk/jobs/fund-controller-10bn-pan-european-credit-fund-95000-100000-up-to-50-bonus/57698552": {
    "id": "credit",
    "cv": "Credit CV",
@@ -9221,6 +9217,26 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 25
+  },
+  "https://www.linkedin.com/jobs/view/underwriting-analyst-at-the-fidelis-partnership-4505428813": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/conduct-risk-analyst-at-tokio-marine-hcc-international-4504492118": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/junior-regulatory-reporting-accountant-at-carey-olsen-4495027639": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 23
   }
  }
 }

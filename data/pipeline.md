@@ -2927,5 +2927,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-corporate-banking-risk-control-mandarin-speaking-at-bank-of-china-4505172560 | Bank of China | Associate Corporate Banking Risk & Control - Mandarin Speaking | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869 | Resulting IT | Assistant Management Accountant | Warrington, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127929343 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328 | HSBC | Junior Credit Risk Analyst - Business Banking | Leeds, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/underwriting-analyst-at-the-fidelis-partnership-4505428813 | The Fidelis Partnership | Underwriting Analyst | West Wickham, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/conduct-risk-analyst-at-tokio-marine-hcc-international-4504492118 | Tokio Marine HCC International | Conduct Risk Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-regulatory-reporting-accountant-at-carey-olsen-4495027639 | Carey Olsen | Junior Regulatory Reporting Accountant | Southampton, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed
