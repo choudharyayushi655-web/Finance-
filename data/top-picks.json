@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:58:22.864Z",
+ "generated_at": "2026-12-22T17:23:39.070Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 152,
+   "matching": 153,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 51,
+   "matching": 53,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 45,
+   "matching": 47,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 13,
+   "matching": 14,
    "picks": [
     {
      "title": "Portfolio Analyst Real Estate - PSD",
@@ -201,14 +201,14 @@
      "sponsor": true
     },
     {
-     "title": "Investment Analyst - Hedge Funds",
-     "company": "LGPS Central",
-     "location": "Wolverhampton, England, United Kingdom",
-     "posted": "2026-12-21",
-     "url": "https://www.linkedin.com/jobs/view/investment-analyst-hedge-funds-at-lgps-central-4503660585",
-     "score": 15,
+     "title": "Business Risk Partner - Private Markets, Real Estate",
+     "company": "M&G",
+     "location": "London",
+     "posted": "2026-12-22",
+     "url": "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Business-Risk-Partner----Private-Markets--Real-Estate_R20998",
+     "score": 18,
      "why": [
-      "Investment Analyst"
+      "Real Estate"
      ],
      "sponsor": true
     }
@@ -3431,11 +3431,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/product-control-analyst-at-smartestenergy-4492915975": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-howden-a-chart-industries-company-4483412862": {
    "id": "finance",
@@ -9193,6 +9188,36 @@
    "score": 14
   },
   "https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://ig.wd103.myworkdayjobs.com/EXT_IG/job/City-of-London---United-Kingdom/Credit-Operations-Analyst_R_18294": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
+  "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Business-Risk-Partner----Private-Markets--Real-Estate_R20998": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505413833": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/associate-corporate-banking-risk-control-mandarin-speaking-at-bank-of-china-4505172560": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127929343": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

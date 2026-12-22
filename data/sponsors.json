@@ -797,6 +797,11 @@
    "register_name": "Bank of America, N.A.",
    "match": "prefix"
   },
+  "Bank of China": {
+   "licensed": true,
+   "register_name": "Bank of China (UK) Limited",
+   "match": "exact"
+  },
   "Barbara Houghton Associates Limited": {
    "licensed": false,
    "register_name": null,
@@ -3697,6 +3702,11 @@
    "register_name": "M & G PlC",
    "match": "alias"
   },
+  "M-KOPA": {
+   "licensed": true,
+   "register_name": "M-Kopa UK Limited",
+   "match": "exact"
+  },
   "MAGMAS": {
    "licensed": false,
    "register_name": null,
@@ -5048,6 +5058,11 @@
    "match": "none"
   },
   "Resourcery Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Resulting IT": {
    "licensed": false,
    "register_name": null,
    "match": "none"

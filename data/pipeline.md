@@ -2921,4 +2921,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/assistant-management-accountant-127929314 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544 | S1Jobs | Quantity Surveyor Allan Water House 102674 499262 | Scotland | note: via S1Jobs
 
+- [ ] https://ig.wd103.myworkdayjobs.com/EXT_IG/job/City-of-London---United-Kingdom/Credit-Operations-Analyst_R_18294 | IG Group | Credit Operations Analyst | City of London - United Kingdom | posted: 2026-12-22
+- [ ] https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Business-Risk-Partner----Private-Markets--Real-Estate_R20998 | M&G | Business Risk Partner - Private Markets, Real Estate | London | posted: 2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505413833 | M-KOPA | Commercial Analyst – Unit Economics & Pricing | City Of Bristol, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-corporate-banking-risk-control-mandarin-speaking-at-bank-of-china-4505172560 | Bank of China | Associate Corporate Banking Risk & Control - Mandarin Speaking | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869 | Resulting IT | Assistant Management Accountant | Warrington, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127929343 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed
