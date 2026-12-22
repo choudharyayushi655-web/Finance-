@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:00:41.049Z",
+ "generated_at": "2026-12-22T09:07:36.391Z",
  "order": [
   "finance",
   "credit",
@@ -5257,11 +5257,6 @@
    "cv": "Credit CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-abacus-careers-4496367194": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-platinum-recruitment-group-ltd-4494562144": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8752,11 +8747,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/trainee-icaew-chartered-accountant-%E2%80%93-aca-graduate-scheme-at-targetjobs-uk-4503621016": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/corporate-finance-analyst-at-robertson-wright-4504540267": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9041,6 +9031,36 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-south-west-water-4504416695": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/part-qualified-management-accountant/57705145": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/finance-graduate-scheme/57704785": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127927501": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/systems-accountant-127926838": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
   }
  }
 }

@@ -2878,5 +2878,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-erp-experience/57700065 | No1 Legal and Professional | Financial Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-21 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/graduate-financial-advisor--the-shard-london/57704675 | Regal Brooke Limited | Graduate Financial Advisor – The Shard, London | London | posted: 2026-12-21 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract/57703075 | Marks Sattin | Portfolio Monitoring Consultant - Private Equity (Contract) | London | posted: 2026-12-21 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-south-west-water-4504416695 | South West Water | Finance Analyst | Exeter, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57705145 | Hays Specialist Recruitment Limited | Part-Qualified Management Accountant | Bristol, Avon | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-graduate-scheme/57704785 | Boots.com | Finance Graduate Scheme | Nottingham, Nottinghamshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127927501 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/systems-accountant-127926838 | S1Jobs | Systems Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781 | S1Jobs | Transaction Services Executive Scotland | Scotland | note: via S1Jobs
 
 ## Processed

@@ -982,6 +982,11 @@
    "register_name": "The Boots Group Services Limited",
    "match": "exact"
   },
+  "Boots.com": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Boston Consulting Group": {
    "licensed": true,
    "register_name": "The Boston Consulting Group UK LLP",
