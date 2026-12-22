@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 22 Dec, 01:37** (UK time) · **1760 open roles** at 827 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 22 Dec, 02:00** (UK time) · **1759 open roles** at 827 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,22 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 22 Dec, 01:33** · hourly scan · checked 204 boards · **5 new roles**
+**Tue 22 Dec, 01:57** · hourly scan · checked 204 boards · **1 new role**
 
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Financial Analyst FP&A](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782) | Leggett & Platt | Ammanford, Wales, United Kingdom | ❔ |
-| 2026-12-21 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-janus-international-europe-ltd-4504024226) | Janus International Europe Ltd | Twickenham, England, United Kingdom | ✅ |
-| 2026-12-21 | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57704648) | Robertson Bell | London | ❔ |
-| 2026-12-21 | [Financial Accountant - ERP experience](https://www.reed.co.uk/jobs/financial-accountant-erp-experience/57700065) | No1 Legal and Professional | Manchester, Lancashire | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
+### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-21 | [Graduate Financial Advisor – The Shard, London](https://www.reed.co.uk/jobs/graduate-financial-advisor--the-shard-london/57704675) | Regal Brooke Limited | London | ❔ |
+| 2026-12-21 | [Portfolio Monitoring Consultant - Private Equity (Contract)](https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract/57703075) | Marks Sattin | London | ❔ |
 
 ## Top picks for each CV
 
@@ -71,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 22 December
+
+<details>
+<summary><b>01:57</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-21 | [Portfolio Monitoring Consultant - Private Equity (Contract)](https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract/57703075) | Marks Sattin | London | ❔ |
+
+</details>
 
 <details>
 <summary><b>01:33</b> · hourly scan · <b>5 new</b> → Finance 4 · Other 1</summary>
@@ -1207,7 +1209,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1007)](#finance-fpa-cv-1007) · [Credit (223)](#credit-cv-223) · [Equity (74)](#equity-cv-74) · [Investment (158)](#investment-ib--pe-cv-158) · [Consulting (21)](#consulting-cv-21) · [Real Estate (22)](#real-estate-cv-22) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (210)](#other-fits-no-cv-closely-may-still-be-worth-a-look-210)
+Everything matched so far, newest first within each CV: [Finance (1007)](#finance-fpa-cv-1007) · [Credit (223)](#credit-cv-223) · [Equity (74)](#equity-cv-74) · [Investment (159)](#investment-ib--pe-cv-159) · [Consulting (21)](#consulting-cv-21) · [Real Estate (22)](#real-estate-cv-22) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (208)](#other-fits-no-cv-closely-may-still-be-worth-a-look-208)
 
 ### Finance (FP&A) CV: 1007
 
@@ -2528,13 +2530,14 @@ Everything matched so far, newest first within each CV: [Finance (1007)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 158
+### Investment (IB / PE) CV: 159
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-21 | [Transaction Services Executive - Scotland](https://bdouk.wd3.myworkdayjobs.com/bdo_careers/job/Edinburgh/Transaction-Services-Executive---Scotland_R21914) | BDO UK | Edinburgh · Glasgow | ✅ |
 | 2026-12-21 | [UK FIG M&A - Associate](https://www.linkedin.com/jobs/view/uk-fig-m-a-associate-at-alvarez-marsal-4496347253) | Alvarez & Marsal | London, England, United Kingdom | ✅ |
 | 2026-12-21 | [Wealth & Asset Management FIG M&A - Associate](https://www.linkedin.com/jobs/view/wealth-asset-management-fig-m-a-associate-at-alvarez-marsal-4496340338) | Alvarez & Marsal | London, England, United Kingdom | ✅ |
+| 2026-12-21 | [Portfolio Monitoring Consultant - Private Equity (Contract)](https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract/57703075) | Marks Sattin | London | ❔ |
 | 2026-12-21 | [Private Markets Data Associate](https://www.linkedin.com/jobs/view/private-markets-data-associate-at-pmdx-private-markets-data-exchange-4504592762) | PMDX - Private Markets Data Exchange | Greater Northampton Area, United Kingdom | ❔ |
 | 2026-12-20 | [Investment Banking Associate - Elite Boutique](https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4504535433) | Robertson Wright | London Area, United Kingdom | ❔ |
 | 2026-12-20 | [Investment Associate - Venture Capital](https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4504523856) | Fram Search | London Area, United Kingdom | ❔ |
@@ -2794,7 +2797,7 @@ Everything matched so far, newest first within each CV: [Finance (1007)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 210
+### Other (fits no CV closely, may still be worth a look): 208
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2914,8 +2917,6 @@ Everything matched so far, newest first within each CV: [Finance (1007)](#financ
 | 2026-11-22 | [Graduate - Risk (m/f/d) - Manchester](https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-manchester-at-targetjobs-uk-4493119686) | targetjobs UK | Manchester, England, United Kingdom | ❔ |
 | 2026-11-22 | [Graduate - Structured Quant (m/f/d)](https://www.linkedin.com/jobs/view/graduate-structured-quant-m-f-d-at-targetjobs-uk-4493114574) | targetjobs UK | Manchester, England, United Kingdom | ❔ |
 | 2026-11-22 | [Quantitative Trading Analyst](https://www.linkedin.com/jobs/view/quantitative-trading-analyst-at-drw-4449215701) | DRW | London, England, United Kingdom | ✅ |
-| 2026-11-21 | [Graduate - Risk (m/f/d) - London](https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-london-at-targetjobs-uk-4492860670) | targetjobs UK | London Area, United Kingdom | ❔ |
-| 2026-11-21 | [Graduate - Analyst, Technology Risk & Assurance (m/f/d)](https://www.linkedin.com/jobs/view/graduate-analyst-technology-risk-assurance-m-f-d-at-targetjobs-uk-4492874108) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-11-21 | [Graduate - Finance (m/f/d)](https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-targetjobs-uk-4492863597) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-11-21 | [Quant Analyst, Insurance Capital Solutions - Macquarie Group](https://www.reed.co.uk/jobs/quant-analyst-insurance-capital-solutions-macquarie-group/57599035) | eFinancialCareers | London | ✅ |
 | — | [Valuations Associate - Universities Superannuation Scheme Limited](https://www.reed.co.uk/jobs/valuations-associate-universities-superannuation-scheme-limited/57585025) | eFinancialCareers | London | ✅ |
@@ -3012,10 +3013,12 @@ Everything matched so far, newest first within each CV: [Finance (1007)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>218 roles taken off the list because the firm closed the posting</summary>
+<summary>220 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 22 Dec, 01:57 | Graduate - Analyst, Technology Risk & Assurance (m/f/d) | targetjobs UK |
+| Tue 22 Dec, 01:57 | Graduate - Risk (m/f/d) - London | targetjobs UK |
 | Tue 22 Dec, 01:34 | Finance Business Partner | Baker Charles |
 | Mon 21 Dec, 19:40 | Assistant Management Accountant | Michael Page |
 | Mon 21 Dec, 19:37 | Investment Analyst - Alternatives | LGPS Central |

@@ -2877,5 +2877,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant--hybrid-working/57704292 | Harvey John | Assistant Management Accountant | Hybrid- Working | London | posted: 2026-12-21 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-erp-experience/57700065 | No1 Legal and Professional | Financial Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-21 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/graduate-financial-advisor--the-shard-london/57704675 | Regal Brooke Limited | Graduate Financial Advisor – The Shard, London | London | posted: 2026-12-21 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract/57703075 | Marks Sattin | Portfolio Monitoring Consultant - Private Equity (Contract) | London | posted: 2026-12-21 | note: via Reed
 
 ## Processed
