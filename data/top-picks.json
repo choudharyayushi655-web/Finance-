@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:09:50.590Z",
+ "generated_at": "2026-12-22T22:38:02.946Z",
  "order": [
   "finance",
   "credit",
@@ -3468,11 +3468,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 24
   },
-  "https://www.linkedin.com/jobs/view/credit-underwriter-at-portman-finance-group-4492806026": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 1
-  },
   "https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-zeller-4477423051": {
    "id": "credit",
    "cv": "Credit CV",
@@ -3602,11 +3597,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/trainee-quantitative-research-analyst-at-societe-generale-corporate-and-investment-banking-sgcib-4493249830": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/accountant-at-ds-smith-4439892855": {
    "id": "finance",
@@ -5653,11 +5643,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/treasury-assistant-at-parkside-recruitment-4498158851": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.reed.co.uk/jobs/financial-planning-analyst/57646267": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6287,11 +6272,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-seymour-john-4496470434": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/corporate-finance-analyst/57657581": {
    "id": "finance",
@@ -7032,11 +7012,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-broaden-4498742647": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://marex.breezy.hr/p/00f28418fb5501-application-support-analyst-capital-markets": {
    "id": "investment",
@@ -8642,11 +8617,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-tmt-at-robertson-wright-4504378658": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.reed.co.uk/jobs/financial-controller/57699223": {
    "id": "finance",
