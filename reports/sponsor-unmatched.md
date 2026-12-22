@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1340 firms checked, 617 matched, 723 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1343 firms checked, 618 matched, 725 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (723)
+## Not found (725)
 
 - 93 MGMT
 - AAA Global
@@ -320,6 +320,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Harnham
 - Harnham - Data & Analytics Recruitment
 - Harper May Ltd
+- Harvey John
 - Hastings Direct
 - Hawke Search
 - Hays Specialist Recruitment Limited
@@ -400,6 +401,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Language Matters
 - Larbey Evans
 - Latus Group
+- Leggett & Platt
 - Lemonade
 - Leonardo SpA
 - Liberty Bridge Partners

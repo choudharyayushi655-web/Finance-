@@ -2870,5 +2870,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57702505 | Ascend Learning Trust | Assistant Management Accountant | Swindon, Wiltshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57704540 | Nxtgen Recruitment | Management Accountant | Norwich, Norfolk | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57704522 | No1 Legal and Professional | Assistant Management Accountant | Bristol, Avon | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782 | Leggett & Platt | Financial Analyst FP&A | Ammanford, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/renewable-energy-investment-banking-at-augusta-co-associate-at-mizuho-4465587774 | Mizuho | Renewable Energy Investment Banking at Augusta & Co. | Associate | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-janus-international-europe-ltd-4504024226 | Janus International Europe Ltd | Junior Accountant | Twickenham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57704648 | Robertson Bell | Financial Controller | London | posted: 2026-12-21 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant--hybrid-working/57704292 | Harvey John | Assistant Management Accountant | Hybrid- Working | London | posted: 2026-12-21 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-erp-experience/57700065 | No1 Legal and Professional | Financial Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-21 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-financial-advisor--the-shard-london/57704675 | Regal Brooke Limited | Graduate Financial Advisor – The Shard, London | London | posted: 2026-12-21 | note: via Reed
 
 ## Processed
