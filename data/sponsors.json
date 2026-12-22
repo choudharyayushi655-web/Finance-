@@ -322,6 +322,11 @@
    "register_name": "Allica Bank",
    "match": "alias"
   },
+  "Allwyn UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Alterna Search": {
    "licensed": false,
    "register_name": null,

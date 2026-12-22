@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:07:36.391Z",
+ "generated_at": "2026-12-22T09:43:42.352Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 147,
+   "matching": 148,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -3577,16 +3577,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-central-fulfilment-centre-stock-at-morrisons-4483407255": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-targetjobs-uk-4492863597": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-mdpi-4485223207": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3691,11 +3681,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/graduate-structured-quant-m-f-d-at-targetjobs-uk-4493114574": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-uk-4423005627": {
    "id": "finance",
@@ -5306,11 +5291,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 25
-  },
-  "https://www.linkedin.com/jobs/view/graduate-risk-at-targetjobs-uk-4496613740": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-diversejobsmatter-4496754283": {
    "id": "credit",
@@ -9060,6 +9040,26 @@
   "https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-allwyn-uk-4504440373": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/fuel-pricing-analyst/57705281": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/interim-management-accountant/57705331": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/interim-financial-management-accountant-music-events/57705298": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 14
   }
  }

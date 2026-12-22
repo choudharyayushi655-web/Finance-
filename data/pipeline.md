@@ -2884,5 +2884,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127927501 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/systems-accountant-127926838 | S1Jobs | Systems Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781 | S1Jobs | Transaction Services Executive Scotland | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-allwyn-uk-4504440373 | Allwyn UK | FP&A Analyst | Watford, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fuel-pricing-analyst/57705281 | ASDA | Fuel Pricing Analyst | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57705331 | Mitchell Adam | Interim Management Accountant | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-financial-management-accountant-music-events/57705298 | Handle Recruitment | Interim Financial/Management Accountant - Music & Events | London | note: via Reed
 
 ## Processed
