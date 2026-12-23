@@ -667,6 +667,11 @@
    "register_name": "LeasePlan UK Ltd",
    "match": "alias"
   },
+  "Azets": {
+   "licensed": true,
+   "register_name": "Azets Holdings Limited",
+   "match": "exact"
+  },
   "Aztec Group": {
    "licensed": true,
    "register_name": "Aztec Group Financial Services (UK) Limited",

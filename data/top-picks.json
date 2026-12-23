@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:10:33.844Z",
+ "generated_at": "2026-12-23T23:39:54.991Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 54,
+   "matching": 56,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 43,
+   "matching": 45,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -139,14 +139,14 @@
      "sponsor": true
     },
     {
-     "title": "Transaction Services Executive - Scotland",
-     "company": "BDO UK",
-     "location": "Edinburgh · Glasgow",
-     "posted": "2026-12-21",
-     "url": "https://bdouk.wd3.myworkdayjobs.com/bdo_careers/job/Edinburgh/Transaction-Services-Executive---Scotland_R21914",
+     "title": "Corporate Finance Graduate – ACA 2027",
+     "company": "Azets",
+     "location": "Ipswich, England, United Kingdom",
+     "posted": "2026-12-23",
+     "url": "https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253",
      "score": 21,
      "why": [
-      "Transaction Services"
+      "Corporate Finance"
      ],
      "sponsor": true
     }
@@ -3563,11 +3563,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-fairbanks-environmental-4475265128": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/research-analyst-uk/57598506": {
    "id": "equity",
    "cv": "Equity CV",
@@ -4712,11 +4707,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-telent-technology-services-ltd-4493997953": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/financial-planning-graduate-trainee-at-targetjobs-uk-4495362085": {
    "id": "finance",
@@ -7223,11 +7213,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/financial-controller-at-greywell-ventures-4501902541": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/finance-business-partner/57677376": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9322,6 +9307,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Systematic-Credit-Trader_26998633": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/XVA-Trader--Cross-Asset_261017058-1": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-division-media-communications-associate-at-morgan-stanley-4496631785": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 21
+  },
+  "https://www.reed.co.uk/jobs/treasury-analyst-6-month-contract/57710701": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

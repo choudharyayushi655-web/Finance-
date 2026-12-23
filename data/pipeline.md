@@ -2983,4 +2983,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/site-accountant-at-beckett-s-foods-ltd-4503847201 | Beckett's Foods Ltd | Site Accountant | Coventry, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-perkins-will-4505973870 | Perkins&Will | Management Accountant | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Systematic-Credit-Trader_26998633 | Citi | Systematic Credit Trader | London United Kingdom | posted: 2026-12-23
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/XVA-Trader--Cross-Asset_261017058-1 | Citi | XVA Trader, Cross Asset | London United Kingdom | posted: 2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-division-media-communications-associate-at-morgan-stanley-4496631785 | Morgan Stanley | Investment Banking Division - Media & Communications - Associate | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253 | Azets | Corporate Finance Graduate – ACA 2027 | Ipswich, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/treasury-analyst-6-month-contract/57710701 | eFinancialCareers | Treasury Analyst- 6 month Contract | London | note: via Reed
+
 ## Processed
