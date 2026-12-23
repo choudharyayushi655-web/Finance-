@@ -2935,5 +2935,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Belfast---Millennium-House/Post-Trade-Services---Risk-Associate_35148 | CME Group | Post-Trade Services & Risk Associate | Belfast - Millennium House | posted: 2026-12-23
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-all-about-food-ltd-4504427679 | All About Food Ltd | Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/capital-accountant/57702194 | Nigel Wright Group | Capital Accountant | Newcastle Upon Tyne, Tyne and Wear | posted: 2026-12-22 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714 | Orion Group | Finance Analyst (Rosebank Asset/Project) | Aberdeen, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-wateraid-4504463683 | WaterAid | Management Accountant | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-chemanager-international-4504487337 | CHEManager International | Graduate Equity Research Analyst - 6-Month Programme | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494 | L.E.K. Consulting | Strategy Consultant – Generalist, London (M, F, D) Hybrid Arrangement | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-uk-p-i-club-4504650955 | UK P&I Club | Financial Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-associate-at-bhp-chartered-accountants-4494185321 | BHP, Chartered Accountants | Financial Reporting Associate | Sheffield, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-accountant-at-subsea7-4505490504 | Subsea7 | Associate Accountant | Westhill, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57708450 | Lord Accounting & Finance | Commercial Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57706300 | Mackie Myers | Financial Accountant | London | posted: 2026-12-22 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57708790 | Butler Rose | Financial Controller | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-1238100-127931820 | S1Jobs | Managing Quantity Surveyor 1238100 | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-127930108 | S1Jobs | Accountant | Scotland | note: via S1Jobs
 
 ## Processed

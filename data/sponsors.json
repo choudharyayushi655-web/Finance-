@@ -702,6 +702,11 @@
    "register_name": "BGF Services Ltd",
    "match": "exact"
   },
+  "BHP, Chartered Accountants": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BMO": {
    "licensed": true,
    "register_name": "Bank Of Montreal",
@@ -4512,6 +4517,11 @@
    "register_name": "Orbit Partners Limited",
    "match": "prefix"
   },
+  "Orion Group": {
+   "licensed": true,
+   "register_name": "Orion (GB) Limited",
+   "match": "exact"
+  },
   "Orla Rose Associates": {
    "licensed": false,
    "register_name": null,
@@ -6222,6 +6232,11 @@
    "register_name": null,
    "match": "none"
   },
+  "UK P&I Club": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "UK Regulators' Network": {
    "licensed": false,
    "register_name": null,
@@ -6531,6 +6546,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "WaterAid": {
+   "licensed": true,
+   "register_name": "WaterAid",
+   "match": "exact"
   },
   "Watson-Marlow Fluid Technology Solutions": {
    "licensed": false,
