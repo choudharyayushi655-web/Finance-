@@ -322,6 +322,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Allianz Global Investors": {
+   "licensed": true,
+   "register_name": "Allianz Global Investors UK Limited",
+   "match": "exact"
+  },
   "Allianz Trade in UK & Ireland": {
    "licensed": false,
    "register_name": null,
@@ -386,6 +391,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Anglian Water Services": {
+   "licensed": true,
+   "register_name": "Anglian Water Services Ltd",
+   "match": "exact"
   },
   "Anne Corder Recruitment": {
    "licensed": false,
@@ -548,6 +558,11 @@
    "match": "none"
   },
   "Aster Group UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Aston Martin F1 Team": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1096,6 +1111,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Bromley by Bow Health": {
+   "licensed": true,
+   "register_name": "Bromley by Bow Health Partnership",
+   "match": "prefix"
   },
   "Brook Green Supply": {
    "licensed": true,
@@ -1702,6 +1722,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Counted Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Coventry University": {
    "licensed": true,
    "register_name": "Coventry University",
@@ -1743,6 +1768,11 @@
    "match": "none"
   },
   "Cumberland Farms UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Curo": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1881,6 +1911,11 @@
    "licensed": true,
    "register_name": "Dimensional Fund Advisors Ltd",
    "match": "alias"
+  },
+  "Disney Experiences": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Distinct": {
    "licensed": true,
@@ -3397,6 +3432,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ki": {
+   "licensed": true,
+   "register_name": "Ki Group Services Limited",
+   "match": "exact"
+  },
   "Kier Group": {
    "licensed": true,
    "register_name": "Kier Group plc",
@@ -3848,6 +3888,16 @@
    "match": "exact"
   },
   "ManpowerGroup Talent Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Marc Daniels": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Marc Daniels Specialist Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5012,6 +5062,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Randox": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Randstad": {
    "licensed": true,
    "register_name": "Randstad UK Holding Ltd",
@@ -5952,6 +6007,11 @@
    "register_name": "Teneo Business Consulting Ltd",
    "match": "alias"
   },
+  "Tenzing Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Tether.io": {
    "licensed": false,
    "register_name": null,
@@ -6560,6 +6620,11 @@
   "WaterAid": {
    "licensed": true,
    "register_name": "WaterAid",
+   "match": "exact"
+  },
+  "Wates Group": {
+   "licensed": true,
+   "register_name": "Wates Group Ltd",
    "match": "exact"
   },
   "Watson-Marlow Fluid Technology Solutions": {

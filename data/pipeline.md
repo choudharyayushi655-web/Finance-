@@ -2951,4 +2951,30 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-aquaterra-energy-4503189032 | Aquaterra Energy | Management Accountant | Norwich, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57708860 | Ethos Talent | Assistant Management Accountant | Leicester, Leicestershire | note: via Reed
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/MT-F-In-Business-Market-Risk-Analyst_261015869 | Citi | MT&F In-Business Market Risk Analyst | London United Kingdom | posted: 2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-disney-experiences-4505926891 | Disney Experiences | Finance Analyst | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-wates-group-4489170284 | Wates Group | Finance Analyst | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489 | Marc Daniels Specialist Recruitment | Commercial Finance Analyst | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-anglian-water-services-4493845189 | Anglian Water Services | Management Accountant | Huntingdon, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-operations-at-aston-martin-f1-team-4503819084 | Aston Martin F1 Team | Assistant Finance Business Partner - Operations | Silverstone, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-private-credit-secondaries-at-allianz-global-investors-4505941306 | Allianz Global Investors | Associate - Private Credit Secondaries | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729 | Ki | Portfolio Analyst | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/marsh-re-risk-analyst-graduate-programme-2027-at-marsh-4505927832 | Marsh | Marsh Re Risk Analyst Graduate Programme 2027 | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-real-directs-at-partners-group-4505936106 | Partners Group | Financial Analyst REAL Directs | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-secondaries-at-finatal-4505968484 | Finatal | Investment Associate, Secondaries | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-private-equity-at-meraki-talent-4504655981 | Meraki Talent | Fund Accountant - Private Equity | Edinburgh, Scotland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-walker-hamill-4503815599 | Walker Hamill | Assistant Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/broker-dealer-accountant-at-td-securities-4505973498 | TD Securities | Broker Dealer Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-management-accountant-at-tenzing-search-4503818137 | Tenzing Search | Group Management Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-group-energy-at-morrisons-4495188573 | Morrisons | Accountant - Group Energy | Bradford, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-anne-corder-recruitment-4505944899 | Anne Corder Recruitment | Management Accountant | Peterborough, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-randox-4505926792 | Randox | Management Accountant | Crumlin, Northern Ireland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-analyst/57710345 | Hays Specialist Recruitment Limited | Financial Analyst | Weybridge, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57709647 | Bromley by Bow Health | Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539 | Marc Daniels | Commercial Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-accountant/57710507 | Curo | Treasury Accountant | Bath, Avon | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57709284 | Counted Recruitment | Management Accountant | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-finance-assistant/57710201 | Hays Specialist Recruitment Limited | Graduate Finance Assistant | South Croydon, Surrey | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378 | Wilkinson and Associates | Accountant Financial Control General Ledger 12m Ftc | City of Edinburgh, Scotland | posted: 2026-12-23 | note: via S1Jobs
+
 ## Processed

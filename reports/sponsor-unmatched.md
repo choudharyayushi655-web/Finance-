@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1371 firms checked, 630 matched, 741 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1384 firms checked, 635 matched, 749 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (741)
+## Not found (749)
 
 - 93 MGMT
 - AAA Global
@@ -74,6 +74,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ashe Consulting
 - Aster Group
 - Aster Group UK
+- Aston Martin F1 Team
 - Astute Recruitment Ltd
 - Atari
 - Atkinson Moss
@@ -201,11 +202,13 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Corestone Talent
 - Cornell Search
 - Corriculo Ltd
+- Counted Recruitment
 - Crewlia
 - CrossTalent
 - Crossing Hurdles
 - Culina
 - Cumberland Farms UK
+- Curo
 - Cygnet
 - Cytiva
 - DFDS
@@ -221,6 +224,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Deutsche Asset Management
 - Deutsche Bank
 - Dignity Group
+- Disney Experiences
 - Distinct Recruitment
 - DiverseJobsMatter
 - Dojo
@@ -435,6 +439,8 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Mackie Myers
 - Macquarie Group
 - ManpowerGroup Talent Solutions
+- Marc Daniels
+- Marc Daniels Specialist Recruitment
 - Market Harborough Building Society
 - Market Talent Ltd
 - Marks Sattin
@@ -548,6 +554,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - RJC Group
 - Radley Green
 - Ramsey Portia
+- Randox
 - Randstad Delivery
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
@@ -644,6 +651,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TaskVerse
 - Tate Milton Keynes
 - Tate Recruitment
+- Tenzing Search
 - Tether.io
 - The Automobile Association
 - The Business Connection Group
@@ -748,7 +756,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (89)
+## Matched automatically by close name; worth a glance (90)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -761,6 +769,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Barclay Simpson → Barclay Simpson Solutions (prefix)
 - Bauer Media Group → Bauer Media Outdoor International Limited (prefix)
 - BlueCrest Capital → BlueCrest Capital Management (UK) LLP (prefix)
+- Bromley by Bow Health → Bromley by Bow Health Partnership (prefix)
 - Brookfield → Brookfield Global Asset Management Limited (prefix)
 - Brunel University of London → Brunel University London (similar (0.94))
 - Buro Happold → Buro Happold Engineers Limited (prefix)
