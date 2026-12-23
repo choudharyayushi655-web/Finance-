@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 23 Dec, 02:34** (UK time) · **1788 open roles** at 841 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 23 Dec, 03:05** (UK time) · **1787 open roles** at 841 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 23 Dec, 02:31** · hourly scan · checked 204 boards · **3 new roles**
+**Wed 23 Dec, 03:01** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-all-about-food-ltd-4504427679) | All About Food Ltd | Manchester, England, United Kingdom | ❔ |
-| 2026-12-22 | [Capital Accountant](https://www.reed.co.uk/jobs/capital-accountant/57702194) | Nigel Wright Group | Newcastle Upon Tyne, Tyne and Wear | ✅ |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [Post-Trade Services & Risk Associate](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Belfast---Millennium-House/Post-Trade-Services---Risk-Associate_35148) | CME Group | Belfast - Millennium House | ✅ |
+Nothing new this time. The last scan that found something was **Wed 23 Dec, 02:31** (3: Finance 2 · Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<sub>Nothing new at: 03:01</sub>
 
 <details>
 <summary><b>02:31</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
@@ -1237,7 +1228,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1021)](#finance-fpa-cv-1021) · [Credit (231)](#credit-cv-231) · [Equity (78)](#equity-cv-78) · [Investment (158)](#investment-ib--pe-cv-158) · [Consulting (21)](#consulting-cv-21) · [Real Estate (24)](#real-estate-cv-24) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (211)](#other-fits-no-cv-closely-may-still-be-worth-a-look-211)
+Everything matched so far, newest first within each CV: [Finance (1021)](#finance-fpa-cv-1021) · [Credit (230)](#credit-cv-230) · [Equity (78)](#equity-cv-78) · [Investment (158)](#investment-ib--pe-cv-158) · [Consulting (21)](#consulting-cv-21) · [Real Estate (24)](#real-estate-cv-24) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (211)](#other-fits-no-cv-closely-may-still-be-worth-a-look-211)
 
 ### Finance (FP&A) CV: 1021
 
@@ -2265,7 +2256,7 @@ Everything matched so far, newest first within each CV: [Finance (1021)](#financ
 | 2026-10-22 | [Management Accountant - 12 month FTC](https://jobs.lever.co/octoenergy/edae3d41-b2d3-42b0-93e2-eb582e9aeeb2) | Octopus Energy | London (GB) | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 231
+### Credit CV: 230
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2392,7 +2383,6 @@ Everything matched so far, newest first within each CV: [Finance (1021)](#financ
 | 2026-11-25 | [High Yield Credit Analyst](https://www.linkedin.com/jobs/view/high-yield-credit-analyst-at-natixis-corporate-investment-banking-4493094849) | Natixis Corporate & Investment Banking | London Area, United Kingdom | ❔ |
 | 2026-11-25 | [Market Risk Analyst](https://www.linkedin.com/jobs/view/market-risk-analyst-at-rjc-group-4494663322) | RJC Group | London Area, United Kingdom | ❔ |
 | — | [Analyst - Corporate Credit - Man Group plc](https://www.reed.co.uk/jobs/analyst-corporate-credit-man-group-plc/57613469) | eFinancialCareers | London | ✅ |
-| 2026-11-25 | [Technology Risk Analyst](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Manchester-United-Kingdom/Technology-Risk-Analyst_184040-3) | Vanguard | Manchester, United Kingdom | ✅ |
 | — | [Credit Modeller II Based in Mauritius - The Mauritius Commercial Bank Limited](https://www.reed.co.uk/jobs/credit-modeller-ii-based-in-mauritius-the-mauritius-commercial-bank-limited/57610120) | eFinancialCareers | London | ✅ |
 | 2026-11-24 | [Wholesale Credit Risk - London - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811157) | JPMorgan Chase | LONDON, United Kingdom | ✅ |
 | — | [Credit Analyst - Front Office](https://www.reed.co.uk/jobs/credit-analyst-front-office/57608370) | Adecco | London | ✅ |
@@ -3070,10 +3060,11 @@ Everything matched so far, newest first within each CV: [Finance (1021)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>233 roles taken off the list because the firm closed the posting</summary>
+<summary>234 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 03:03 | Technology Risk Analyst | Vanguard |
 | Wed 23 Dec, 02:33 | Management Accountant / Junior Financial Controller | Cooper Parry Finance Recruitment |
 | Wed 23 Dec, 02:32 | Credit Data Commercial Specialist New Cardiff, London or Remote (UK) | Monzo9 |
 | Wed 23 Dec, 02:31 | Financial Analyst | Vanilla Recruitment |
