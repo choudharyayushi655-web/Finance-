@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:31:41.604Z",
+ "generated_at": "2026-12-23T18:23:24.410Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 156,
+   "matching": 155,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -3823,11 +3823,6 @@
    "cv": "Equity CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medlock-partners-4493660229": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/fp-a-modelling-analyst-at-zenob%C4%93-4494007559": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3841,26 +3836,6 @@
   "https://www.linkedin.com/jobs/view/analyst-credit-and-collections-at-wesco-4486152747": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/financial-credit-analyst-at-cognitive-credit-4492646339": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-public-private-equities-%245bn-investment-fund-at-mondrian-delta-4492617504": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-camino-search-4492385795": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/financial-management-reporting-accountant-at-sharp-europe-4492632352": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-hastings-direct-4493660597": {
@@ -6598,11 +6573,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/consumer-credit-underwriter-at-ultimate-banking-4499880895": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -8018,11 +7988,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 20
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-jegi-leonis-4502196763": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 17
-  },
   "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -8582,11 +8547,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/finance-associate-1-year-maternity-cover-at-lmax-group-4504506976": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703": {
    "id": "other",
@@ -9337,6 +9297,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-501569-127934457": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

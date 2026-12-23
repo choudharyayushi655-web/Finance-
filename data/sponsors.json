@@ -5512,6 +5512,11 @@
    "register_name": "Severn Trent",
    "match": "exact"
   },
+  "Sevet": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Seymour John": {
    "licensed": false,
    "register_name": null,

@@ -2976,5 +2976,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57709284 | Counted Recruitment | Management Accountant | Coventry, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/graduate-finance-assistant/57710201 | Hays Specialist Recruitment Limited | Graduate Finance Assistant | South Croydon, Surrey | note: via Reed
 - [ ] https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378 | Wilkinson and Associates | Accountant Financial Control General Ledger 12m Ftc | City of Edinburgh, Scotland | posted: 2026-12-23 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983 | Sevet | Investment Analyst | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-501569-127934457 | S1Jobs | Quantity Surveyor Allan Water House 102674 501569 | Scotland | note: via S1Jobs
 
 ## Processed
