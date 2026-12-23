@@ -2978,5 +2978,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378 | Wilkinson and Associates | Accountant Financial Control General Ledger 12m Ftc | City of Edinburgh, Scotland | posted: 2026-12-23 | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983 | Sevet | Investment Analyst | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-501569-127934457 | S1Jobs | Quantity Surveyor Allan Water House 102674 501569 | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-princess-alexandra-hospital-nhs-trust-4505974574 | Princess Alexandra Hospital NHS Trust | Finance Analyst | Harlow, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-car-manufacturing-at-aston-martin-f1-team-4503825409 | Aston Martin F1 Team | Finance Business Partner - Car Manufacturing | Silverstone, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/site-accountant-at-beckett-s-foods-ltd-4503847201 | Beckett's Foods Ltd | Site Accountant | Coventry, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-perkins-will-4505973870 | Perkins&Will | Management Accountant | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed

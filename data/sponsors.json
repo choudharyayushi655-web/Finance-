@@ -872,6 +872,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Beckett's Foods Ltd": {
+   "licensed": true,
+   "register_name": "Beckett's Foods Limited",
+   "match": "exact"
+  },
   "Believ": {
    "licensed": false,
    "register_name": null,
@@ -4807,6 +4812,11 @@
    "register_name": "PERIGUS ENERGY UK LIMITED",
    "match": "exact"
   },
+  "Perkins&Will": {
+   "licensed": true,
+   "register_name": "Perkins and Will UK Limited",
+   "match": "exact"
+  },
   "Perrigo Company plc": {
    "licensed": false,
    "register_name": null,
@@ -4916,6 +4926,11 @@
    "licensed": true,
    "register_name": "Primer API Limited",
    "match": "alias"
+  },
+  "Princess Alexandra Hospital NHS Trust": {
+   "licensed": true,
+   "register_name": "THE PRINCESS ALEXANDRA HOSPITAL NHS TRUST",
+   "match": "exact"
   },
   "Priory": {
    "licensed": true,
