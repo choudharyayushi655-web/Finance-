@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1363 firms checked, 626 matched, 737 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1365 firms checked, 627 matched, 738 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (737)
+## Not found (738)
 
 - 93 MGMT
 - AAA Global
@@ -45,6 +45,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Alexander Daniels Finance Recruitment
 - Alexander Lloyd
 - Alignerr
+- All About Food Ltd
 - Allbyn
 - Allianz Commercial
 - Allianz Trade in UK & Ireland
@@ -744,7 +745,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (88)
+## Matched automatically by close name; worth a glance (89)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -797,6 +798,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Michael Page → Michael Page International Recruitment Ltd (prefix)
 - Moody's Corporation → Moody's Analytics UK Ltd (prefix)
 - Network Rail → Network Rail Infrastructure (prefix)
+- Nigel Wright Group → Nigel Wright Consultancy Limited (prefix)
 - Nium → Nium Fintech Ltd (prefix)
 - OCS → OCS Consulting plc (prefix)
 - Ocado Group → Ocado Retail Limited (prefix)

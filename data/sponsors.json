@@ -307,6 +307,11 @@
    "register_name": null,
    "match": "none"
   },
+  "All About Food Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Allbyn": {
    "licensed": false,
    "register_name": null,
@@ -4321,6 +4326,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Nigel Wright Group": {
+   "licensed": true,
+   "register_name": "Nigel Wright Consultancy Limited",
+   "match": "prefix"
   },
   "Nium": {
    "licensed": true,

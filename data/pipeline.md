@@ -2932,4 +2932,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/conduct-risk-analyst-at-tokio-marine-hcc-international-4504492118 | Tokio Marine HCC International | Conduct Risk Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-regulatory-reporting-accountant-at-carey-olsen-4495027639 | Carey Olsen | Junior Regulatory Reporting Accountant | Southampton, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 
+- [ ] https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Belfast---Millennium-House/Post-Trade-Services---Risk-Associate_35148 | CME Group | Post-Trade Services & Risk Associate | Belfast - Millennium House | posted: 2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-all-about-food-ltd-4504427679 | All About Food Ltd | Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/capital-accountant/57702194 | Nigel Wright Group | Capital Accountant | Newcastle Upon Tyne, Tyne and Wear | posted: 2026-12-22 | note: via Reed
+
 ## Processed

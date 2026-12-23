@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:38:02.946Z",
+ "generated_at": "2026-12-23T02:34:27.413Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 154,
+   "matching": 147,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 54,
+   "matching": 51,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 21,
+   "matching": 18,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 47,
+   "matching": 44,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -155,7 +155,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 12,
+   "matching": 11,
    "picks": [
     {
      "title": "Strategy Associate Consultant, Generalist (M, F, D) – (Hybrid Arrangement)",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 14,
+   "matching": 11,
    "picks": [
     {
      "title": "Portfolio Analyst Real Estate - PSD",
@@ -3523,11 +3523,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-junior-financial-controller-at-cooper-parry-finance-recruitment-4492950018": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-vertu-motors-plc-4492819352": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4547,16 +4542,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/m-a-associate-at-sixth-street-4495031567": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/pension-fund-accountant-4368-at-wade-macdonald-4493840221": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/finance-uk-europe-financial-accountant-based-in-london-at-nuveen-a-tiaa-company-4486500562": {
    "id": "finance",
@@ -7018,11 +7003,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-vanilla-recruitment-4498706722": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -7633,22 +7613,12 @@
    "cv": "Finance (FP&A) CV",
    "score": 20
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-via-4502648547": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-cooper-parry-finance-recruitment-4502653521": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
   "https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-targetjobs-uk-4501426065": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/wealth-trainee-portfolio-management-at-rathbones-4500703939": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
@@ -8733,11 +8703,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/credit-data-commercial-specialist-new%0Acardiff-london-or-remote-uk-at-monzo9-4503640244": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 2
-  },
   "https://www.linkedin.com/jobs/view/r2r-accountant-at-sse-plc-4504561556": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9207,6 +9172,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 23
+  },
+  "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Belfast---Millennium-House/Post-Trade-Services---Risk-Associate_35148": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-all-about-food-ltd-4504427679": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/capital-accountant/57702194": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
   }
  }
 }
