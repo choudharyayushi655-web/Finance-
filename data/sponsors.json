@@ -432,6 +432,11 @@
    "register_name": "Apple Europe Limited",
    "match": "exact"
   },
+  "Aquaterra Energy": {
+   "licensed": true,
+   "register_name": "Aquaterra Energy Ltd",
+   "match": "exact"
+  },
   "Aramco Trading Limited": {
    "licensed": true,
    "register_name": "Aramco Trading Limited",
@@ -6323,6 +6328,11 @@
    "match": "none"
   },
   "VWA Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Valeo Foods - UK": {
    "licensed": false,
    "register_name": null,
    "match": "none"

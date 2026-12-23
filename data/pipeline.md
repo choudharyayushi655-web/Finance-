@@ -2947,5 +2947,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57708790 | Butler Rose | Financial Controller | Northampton, Northamptonshire | note: via Reed
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-1238100-127931820 | S1Jobs | Managing Quantity Surveyor 1238100 | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/accountant-127930108 | S1Jobs | Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-valeo-foods-uk-4504494403 | Valeo Foods - UK | Finance Business Partner - Operations | Blackburn, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-aquaterra-energy-4503189032 | Aquaterra Energy | Management Accountant | Norwich, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57708860 | Ethos Talent | Assistant Management Accountant | Leicester, Leicestershire | note: via Reed
 
 ## Processed
