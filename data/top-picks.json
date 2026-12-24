@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:27:40.997Z",
+ "generated_at": "2026-12-24T03:51:35.499Z",
  "order": [
   "finance",
   "credit",
@@ -1406,11 +1406,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/credit-underwriter-leveraged-finance-at-bank-of-america-4436367629": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/private-equity-associate-at-metlife-uk-4462199488": {
    "id": "investment",
@@ -3987,11 +3982,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-high-yield-at-mason-blake-4472529321": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-at-bnp-paribas-4494150826": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -4706,11 +4696,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-graduate-trainee-at-targetjobs-uk-4495362085": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.reed.co.uk/jobs/analyst-for-valuations-disputes-bilingual-english-german/57612167": {
    "id": "other",
@@ -6806,11 +6791,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-your-golf-travel-4499707604": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-vitae-financial-recruitment-4498758037": {
    "id": "finance",
@@ -9326,6 +9306,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

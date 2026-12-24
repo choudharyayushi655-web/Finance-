@@ -2988,5 +2988,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-division-media-communications-associate-at-morgan-stanley-4496631785 | Morgan Stanley | Investment Banking Division - Media & Communications - Associate | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253 | Azets | Corporate Finance Graduate – ACA 2027 | Ipswich, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/treasury-analyst-6-month-contract/57710701 | eFinancialCareers | Treasury Analyst- 6 month Contract | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518 | targetjobs UK | Finance Graduate Scheme | Bristol, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
