@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:56:51.014Z",
+ "generated_at": "2026-12-24T23:24:09.407Z",
  "order": [
   "finance",
   "credit",
@@ -9037,11 +9037,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/financial-reporting-associate-at-bhp-chartered-accountants-4494185321": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/associate-accountant-at-subsea7-4505490504": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9391,6 +9386,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }
