@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1392 firms checked, 640 matched, 752 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1397 firms checked, 642 matched, 755 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (752)
+## Not found (755)
 
 - 93 MGMT
 - AAA Global
@@ -463,6 +463,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Metis Search
 - Michael Page Banking
 - Michael Page Finance
+- Midland Heart
 - MillerKnoll
 - Milton Keynes City Council
 - Mint Velvet
@@ -530,6 +531,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Payhawk
 - Peace Recruitment
 - Pearse Portfolio
+- Penguin Random House UK
 - Perrigo Company plc
 - Pertemps Network Group
 - Pertemps Scotland
@@ -553,6 +555,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - RD Financial Recruitment
 - RG Consultancy Ltd
 - RJC Group
+- RWE
 - Radley Green
 - Ramsey Portia
 - Randox

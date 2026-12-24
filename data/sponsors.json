@@ -3032,6 +3032,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hymans Robertson": {
+   "licensed": true,
+   "register_name": "Hymans Robertson LLP",
+   "match": "exact"
+  },
   "IAG Transform": {
    "licensed": false,
    "register_name": null,
@@ -4117,6 +4122,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Midland Heart": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Millennium": {
    "licensed": true,
    "register_name": "Millennium Capital Management Limited",
@@ -4797,6 +4807,11 @@
    "register_name": "Pemberton Asset Management Services (UK) Limited",
    "match": "alias"
   },
+  "Penguin Random House UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Pennon Group": {
    "licensed": true,
    "register_name": "Pennon Group",
@@ -5073,6 +5088,11 @@
    "match": "none"
   },
   "RJC Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "RWE": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5761,6 +5781,11 @@
    "licensed": true,
    "register_name": "State Street Bank and Trust Company",
    "match": "alias"
+  },
+  "Stellantis": {
+   "licensed": true,
+   "register_name": "Stellantis UK Limited",
+   "match": "exact"
   },
   "Stellantis &You": {
    "licensed": true,

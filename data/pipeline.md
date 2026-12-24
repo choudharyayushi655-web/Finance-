@@ -3000,5 +3000,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/financial-accountant-practice-accountant/ | via ScotJobsNet | Financial Accountant/Practice Accountant | Stirlingshire Stirling Falkirk Job, Scotland | posted: 2026-12-24 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333 | Evri | Financial Accountant | Coventry, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57712205 | FD Recruit | Financial Controller | Sittingbourne, Kent | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/trainee-finance-business-partner-at-stellantis-4505212306 | Stellantis | Trainee Finance Business Partner | Coventry, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-d%C5%B5r-cymru-welsh-water-4506300320 | Dŵr Cymru Welsh Water | Finance Business Partner | Cardiff, Wales, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-vintage-at-penguin-random-house-uk-4506179004 | Penguin Random House UK | Finance Analyst - Vintage | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-children-s-at-penguin-random-house-uk-4506149972 | Penguin Random House UK | Finance Analyst - Children's | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-strategy-analytics-talent-sme-lending-at-harnham-4506160780 | Harnham | Credit Strategy Analytics Talent - SME Lending | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-officer-subscription-finance-emea-credit-at-deutsche-bank-4480529518 | Deutsche Bank | Credit Risk officer, Subscription Finance EMEA Credit | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-rwe-4497680733 | RWE | Risk Analyst | Swindon, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pension-plan-accountant-at-hymans-robertson-4498135801 | Hymans Robertson | Pension Plan Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-programme-at-targetjobs-uk-4504992966 | targetjobs UK | Finance Graduate Programme | Crewe, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-midland-heart-4504210416 | Midland Heart | Assistant Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/mt-f-in-business-market-risk-analyst-citi/57712628 | eFinancialCareers | MT&F In-Business Market Risk Analyst - Citi | London | note: via Reed
 
 ## Processed
