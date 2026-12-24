@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:04:14.855Z",
+ "generated_at": "2026-12-24T18:56:51.014Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 148,
+   "matching": 149,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -3581,11 +3581,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-manchester-at-targetjobs-uk-4493119686": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-debt-advisory-at-baird-4476857727": {
    "id": "investment",
@@ -9381,6 +9376,21 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/analyst-private-capital-markets-at-financial-technology-partners-ft-partners-4485854361": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-imagination-4504215030": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/scuk-opex-accountant-at-santander-consumer-uk-plc-4505996247": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

@@ -3011,5 +3011,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-graduate-programme-at-targetjobs-uk-4504992966 | targetjobs UK | Finance Graduate Programme | Crewe, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-midland-heart-4504210416 | Midland Heart | Assistant Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/mt-f-in-business-market-risk-analyst-citi/57712628 | eFinancialCareers | MT&F In-Business Market Risk Analyst - Citi | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/analyst-private-capital-markets-at-financial-technology-partners-ft-partners-4485854361 | Financial Technology Partners / FT Partners | Analyst, Private Capital Markets | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-imagination-4504215030 | Imagination | Financial Accountant | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/scuk-opex-accountant-at-santander-consumer-uk-plc-4505996247 | Santander Consumer (UK) plc | SCUK OPEX Accountant | Redhill, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/company-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4506163277 | MCS Group | Your Specialist Recruitment Consultancy | Company Accountant | Magherafelt, Northern Ireland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed

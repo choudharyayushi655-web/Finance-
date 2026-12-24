@@ -3122,6 +3122,11 @@
    "register_name": "Ikarus Capital Advisory",
    "match": "prefix"
   },
+  "Imagination": {
+   "licensed": true,
+   "register_name": "The Imagination Group Limited",
+   "match": "exact"
+  },
   "Impact Food Group": {
    "licensed": false,
    "register_name": null,
@@ -5481,6 +5486,11 @@
    "licensed": true,
    "register_name": "Santander UK PLC",
    "match": "alias"
+  },
+  "Santander Consumer (UK) plc": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Sapiens": {
    "licensed": true,

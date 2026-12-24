@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1397 firms checked, 642 matched, 755 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1399 firms checked, 643 matched, 756 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (755)
+## Not found (756)
 
 - 93 MGMT
 - AAA Global
@@ -600,6 +600,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sainsbury's Digital, Tech and Data
 - Samworth Brothers
 - Sanctuary Graduates & Apprentices
+- Santander Consumer (UK) plc
 - Satispay
 - Scanlans Property Management
 - Scot Lewis Associates
