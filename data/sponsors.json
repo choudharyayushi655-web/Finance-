@@ -2167,6 +2167,11 @@
    "register_name": "Evergreen Garden Care (UK) Ltd",
    "match": "exact"
   },
+  "Evri": {
+   "licensed": true,
+   "register_name": "Evri Limited",
+   "match": "exact"
+  },
   "Excelcare Holdings": {
    "licensed": true,
    "register_name": "Excelcare Holdings",
@@ -2188,6 +2193,11 @@
    "match": "none"
   },
   "F5": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "FD Recruit": {
    "licensed": false,
    "register_name": null,
    "match": "none"

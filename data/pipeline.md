@@ -2998,5 +2998,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/transaction-services-executive-scotland-127935647 | S1Jobs | Transaction Services Executive Scotland | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/services-specialist-asset-management-127935090 | S1Jobs | Services Specialist Asset Management | Scotland | note: via S1Jobs
 - [ ] https://scotjobsnet.co.uk/job/financial-accountant-practice-accountant/ | via ScotJobsNet | Financial Accountant/Practice Accountant | Stirlingshire Stirling Falkirk Job, Scotland | posted: 2026-12-24 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333 | Evri | Financial Accountant | Coventry, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57712205 | FD Recruit | Financial Controller | Sittingbourne, Kent | note: via Reed
 
 ## Processed
