@@ -2990,4 +2990,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/treasury-analyst-6-month-contract/57710701 | eFinancialCareers | Treasury Analyst- 6 month Contract | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518 | targetjobs UK | Finance Graduate Scheme | Bristol, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
+- [ ] https://jobs.smartrecruiters.com/shawbrook/744000168874614-sme-policy-and-credit-risk-analyst | Shawbrook | SME Policy and Credit Risk Analyst | London, England, United Kingdom
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-12-month-fixed-term-contract-at-screwfix-4496954110 | Screwfix | Finance Analyst (12 Month Fixed Term Contract) | Yeovil, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-consultant-at-grayce-4506157487 | GRAYCE | Graduate Finance Consultant | Manchester Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-ceemea-ecm-analyst-london-at-jpmorganchase-4464960490 | JPMorganChase | Investment Banking - CEEMEA ECM - Analyst - London | Greater London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/advisory-accountant-127936417 | S1Jobs | Advisory Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/transaction-services-executive-scotland-127935647 | S1Jobs | Transaction Services Executive Scotland | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/services-specialist-asset-management-127935090 | S1Jobs | Services Specialist Asset Management | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/financial-accountant-practice-accountant/ | via ScotJobsNet | Financial Accountant/Practice Accountant | Stirlingshire Stirling Falkirk Job, Scotland | posted: 2026-12-24 | note: via ScotJobsNet
+
 ## Processed

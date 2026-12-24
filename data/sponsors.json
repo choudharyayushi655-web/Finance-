@@ -5507,6 +5507,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Screwfix": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Seccl": {
    "licensed": false,
    "register_name": null,
