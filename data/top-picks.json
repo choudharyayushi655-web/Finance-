@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:37:04.078Z",
+ "generated_at": "2026-12-25T03:33:09.902Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 148,
+   "matching": 142,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 58,
+   "matching": 59,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 18,
+   "matching": 17,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 44,
+   "matching": 45,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -217,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 11,
+   "matching": 10,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -4526,11 +4526,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-destination-sport-4493879690": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/trader-assistant-at-orla-rose-associates-4495591914": {
    "id": "other",
@@ -9371,6 +9366,31 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 19
+  },
+  "https://www.reed.co.uk/jobs/xva-trader-cross-asset-citi/57709985": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 22
+  },
+  "https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
   }
  }
 }

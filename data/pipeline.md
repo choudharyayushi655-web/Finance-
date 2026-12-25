@@ -3017,5 +3017,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/company-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4506163277 | MCS Group | Your Specialist Recruitment Consultancy | Company Accountant | Magherafelt, Northern Ireland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351 | PER | Investment Executive, Leading Mid-Market Private Equity, London, UK | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4506155798 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/xva-trader-cross-asset-citi/57709985 | eFinancialCareers | XVA Trader, Cross Asset - Citi | London | posted: 2026-12-24 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594 | eFinancialCareers | Leveraged Finance Credit Risk 2LoD - Michael Page | London | posted: 2026-12-24 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013 | eFinancialCareers | Quant Researcher, Asset Management, London - eFinancialCareers | London | posted: 2026-12-24 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700 | eFinancialCareers | Quant Researcher - Macro; Futures / FX - Man Group plc | London | posted: 2026-12-24 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983 | eFinancialCareers | Corporate Banking Associate - Aviation - Citi | London | posted: 2026-12-24 | note: via Reed
 
 ## Processed
