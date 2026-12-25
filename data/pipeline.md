@@ -3024,5 +3024,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983 | eFinancialCareers | Corporate Banking Associate - Aviation - Citi | London | posted: 2026-12-24 | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-vn3223-at-marex-4480989556 | Marex | Quantitative Analyst (VN3223) | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153 | targetjobs UK | Graduate Finance Development Programme | Crewe, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-jss-4504207385 | JSS | Treasury Analyst | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-methods-4504215113 | Methods | Finance Business Partner | Farringdon, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-kingston-and-richmond-nhs-foundation-trust-4506175652 | Kingston and Richmond NHS Foundation Trust | Finance Business Partner | Kingston, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/global-banking-markets-credit-exotic-desk-strats-analyst-associate-london-at-goldman-sachs-4480487780 | Goldman Sachs | Global Banking & Markets, Credit Exotic Desk Strats, Analyst / Associate, London | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127939309 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed

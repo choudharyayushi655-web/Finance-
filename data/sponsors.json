@@ -3477,6 +3477,11 @@
    "register_name": "Kingdom Energy Limited",
    "match": "prefix"
   },
+  "Kingston and Richmond NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Kingston and Richmond NHS Foundation Trust",
+   "match": "exact"
+  },
   "Klarna": {
    "licensed": false,
    "register_name": null,
@@ -4101,6 +4106,11 @@
    "licensed": true,
    "register_name": "MetLife Europe Services Limited",
    "match": "exact"
+  },
+  "Methods": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Metis Search": {
    "licensed": false,
