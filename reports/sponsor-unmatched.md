@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1405 firms checked, 645 matched, 760 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1411 firms checked, 648 matched, 763 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (760)
+## Not found (763)
 
 - 93 MGMT
 - AAA Global
@@ -78,6 +78,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Aston Martin F1 Team
 - Astute Recruitment Ltd
 - Atari
+- AtkinsClarke
 - Atkinson Moss
 - Atlassian Williams F1 Team
 - Atom Bank
@@ -369,6 +370,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Insight Recruitment Solutions Limited
 - Insight Recruitment Solutions Ltd
 - Insite Energy
+- Inspired Education Group
 - Integra Talent Group
 - Integris
 - Interactive Investor (alias not on current register (interactive investor services ltd))
@@ -671,6 +673,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Estée Lauder Companies Inc.
 - The Fidelis Partnership
 - The Global Institute for Health and Human Rights
+- The Hain Celestial Group
 - The Honourable Society of the Middle Temple
 - The List - The Services Business Network
 - The Newt in Somerset
@@ -767,7 +770,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (90)
+## Matched automatically by close name; worth a glance (91)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -848,6 +851,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SumUp → SumUp Payments Limited (prefix)
 - TALA → Tala Energy Ltd (prefix)
 - Tarmac → Tarmac Trading Limited (prefix)
+- The Church of England → Church of England Central Services (prefix)
 - The Dune Group → Dune Advisors Limited (prefix)
 - The Hyde Group → Hyde Global Ltd (prefix)
 - The ONE Group Ltd → One Retail Group Limited (prefix)

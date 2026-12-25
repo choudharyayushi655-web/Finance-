@@ -587,6 +587,11 @@
    "register_name": null,
    "match": "none"
   },
+  "AtkinsClarke": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Atkinson Moss": {
    "licensed": false,
    "register_name": null,
@@ -3197,6 +3202,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Inspired Education Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Integra Talent Group": {
    "licensed": false,
    "register_name": null,
@@ -5532,6 +5542,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Savills": {
+   "licensed": true,
+   "register_name": "Savills plc",
+   "match": "exact"
+  },
   "Scania (Great Britain) Limited": {
    "licensed": true,
    "register_name": "Scania (Great Britain) Limited",
@@ -5821,6 +5836,11 @@
    "licensed": true,
    "register_name": "State Street Bank and Trust Company",
    "match": "alias"
+  },
+  "Stella McCartney": {
+   "licensed": true,
+   "register_name": "Stella McCartney Limited",
+   "match": "exact"
   },
   "Stellantis": {
    "licensed": true,
@@ -6142,6 +6162,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Church of England": {
+   "licensed": true,
+   "register_name": "Church of England Central Services",
+   "match": "prefix"
+  },
   "The Citco Group Limited": {
    "licensed": true,
    "register_name": "Citco London Ltd",
@@ -6196,6 +6221,11 @@
    "licensed": true,
    "register_name": "TGRC Ltd trading as The Green Recruitment Company",
    "match": "trading name"
+  },
+  "The Hain Celestial Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Honourable Society of the Middle Temple": {
    "licensed": false,
