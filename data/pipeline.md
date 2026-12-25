@@ -3046,4 +3046,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-national-grid-4495767138 | National Grid | Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick | Warwick, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/associate-accountant/ | via ScotJobsNet | Associate Accountant | Aberdeenshire, Scotland | posted: 2026-12-25 | note: via ScotJobsNet
 
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Data-Management-Consultant_R00362747 | Accenture | Data Management Consultant | London | posted: 2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/accounting-financial-reporting-supervisor-at-rsm-uk-4497142270 | RSM UK | Accounting & Financial Reporting Supervisor | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+
 ## Processed

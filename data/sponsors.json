@@ -5137,6 +5137,11 @@
    "register_name": null,
    "match": "none"
   },
+  "RSM UK": {
+   "licensed": true,
+   "register_name": "RSM International Limited",
+   "match": "exact"
+  },
   "RWE": {
    "licensed": false,
    "register_name": null,
