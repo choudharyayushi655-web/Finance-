@@ -352,6 +352,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Alternative Networks": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Altum Consulting": {
    "licensed": false,
    "register_name": null,
@@ -3057,6 +3062,11 @@
    "register_name": "ICG PLC",
    "match": "alias"
   },
+  "IFC - International Finance Corporation": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "IFS": {
    "licensed": false,
    "register_name": null,
@@ -4487,6 +4497,11 @@
    "register_name": "Nottingham Building Society",
    "match": "exact"
   },
+  "Nottinghamshire Healthcare NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Nottinghamshire Healthcare NHS Foundation Trust",
+   "match": "exact"
+  },
   "Novuna": {
    "licensed": false,
    "register_name": null,
@@ -5103,6 +5118,11 @@
    "match": "none"
   },
   "RJC Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "RSE": {
    "licensed": false,
    "register_name": null,
    "match": "none"

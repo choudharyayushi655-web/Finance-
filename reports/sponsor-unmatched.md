@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1401 firms checked, 644 matched, 757 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1405 firms checked, 645 matched, 760 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (757)
+## Not found (760)
 
 - 93 MGMT
 - AAA Global
@@ -51,6 +51,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Allianz Trade in UK & Ireland
 - Allwyn UK
 - Alterna Search
+- Alternative Networks
 - Altum Consulting
 - Amakor Capital
 - Ampa - Legal & Professional Services
@@ -355,6 +356,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hyered
 - Hygen Energy
 - IAG Transform
+- IFC - International Finance Corporation
 - IFS
 - IMC Trading
 - IN2 Consult
@@ -556,6 +558,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - RD Financial Recruitment
 - RG Consultancy Ltd
 - RJC Group
+- RSE
 - RWE
 - Radley Green
 - Ramsey Portia
