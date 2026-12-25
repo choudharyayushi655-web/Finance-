@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:33:09.902Z",
+ "generated_at": "2026-12-25T06:19:05.207Z",
  "order": [
   "finance",
   "credit",
@@ -3616,11 +3616,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/interim-syndicate-accountant-at-grant-thornton-uk-4476814846": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.reed.co.uk/jobs/treasury-accountant/57599594": {
    "id": "finance",
@@ -9391,6 +9386,16 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-analyst-vn3223-at-marex-4480989556": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

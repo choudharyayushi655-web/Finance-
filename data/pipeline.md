@@ -3022,5 +3022,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013 | eFinancialCareers | Quant Researcher, Asset Management, London - eFinancialCareers | London | posted: 2026-12-24 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700 | eFinancialCareers | Quant Researcher - Macro; Futures / FX - Man Group plc | London | posted: 2026-12-24 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983 | eFinancialCareers | Corporate Banking Associate - Aviation - Citi | London | posted: 2026-12-24 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-vn3223-at-marex-4480989556 | Marex | Quantitative Analyst (VN3223) | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153 | targetjobs UK | Graduate Finance Development Programme | Crewe, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed
