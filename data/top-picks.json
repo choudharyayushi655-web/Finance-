@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:05:09.118Z",
+ "generated_at": "2026-12-25T23:21:00.058Z",
  "order": [
   "finance",
   "credit",
@@ -3562,11 +3562,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-believ-4474895893": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://landsecurities.wd3.myworkdayjobs.com/landseccareers/job/London/Finance-Analyst---Leasing--Retail-_R0003893": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3982,16 +3977,6 @@
    "cv": "Credit CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-s1jobs-4494159732": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analysis-accountant-at-knights-4494390012": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/credit-underwriter-at-allianz-trade-in-uk-ireland-4494190591": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4007,25 +3992,10 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/assistant-fund-accountant-at-langham-hall-4493007443": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/fund-controller-private-credit-at-aria-partners-4494416304": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/fund-accountant-at-saltgate-4494131194": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/2027-graduate-talent-program-global-banking-dcm-london-at-ubs-4494183116": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/finance-graduate-2027-at-ocado-group-4486413086": {
    "id": "other",
@@ -6131,11 +6101,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Portfolio-Financing-and-Optimization-Trader_261008294": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Western-Europe-NAM-Public-Sector-Credit-Officer---VP_261011320": {
    "id": "credit",
