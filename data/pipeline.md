@@ -3060,5 +3060,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002 | targetjobs UK | Graduate Inward Investment Officer | Huddersfield, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-location-accountant-nec-at-levy-4506394208 | Levy | Junior Location Accountant- NEC | Birmingham, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/financial-analyst-glasgow-127943258 | S1Jobs | Financial Analyst Glasgow | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-uniper-4498574481 | Uniper | Undergraduate Business Controlling: Financial Planning, Reporting & Analysis | Birmingham, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-analytics-associate-graduate-programme-2027-london-at-archer-4498874454 | Archer | Quantitative Analytics Associate Graduate Programme 2027 London | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 
 ## Processed

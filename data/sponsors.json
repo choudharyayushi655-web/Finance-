@@ -6487,6 +6487,11 @@
    "register_name": "Unilever UK Limited",
    "match": "alias"
   },
+  "Uniper": {
+   "licensed": true,
+   "register_name": "Uniper UK Ltd",
+   "match": "exact"
+  },
   "United Infrastructure Ltd": {
    "licensed": true,
    "register_name": "United Infrastructure Management Limited",
