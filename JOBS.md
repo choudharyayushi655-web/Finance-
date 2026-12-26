@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 00:13** (UK time) · **1844 open roles** at 863 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 03:32** (UK time) · **1844 open roles** at 863 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,31 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 00:09** · hourly scan · checked 204 boards · **9 new roles**
+**Sat 26 Dec, 03:28** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 7
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Stock Management Accountant](https://www.linkedin.com/jobs/view/stock-management-accountant-at-jobssistant-4504267508) | Jobssistant | London Area, United Kingdom | ❔ |
-| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57709617) | Flora Partners | Birmingham, West Midlands (County) | ❔ |
-| 2026-12-25 | [Temporary Management Accountant needed ASAP!](https://www.reed.co.uk/jobs/temporary-management-accountant-needed-asap/57712218) | Reed | Hungerford, Berkshire | ❔ |
-| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57710617) | Axon Moore Group Ltd | Greater Manchester, Lancashire | ❔ |
-| — | [Management Accountant - Flexible](https://www.reed.co.uk/jobs/management-accountant-flexible/57709143) | RG Consultancy Ltd | Bradford, West Yorkshire | ❔ |
-| — | [Management Accountant – Part Qualified](https://www.reed.co.uk/jobs/management-accountant--part-qualified/57708368) | Orka Financial | Bracknell, Berkshire | ❔ |
-| — | [8 Month FTC - Management Accountant (AAT Qual)](https://www.reed.co.uk/jobs/8-month-ftc-management-accountant-aat-qual/57708575) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Process Modelling - BA - Private Equity - TWE46799](https://www.reed.co.uk/jobs/process-modelling-ba-private-equity-twe46799/57710688) | eFinancialCareers | London | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [PhD/Postdoc Quantitative Researcher](https://www.reed.co.uk/jobs/phd-postdoc-quantitative-researcher/57709964) | eFinancialCareers | London | ✅ |
+Nothing new this time. The last scan that found something was **Sat 26 Dec, 00:09** (9: Finance 7 · Investment 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -80,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<sub>Nothing new at: 03:28</sub>
 
 <details>
 <summary><b>00:09</b> · hourly scan · <b>9 new</b> → Finance 7 · Investment 1 · Other 1</summary>
@@ -1161,29 +1141,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-19 | [2027 BNY Analyst Program – Credit & Lending (London)](https://www.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-credit-lending-london-at-targetjobs-uk-4503307888) | targetjobs UK | London Area, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>02:46</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948) | BAE Systems | Portsmouth, England, United Kingdom | ✅ |
-| 2026-12-18 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-perrigo-company-plc-4502553080) | Perrigo Company plc | Wrafton, England, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>00:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Financial Planning & Analysis (FP&A) Consultant](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-consultant%C2%A0-at-kainos-4504302004) | Kainos | Belfast, Northern Ireland, United Kingdom | ✅ |
 
 </details>
 
@@ -3078,7 +3035,7 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>167 roles taken off the list because the firm closed the posting</summary>
+<summary>156 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3238,16 +3195,5 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | Sat 19 Dec, 08:54 | Financial Planning Analyst | Anne Corder Recruitment |
 | Sat 19 Dec, 06:24 | Capital Modelling Risk Analyst | AIG |
 | Sat 19 Dec, 06:23 | Investment Accountant - NGED | National Grid |
-| Sat 19 Dec, 02:48 | Assistant Management Accountant | Tandem Bank |
-| Sat 19 Dec, 02:47 | Management Accountant | Palatine Talent |
-| Sat 19 Dec, 02:47 | Management Accountant | COREcruitment Ltd |
-| Sat 19 Dec, 00:42 | Operations Accountant | Mackie Myers |
-| Sat 19 Dec, 00:41 | Pension Fund Accountant | Front Row Recruitment |
-| Sat 19 Dec, 00:40 | Assistant Management Accountant | Alfa AI |
-| Sat 19 Dec, 00:40 | Graduate - Finance | Balfour Beatty plc |
-| Sat 19 Dec, 00:40 | Trainee Finance Assistant ( Graduate ) | s1jobs |
-| Sat 19 Dec, 00:39 | Management Accountant | DiverseJobsMatter |
-| Sat 19 Dec, 00:39 | Management Accountant | Copello Global |
-| Sat 19 Dec, 00:38 | Leveraged Finance Credit Analyst | Bear Consulting (UK) Ltd |
 
 </details>
