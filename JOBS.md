@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 03:32** (UK time) · **1844 open roles** at 863 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 06:07** (UK time) · **1841 open roles** at 861 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 03:28** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 26 Dec, 06:03** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 00:09** (9: Finance 7 · Investment 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 03:28</sub>
+<sub>Nothing new at: 06:03, 03:28</sub>
 
 <details>
 <summary><b>00:09</b> · hourly scan · <b>9 new</b> → Finance 7 · Investment 1 · Other 1</summary>
@@ -1146,9 +1146,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1061)](#finance-fpa-cv-1061) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (215)](#other-fits-no-cv-closely-may-still-be-worth-a-look-215)
+Everything matched so far, newest first within each CV: [Finance (1059)](#finance-fpa-cv-1059) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (214)](#other-fits-no-cv-closely-may-still-be-worth-a-look-214)
 
-### Finance (FP&A) CV: 1061
+### Finance (FP&A) CV: 1059
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1574,7 +1574,6 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653295) | Oakhill Recruitment Ltd | Ipswich, Suffolk | ❔ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57647428) | Marks Sattin | Chester, Cheshire | ❔ |
 | 2026-12-06 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-vero-recruitment-4497787925) | Vero Recruitment | Aberdeen, Scotland, United Kingdom | ❔ |
-| 2026-12-06 | [Junior Commercial Analyst](https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-booker-4494367989) | Booker | Wellingborough, England, United Kingdom | ❔ |
 | — | [Marine Commercial Analyst](https://www.s1jobs.com/job/marine-commercial-analyst-127857488) | S1Jobs | Scotland | ❔ |
 | 2026-12-06 | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57653931) | The Business Connection Group | Chester, Cheshire | ❔ |
 | — | [Group Financial Controller](https://www.reed.co.uk/jobs/group-financial-controller/57653936) | Kennedy Pearce Consulting | London | ❔ |
@@ -1704,7 +1703,6 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | — | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57620695) | Otto James Consulting | Manchester, Lancashire | ❔ |
 | — | [Part Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57618880) | BRD Search Limited | Berkshire | ❔ |
 | 2026-11-30 | [Group Management Accountant](https://www.linkedin.com/jobs/view/group-management-accountant-at-fleximize-4494510898) | Fleximize | Ipswich, England, United Kingdom | ❔ |
-| 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-debenhams-group-4495931319) | Debenhams Group | Manchester, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57624097) | Farrer Barnes Limited | Tunbridge Wells, Kent | ❔ |
 | — | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57623977) | Broster Buchanan | Leeds, West Yorkshire | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296) | Ascent Recruitment Limited | Stockport, England, United Kingdom | ❔ |
@@ -2812,7 +2810,7 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 215
+### Other (fits no CV closely, may still be worth a look): 214
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2895,7 +2893,6 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | — | [Quant Researcher - Stat Arb - Selby Jennings](https://www.reed.co.uk/jobs/quant-researcher-stat-arb-selby-jennings/57657238) | eFinancialCareers | London | ✅ |
 | — | [Analyst, Valuations - Asset-Backed Finance - Goodman Masson](https://www.reed.co.uk/jobs/analyst-valuations-asset-backed-finance-goodman-masson/57648740) | eFinancialCareers | London | ✅ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127855836) | S1Jobs | Scotland | ❔ |
-| 2026-12-04 | [Prime Finance Trader](https://citi.wd5.myworkdayjobs.com/2/job/Paris--France/Prime-Finance-Trader_261014557) | Citi | Paris France · London United Kingdom | ✅ |
 | 2026-12-04 | [Valuations Analyst (Graduate Scheme) ACA - Thames Valley - September 2027](https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-thames-valley-september-2027-at-targetjobs-uk-4497516679) | targetjobs UK | Maidenhead, England, United Kingdom | ❔ |
 | — | [FX Options Quantitative Analyst - Python](https://www.reed.co.uk/jobs/fx-options-quantitative-analyst-python/57651635) | Hays Specialist Recruitment Limited | London | ❔ |
 | — | [Trainee Graduate Finance Assistant](https://www.reed.co.uk/jobs/trainee-graduate-finance-assistant/57650096) | Hays Specialist Recruitment Limited | Hull, North Humberside | ❔ |
@@ -3035,10 +3032,13 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>156 roles taken off the list because the firm closed the posting</summary>
+<summary>159 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 06:05 | Management Accountant | Debenhams Group |
+| Sat 26 Dec, 06:04 | Prime Finance Trader | Citi |
+| Sat 26 Dec, 06:03 | Junior Commercial Analyst | Booker |
 | Sat 26 Dec, 00:11 | Credit Risk Modeller - Permanent | Collective.work |
 | Fri 25 Dec, 23:20 | Portfolio Financing and Optimization Trader | Citi |
 | Fri 25 Dec, 23:20 | Finance Business Partner | Believ |
