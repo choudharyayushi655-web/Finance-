@@ -3402,6 +3402,11 @@
    "register_name": "Jump Trading International Limited",
    "match": "alias"
   },
+  "Jupiter Asset Management": {
+   "licensed": true,
+   "register_name": "Jupiter Asset Management Limited",
+   "match": "exact"
+  },
   "Just Group plc": {
    "licensed": true,
    "register_name": "Just Global UK Ltd",

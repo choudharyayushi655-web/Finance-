@@ -3062,5 +3062,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/financial-analyst-glasgow-127943258 | S1Jobs | Financial Analyst Glasgow | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-uniper-4498574481 | Uniper | Undergraduate Business Controlling: Financial Planning, Reporting & Analysis | Birmingham, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-analytics-associate-graduate-programme-2027-london-at-archer-4498874454 | Archer | Quantitative Analytics Associate Graduate Programme 2027 London | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391 | Lockheed Martin | Finance Analyst | Ampthill, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031 | Jupiter Asset Management | Interim Corporate Strategy Associate (12 month FTC) | London Area, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/ | via ScotJobsNet | MSFS Fund Accountant – Analyst | Glasgow, Scotland | posted: 2026-12-26 | note: via ScotJobsNet
 
 ## Processed
