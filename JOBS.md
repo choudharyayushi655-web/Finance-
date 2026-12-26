@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 18:19** (UK time) · **1840 open roles** at 859 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 20:35** (UK time) · **1840 open roles** at 859 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 18:15** · hourly scan · checked 204 boards · **1 new role**
+**Sat 26 Dec, 20:33** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ballymore-4498564908) | Ballymore | London, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sat 26 Dec, 18:15** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<sub>Nothing new at: 20:33</sub>
 
 <details>
 <summary><b>18:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1092,38 +1090,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-19 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968) | targetjobs UK | London Area, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>18:57</b> · hourly scan · <b>2 new</b> → Investment 2</summary>
-
-#### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Investment Banking - France & BeNeLux ECM - Analyst - London](https://www.linkedin.com/jobs/view/investment-banking-france-benelux-ecm-analyst-london-at-jpmorganchase-4504356827) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-| 2026-12-19 | [Analyst II, Restructuring](https://www.linkedin.com/jobs/view/analyst-ii-restructuring-at-kroll-4477716412) | Kroll | Manchester, England, United Kingdom | ✅ |
-
-</details>
-
-<details>
-<summary><b>18:32</b> · hourly scan · <b>3 new</b> → Equity 1 · Investment 2</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [EMEA Equity Research - Aerospace & Defence - Analyst or Associate](https://www.linkedin.com/jobs/view/emea-equity-research-aerospace-defence-analyst-or-associate-at-jpmorganchase-4504361578) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-
-#### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Investment Banking - EMEA Business Services - Analyst - London](https://www.linkedin.com/jobs/view/investment-banking-emea-business-services-analyst-london-at-jpmorganchase-4504376048) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-| 2026-12-19 | [Investment Banking Division - Industrials - Associate](https://www.linkedin.com/jobs/view/investment-banking-division-industrials-associate-at-morgan-stanley-4409716524) | Morgan Stanley | London, England, United Kingdom | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -3014,7 +2980,7 @@ Everything matched so far, newest first within each CV: [Finance (1057)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>156 roles taken off the list because the firm closed the posting</summary>
+<summary>147 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3165,14 +3131,5 @@ Everything matched so far, newest first within each CV: [Finance (1057)](#financ
 | Sat 19 Dec, 22:18 | Management Partnership Accountant | Cedar |
 | Sat 19 Dec, 22:18 | Management Accountant | Johnson Controls |
 | Sat 19 Dec, 22:17 | Associate, Private Credit Portfolio Analytics & Reporting, PFS - Edinburgh | BlackRock |
-| Sat 19 Dec, 19:01 | Client Accountant | CSC |
-| Sat 19 Dec, 18:58 | Commercial Analyst | Bruin |
-| Sat 19 Dec, 18:58 | Commercial Finance Analyst | Fin Search |
-| Sat 19 Dec, 18:58 | Finance Graduate | Murphy |
-| Sat 19 Dec, 18:34 | Analyst, Portfolio Valuations | Valuations |
-| Sat 19 Dec, 18:33 | FP&A Analyst | TransUnion |
-| Sat 19 Dec, 18:33 | Project Financial Analyst I/II (UK/Serbia) | Worldwide Clinical Trials |
-| Sat 19 Dec, 18:32 | Global High Yield Credit Analyst | Anonymous Company Profile |
-| Sat 19 Dec, 18:32 | Graduate Financial Analyst | CityGrad |
 
 </details>
