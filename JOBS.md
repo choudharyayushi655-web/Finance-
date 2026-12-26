@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 16:48** (UK time) · **1842 open roles** at 859 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 18:19** (UK time) · **1840 open roles** at 859 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 16:44** · hourly scan · checked 204 boards · **3 new roles**
+**Sat 26 Dec, 18:15** · hourly scan · checked 204 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
-
-### Consulting CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Interim Corporate Strategy Associate (12 month FTC)](https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [MSFS Fund Accountant – Analyst](https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
+| 2026-12-26 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ballymore-4498564908) | Ballymore | London, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -74,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<details>
+<summary><b>18:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ballymore-4498564908) | Ballymore | London, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>16:44</b> · hourly scan · <b>3 new</b> → Finance 1 · Consulting 1 · Fund 1</summary>
@@ -1130,9 +1129,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1058)](#finance-fpa-cv-1058) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (215)](#other-fits-no-cv-closely-may-still-be-worth-a-look-215)
+Everything matched so far, newest first within each CV: [Finance (1057)](#finance-fpa-cv-1057) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (215)](#other-fits-no-cv-closely-may-still-be-worth-a-look-215)
 
-### Finance (FP&A) CV: 1058
+### Finance (FP&A) CV: 1057
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1145,6 +1144,7 @@ Everything matched so far, newest first within each CV: [Finance (1058)](#financ
 | — | [Management Accountant - Flexible](https://www.reed.co.uk/jobs/management-accountant-flexible/57709143) | RG Consultancy Ltd | Bradford, West Yorkshire | ❔ |
 | — | [Management Accountant – Part Qualified](https://www.reed.co.uk/jobs/management-accountant--part-qualified/57708368) | Orka Financial | Bracknell, Berkshire | ❔ |
 | — | [8 Month FTC - Management Accountant (AAT Qual)](https://www.reed.co.uk/jobs/8-month-ftc-management-accountant-aat-qual/57708575) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
+| 2026-12-26 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ballymore-4498564908) | Ballymore | London, England, United Kingdom | ❔ |
 | 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-nottinghamshire-healthcare-nhs-foundation-trust-4506359173) | Nottinghamshire Healthcare NHS Foundation Trust | Nottinghamshire, England, United Kingdom | ✅ |
 | 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-church-of-england-4490547770) | The Church of England | Lincoln, England, United Kingdom | ✅ |
 | 2026-12-25 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-stella-mccartney-4488245024) | Stella McCartney | London, England, United Kingdom | ✅ |
@@ -1774,10 +1774,8 @@ Everything matched so far, newest first within each CV: [Finance (1058)](#financ
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57611554) | Abacus Consulting | Welwyn Garden City, Hertfordshire | ❔ |
 | — | [Management Accountant](https://www.s1jobs.com/job/management-accountant-127801241) | S1Jobs | Scotland | ❔ |
 | — | [Commercial Analyst](https://www.reed.co.uk/jobs/commercial-analyst/57613227) | Axon Moore Group Ltd | Preston, Lancashire | ❔ |
-| 2026-11-25 | [Reporting Accountant](https://www.linkedin.com/jobs/view/reporting-accountant-at-cbre-4494656807) | CBRE | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-11-25 | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57612569) | MM recruitment | Belfast, County Antrim | ❔ |
 | 2026-11-25 | [Finance Associate -Procure to Pay](https://www.linkedin.com/jobs/view/finance-associate-procure-to-pay-at-aveva-4486040689) | AVEVA | Cambridge, England, United Kingdom | ✅ |
-| 2026-11-25 | [Financial Controller (12 Months Fixed Term Contract)](https://www.linkedin.com/jobs/view/financial-controller-12-months-fixed-term-contract-at-bnp-paribas-asset-management-4490381210) | BNP Paribas Asset Management | London, England, United Kingdom | ✅ |
 | — | [Project Accountant](https://www.reed.co.uk/jobs/project-accountant/57610711) | Seymour John | Telford, Shropshire | ❔ |
 | — | [Financial Controller](https://www.s1jobs.com/job/financial-controller-127801582) | S1Jobs | Scotland | ❔ |
 | 2026-11-25 | [Interim Accountant](https://www.s1jobs.com/job/interim-accountant-127801617) | Rutherford Cross | City of Edinburgh, Scotland | ❔ |
@@ -2746,7 +2744,7 @@ Everything matched so far, newest first within each CV: [Finance (1058)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 43
+### Fund CV (written for India; tweak the header for UK roles): 42
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2780,7 +2778,6 @@ Everything matched so far, newest first within each CV: [Finance (1058)](#financ
 | 2026-11-20 | [Fund Accountant](https://scotjobsnet.co.uk/job/fund-accountant/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
 | 2026-11-19 | [Alternatives Fund Accounting, Associate](https://www.linkedin.com/jobs/view/alternatives-fund-accounting-associate-at-blackrock-4492463005) | BlackRock | Edinburgh, Scotland, United Kingdom | ✅ |
 | 2026-11-17 | [Trainee Fund Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1071) | Aztec Group | Southampton | ✅ |
-| 2026-11-16 | [Investment Operations Analyst](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Glasgow-Campus/Investment-Operations-Analyst_JR-0000129312-1) | Barclays | Glasgow Campus | ✅ |
 | — | [Fund Accounting Opportunities](https://www.reed.co.uk/jobs/fund-accounting-opportunities/57574534) | eFinancialCareers | Edinburgh, Midlothian | ✅ |
 | 2026-11-16 | [Pension Fund Accountant](https://www.linkedin.com/jobs/view/pension-fund-accountant-at-xps-group-4490686616) | XPS Group | Reading, England, United Kingdom | ❔ |
 | — | [Investment Operations Analyst](https://www.reed.co.uk/jobs/investment-operations-analyst/57567722) | AJ Bell | Salford, Lancashire | ✅ |
@@ -3017,10 +3014,13 @@ Everything matched so far, newest first within each CV: [Finance (1058)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>153 roles taken off the list because the firm closed the posting</summary>
+<summary>156 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 18:16 | Financial Controller (12 Months Fixed Term Contract) | BNP Paribas Asset Management |
+| Sat 26 Dec, 18:16 | Reporting Accountant | CBRE |
+| Sat 26 Dec, 18:15 | Investment Operations Analyst | Barclays |
 | Sat 26 Dec, 16:47 | Management Accountant | Wolseley Group |
 | Sat 26 Dec, 16:47 | Financial Control Accountant | ACCA Careers |
 | Sat 26 Dec, 13:20 | Credit Strategy Analyst | iwoca |

@@ -832,6 +832,11 @@
    "register_name": "Balfour Beatty Group Employment Limited",
    "match": "prefix"
   },
+  "Ballymore": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Banham Patent Locks Ltd": {
    "licensed": true,
    "register_name": "Banham Patent Locks Ltd",
