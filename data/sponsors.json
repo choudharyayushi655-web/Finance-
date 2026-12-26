@@ -3687,6 +3687,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Levy": {
+   "licensed": true,
+   "register_name": "LEVY + PARTNERS LIMITED",
+   "match": "prefix"
+  },
   "Liberis": {
    "licensed": true,
    "register_name": "Liberis Ltd",

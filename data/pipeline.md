@@ -3057,5 +3057,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/temporary-management-accountant-needed-asap/57712218 | Reed | Temporary Management Accountant needed ASAP! | Hungerford, Berkshire | posted: 2026-12-25 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/8-month-ftc-management-accountant-aat-qual/57708575 | Hays Specialist Recruitment Limited | 8 Month FTC - Management Accountant (AAT Qual) | Bristol, Avon | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/phd-postdoc-quantitative-researcher/57709964 | eFinancialCareers | PhD/Postdoc Quantitative Researcher | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002 | targetjobs UK | Graduate Inward Investment Officer | Huddersfield, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-location-accountant-nec-at-levy-4506394208 | Levy | Junior Location Accountant- NEC | Birmingham, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/financial-analyst-glasgow-127943258 | S1Jobs | Financial Analyst Glasgow | Scotland | note: via S1Jobs
 
 ## Processed
