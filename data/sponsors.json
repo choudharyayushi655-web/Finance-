@@ -2337,6 +2337,11 @@
    "register_name": "Flock Limited",
    "match": "exact"
   },
+  "Flora Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Flow Traders": {
    "licensed": true,
    "register_name": "Flow Traders UK Services Ltd",
@@ -3368,6 +3373,11 @@
    "match": "none"
   },
   "Jobs via eFinancialCareers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Jobssistant": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4646,6 +4656,11 @@
    "licensed": true,
    "register_name": "Orion (GB) Limited",
    "match": "exact"
+  },
+  "Orka Financial": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Orla Rose Associates": {
    "licensed": false,

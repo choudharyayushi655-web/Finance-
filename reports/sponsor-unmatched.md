@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1412 firms checked, 649 matched, 763 not found.
+Register: downloaded 2026-12-20 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 1415 firms checked, 649 matched, 766 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (763)
+## Not found (766)
 
 - 93 MGMT
 - AAA Global
@@ -274,6 +274,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Fletcher George Recruitment Ltd
 - Flex
 - Fleximize
+- Flora Partners
 - Flynn and Chase
 - Foodbuy Group
 - Fordham Talent Partnership
@@ -389,6 +390,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - JasperRose
 - Joblet-AI
 - Jobs via eFinancialCareers
+- Jobssistant
 - Johnson Controls
 - Johnsons Workwear
 - K3 Advisory Group
@@ -512,6 +514,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Office Angels Limited
 - Oliver Smith Recruitment
 - One Ten Associates
+- Orka Financial
 - Orla Rose Associates
 - Orso Search
 - Otto James Consulting
