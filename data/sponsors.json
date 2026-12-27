@@ -4367,6 +4367,11 @@
    "register_name": "Bharat Ventures Limited T/A Morrisons",
    "match": "trading name"
   },
+  "Morson Edge": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Moss": {
    "licensed": true,
    "register_name": "Moss Europe Limited",

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1423 firms checked, 653 matched, 770 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1424 firms checked, 653 matched, 771 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (770)
+## Not found (771)
 
 - 93 MGMT
 - AAA Global
@@ -491,6 +491,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Morgan Hunt Group Limited
 - Morgan Hunt Recruitment
 - Morgan Law
+- Morson Edge
 - Motorway
 - Murphy
 - NC Associates
