@@ -2932,6 +2932,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hedge Impact headhunting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Heitman": {
    "licensed": true,
    "register_name": "Heitman Financial UK LLC",
@@ -3166,6 +3171,11 @@
    "licensed": true,
    "register_name": "Impax Asset Management Group plc",
    "match": "exact"
+  },
+  "Impression Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "In2 Consult": {
    "licensed": false,

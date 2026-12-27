@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 14:09** (UK time) · **1827 open roles** at 851 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 16:23** (UK time) · **1829 open roles** at 853 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 14:05** · hourly scan · checked 204 boards · **2 new roles**
+**Sun 27 Dec, 16:19** · hourly scan · checked 204 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498) | William Scott Associates | Hertfordshire, England, United Kingdom | ❔ |
-
-### Consulting CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-26 | [Strategy Consultant (m/f/d)](https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417) | Altman Solon | London, England, United Kingdom | ✅ |
+| 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Investment Officer / Investment Associate, Impact Investing, Family Office / Foundation](https://www.linkedin.com/jobs/view/investment-officer-investment-associate-impact-investing-family-office-foundation-at-hedge-impact-headhunting-4223548338) | Hedge Impact headhunting | City Of London, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -68,6 +69,24 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<details>
+<summary><b>16:19</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Investment Officer / Investment Associate, Impact Investing, Family Office / Foundation](https://www.linkedin.com/jobs/view/investment-officer-investment-associate-impact-investing-family-office-foundation-at-hedge-impact-headhunting-4223548338) | Hedge Impact headhunting | City Of London, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>14:05</b> · hourly scan · <b>2 new</b> → Finance 1 · Consulting 1</summary>
@@ -1079,15 +1098,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1049)](#finance-fpa-cv-1049) · [Credit (233)](#credit-cv-233) · [Equity (76)](#equity-cv-76) · [Investment (161)](#investment-ib--pe-cv-161) · [Consulting (26)](#consulting-cv-26) · [Real Estate (27)](#real-estate-cv-27) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (213)](#other-fits-no-cv-closely-may-still-be-worth-a-look-213)
+Everything matched so far, newest first within each CV: [Finance (1050)](#finance-fpa-cv-1050) · [Credit (233)](#credit-cv-233) · [Equity (76)](#equity-cv-76) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (26)](#consulting-cv-26) · [Real Estate (27)](#real-estate-cv-27) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (213)](#other-fits-no-cv-closely-may-still-be-worth-a-look-213)
 
-### Finance (FP&A) CV: 1049
+### Finance (FP&A) CV: 1050
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Finance Analyst - Purchase to Pay](https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671) | Boots.com | Nottingham, Nottinghamshire | ❔ |
 | 2026-12-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498) | William Scott Associates | Hertfordshire, England, United Kingdom | ❔ |
+| 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
 | — | [Residential Client Accountant](https://www.reed.co.uk/jobs/residential-client-accountant/57712245) | Trident | London | ✅ |
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
 | 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
 | 2026-12-26 | [Undergraduate Business Controlling: Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-uniper-4498574481) | Uniper | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-26 | [Junior Location Accountant- NEC](https://www.linkedin.com/jobs/view/junior-location-accountant-nec-at-levy-4506394208) | Levy | Birmingham, England, United Kingdom | ✅ |
@@ -1230,7 +1251,6 @@ Everything matched so far, newest first within each CV: [Finance (1049)](#financ
 | 2026-12-19 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948) | BAE Systems | Portsmouth, England, United Kingdom | ✅ |
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57699212) | Harper May Ltd | London | ❔ |
 | 2026-12-19 | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57698387) | Headstar | Leeds, West Yorkshire | ❔ |
-| 2026-12-19 | [Graduate Executive – Financial Reporting](https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-19 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-corporate-travel-management-ctm-group-4495312339) | Corporate Travel Management (CTM) Group | London, England, United Kingdom | ✅ |
 | — | [Finance Associate](https://www.s1jobs.com/job/finance-associate-127916555) | S1Jobs | Scotland | ❔ |
 | 2026-12-19 | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57699223) | Harper May Ltd | Waltham Cross, Hertfordshire | ❔ |
@@ -2454,10 +2474,11 @@ Everything matched so far, newest first within each CV: [Finance (1049)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 161
+### Investment (IB / PE) CV: 162
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-27 | [Investment Officer / Investment Associate, Impact Investing, Family Office / Foundation](https://www.linkedin.com/jobs/view/investment-officer-investment-associate-impact-investing-family-office-foundation-at-hedge-impact-headhunting-4223548338) | Hedge Impact headhunting | City Of London, England, United Kingdom | ❔ |
 | — | [Process Modelling - BA - Private Equity - TWE46799](https://www.reed.co.uk/jobs/process-modelling-ba-private-equity-twe46799/57710688) | eFinancialCareers | London | ✅ |
 | 2026-12-25 | [Investment Banking - EMEA Leveraged Finance Mid-Cap - Analyst - London](https://www.linkedin.com/jobs/view/investment-banking-emea-leveraged-finance-mid-cap-analyst-london-at-jpmorganchase-4473546054) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-12-24 | [Investment Banking - CEEMEA ECM - Analyst - London](https://www.linkedin.com/jobs/view/investment-banking-ceemea-ecm-analyst-london-at-jpmorganchase-4464960490) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
@@ -2951,10 +2972,11 @@ Everything matched so far, newest first within each CV: [Finance (1049)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>145 roles taken off the list because the firm closed the posting</summary>
+<summary>146 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 16:21 | Graduate Executive – Financial Reporting | targetjobs UK |
 | Sun 27 Dec, 14:08 | Financial Accountant | ASSA ABLOY Group |
 | Sun 27 Dec, 06:44 | Management Accountant | HSL Compliance |
 | Sun 27 Dec, 06:44 | Divisional Accountant | Charles Hurst Group Ltd |

@@ -3071,5 +3071,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127944863 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417 | Altman Solon | Strategy Consultant (m/f/d) | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498 | William Scott Associates | Management Accountant | Hertfordshire, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009 | Confidential | Finance Business Partner | Warwick, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-officer-investment-associate-impact-investing-family-office-foundation-at-hedge-impact-headhunting-4223548338 | Hedge Impact headhunting | Investment Officer / Investment Associate, Impact Investing, Family Office / Foundation | City Of London, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121 | Impression Recruitment | Financial Controller | Harrogate, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 
 ## Processed

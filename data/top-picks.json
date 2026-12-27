@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:09:02.213Z",
+ "generated_at": "2026-12-27T16:23:11.342Z",
  "order": [
   "finance",
   "credit",
@@ -8077,11 +8077,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.reed.co.uk/jobs/fp-a-analyst/57699212": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9381,6 +9376,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/investment-officer-investment-associate-impact-investing-family-office-foundation-at-hedge-impact-headhunting-4223548338": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
