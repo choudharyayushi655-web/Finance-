@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:19:03.208Z",
+ "generated_at": "2026-12-27T20:54:37.996Z",
  "order": [
   "finance",
   "credit",
@@ -217,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 10,
+   "matching": 11,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -1886,11 +1886,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/portfolio-risk-analyst-at-clarc-recruitment-4484285316": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/analyst-portfolio-management-at-heitman-4474547522": {
    "id": "other",
@@ -3722,11 +3717,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/analyst-credit-and-collections-at-wesco-4486152747": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-hastings-direct-4493660597": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -4307,11 +4297,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/trader-assistant-at-orla-rose-associates-4495591914": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/business-finance-analyst-at-tvf-media-4495818008": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4341,11 +4326,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-tiptopjob-4495803942": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/debt-capital-transactions-analyst-london/57619552": {
    "id": "credit",
@@ -9361,6 +9341,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-pricing-valuations-analyst-global-hedge-fund-at-mondrian-alpha-4495423264": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 16
   }
  }
 }

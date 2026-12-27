@@ -3074,5 +3074,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009 | Confidential | Finance Business Partner | Warwick, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-officer-investment-associate-impact-investing-family-office-foundation-at-hedge-impact-headhunting-4223548338 | Hedge Impact headhunting | Investment Officer / Investment Associate, Impact Investing, Family Office / Foundation | City Of London, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121 | Impression Recruitment | Financial Controller | Harrogate, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-pricing-valuations-analyst-global-hedge-fund-at-mondrian-alpha-4495423264 | Mondrian Alpha | Portfolio Pricing & Valuations Analyst [Global Hedge Fund] | London Area, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 
 ## Processed
