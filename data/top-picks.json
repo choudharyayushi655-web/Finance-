@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:23:11.342Z",
+ "generated_at": "2026-12-27T19:19:03.208Z",
  "order": [
   "finance",
   "credit",
@@ -512,11 +512,6 @@
    "cv": "Consulting CV",
    "score": 8
   },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Digital-Finance-Transformation-Consultant_R00362313": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 6
-  },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Automotive-Management-Consultant_R00362436": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -551,11 +546,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate_261004010": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
   },
   "https://morganstanley.eightfold.ai/careers?pid=549800996444&domain=morganstanley.com": {
    "id": "investment",
@@ -1986,11 +1976,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/market-risk-analyst-analytics-at-eni-4470928662": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/investment-banking-emea-real-estate-analyst-associate-london-at-jpmorganchase-4480569191": {
    "id": "investment",
@@ -4047,11 +4032,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-notemachine-uk-ltd-4493420536": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/finance-graduate-trainee%E2%80%AF-at-sanctuary-graduates-apprentices-4493417096": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -4756,11 +4736,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/investment-grade-credit-analyst-european-global-corporates-at-berkeley-croft-4496371426": {
    "id": "credit",
@@ -7826,11 +7801,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/2027-graduate-programme-quantitative-credit-risk-trader-at-targetjobs-uk-4502904842": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://www.reed.co.uk/jobs/graduate-trainee-aca-accountant--canterbury/57696007": {
    "id": "finance",
