@@ -357,6 +357,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Altman Solon": {
+   "licensed": true,
+   "register_name": "Altman Solon LLP",
+   "match": "exact"
+  },
   "Altum Consulting": {
    "licensed": false,
    "register_name": null,
@@ -6861,6 +6866,11 @@
    "licensed": true,
    "register_name": "William Grant & Sons Ltd",
    "match": "exact"
+  },
+  "William Scott Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Wintermute": {
    "licensed": true,
