@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:49:37.375Z",
+ "generated_at": "2026-12-27T06:45:37.784Z",
  "order": [
   "finance",
   "credit",
@@ -2247,11 +2247,6 @@
    "cv": "Equity CV",
    "score": 2
   },
-  "https://www.linkedin.com/jobs/view/divisional-accountant-at-charles-hurst-group-ltd-4463037501": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.reed.co.uk/jobs/graduate-financial-analyst/57567346": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4257,35 +4252,15 @@
    "cv": "Credit CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/pe-secondaries-investment-analyst-at-arkesden-partners-4493831129": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/finance-uk-europe-financial-accountant-based-in-london-at-nuveen-a-tiaa-company-4486500562": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-jss-4493829313": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-thg-fulfil-at-thg-ingenuity-4476465784": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/commercial-operations-accountant-at-hw-finance-4493810493": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-computershare-uk-4495037375": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/fp-a-analyst/57616178": {
    "id": "finance",
@@ -4311,11 +4286,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-hsl-compliance-4495061100": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.reed.co.uk/jobs/management-accountant/57617124": {
    "id": "finance",
@@ -9396,6 +9366,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
