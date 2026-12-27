@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:15:40.300Z",
+ "generated_at": "2026-12-27T01:49:37.375Z",
  "order": [
   "finance",
   "credit",
@@ -4247,11 +4247,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-abbvie-4495035628": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/commercial-data-fp-a-analyst-at-succeed-recruitment-solutions-4495502119": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4261,11 +4256,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-aldermore-bank-4493840579": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/pe-secondaries-investment-analyst-at-arkesden-partners-4493831129": {
    "id": "equity",

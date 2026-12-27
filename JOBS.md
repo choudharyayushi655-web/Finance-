@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 00:15** (UK time) · **1832 open roles** at 855 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 01:49** (UK time) · **1830 open roles** at 854 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 00:12** · hourly scan · checked 204 boards · **1 new role**
+**Sun 27 Dec, 01:45** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Residential Client Accountant](https://www.reed.co.uk/jobs/residential-client-accountant/57712245) | Trident | London | ✅ |
+Nothing new this time. The last scan that found something was **Sun 27 Dec, 00:12** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<sub>Nothing new at: 01:45</sub>
 
 <details>
 <summary><b>00:12</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1067,34 +1065,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 06:30, 01:31</sub>
-
-<details>
-<summary><b>01:07</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57698387) | Headstar | Leeds, West Yorkshire | ❔ |
-| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57694456) | Cpl UK | Darlington, County Durham | ✅ |
-| 2026-12-19 | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57699223) | Harper May Ltd | Waltham Cross, Hertfordshire | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Corporate Banking Associate - Metals & Mining (UK Industrials)](https://www.linkedin.com/jobs/view/corporate-banking-associate-metals-mining-uk-industrials-at-citi-4486907860) | Citi | London, England, United Kingdom | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
+<sub>Nothing new at: 06:30</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1054)](#finance-fpa-cv-1054) · [Credit (234)](#credit-cv-234) · [Equity (77)](#equity-cv-77) · [Investment (161)](#investment-ib--pe-cv-161) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (212)](#other-fits-no-cv-closely-may-still-be-worth-a-look-212)
+Everything matched so far, newest first within each CV: [Finance (1053)](#finance-fpa-cv-1053) · [Credit (233)](#credit-cv-233) · [Equity (77)](#equity-cv-77) · [Investment (161)](#investment-ib--pe-cv-161) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (212)](#other-fits-no-cv-closely-may-still-be-worth-a-look-212)
 
-### Finance (FP&A) CV: 1054
+### Finance (FP&A) CV: 1053
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1707,7 +1684,6 @@ Everything matched so far, newest first within each CV: [Finance (1054)](#financ
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-creative-artists-agency-4495565238) | Creative Artists Agency | London, England, United Kingdom | ✅ |
 | — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57614532) | Robert Half | Leeds, West Yorkshire | ✅ |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-control-risks-4495284787) | Control Risks | Cardiff, Wales, United Kingdom | ✅ |
-| 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-abbvie-4495035628) | AbbVie | Marlow, England, United Kingdom | ✅ |
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57616178) | Mackie Myers | London | ❔ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57616072) | Wade Macdonald | London | ❔ |
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-4423004563) | Universal Music Group | London, England, United Kingdom | ✅ |
@@ -2153,7 +2129,7 @@ Everything matched so far, newest first within each CV: [Finance (1054)](#financ
 | 2026-10-22 | [Management Accountant - 12 month FTC](https://jobs.lever.co/octoenergy/edae3d41-b2d3-42b0-93e2-eb582e9aeeb2) | Octopus Energy | London (GB) | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 234
+### Credit CV: 233
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2282,7 +2258,6 @@ Everything matched so far, newest first within each CV: [Finance (1054)](#financ
 | — | [Western Europe/NAM Public Sector Credit Officer - Citi](https://www.reed.co.uk/jobs/western-europe-nam-public-sector-credit-officer-citi/57621730) | eFinancialCareers | London | ✅ |
 | 2026-11-28 | [Risk Officer – Wealth Management Structured Credit](https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518) | Deutsche Bank | London, England, United Kingdom | ❔ |
 | — | [Debt Capital Transactions Analyst - London](https://www.reed.co.uk/jobs/debt-capital-transactions-analyst-london/57619552) | Atrium Workforce Solutions Ltd | London | ❔ |
-| 2026-11-26 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-aldermore-bank-4493840579) | Aldermore Bank | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Corporate Banking Associate - Power, Energy and Commodity Traders (UK Natural Resources)](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate---Power--Energy-and-Commodity-Traders--UK-Natural-Resources-_26996365) | Citi | London United Kingdom | ✅ |
 | — | [Credit structuring, asset side](https://careers.nomura.com/Nomura/job/London-Credit-structuring%2C-asset-side-Lond-EC4R-3AB/1454017900/) | Nomura | London | ✅ |
 | 2026-11-26 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-radius-4487745097) | Radius | Crewe, England, United Kingdom | ✅ |
@@ -2969,10 +2944,12 @@ Everything matched so far, newest first within each CV: [Finance (1054)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>151 roles taken off the list because the firm closed the posting</summary>
+<summary>150 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 01:49 | Credit Risk Analyst | Aldermore Bank |
+| Sun 27 Dec, 01:49 | FP&A Analyst | AbbVie |
 | Sun 27 Dec, 00:15 | Portfolio Finance Analyst – Renewables | Buckley Prichard |
 | Sun 27 Dec, 00:15 | Specialist, Quantitative Analysis | S&P Global |
 | Sun 27 Dec, 00:15 | Securities Lending Trader, Specialist | Vanguard |
@@ -3121,8 +3098,5 @@ Everything matched so far, newest first within each CV: [Finance (1054)](#financ
 | Sun 20 Dec, 07:11 | Finance Analyst – Cost Insights & Performance | Landsec |
 | Sun 20 Dec, 06:31 | Finance Business Partner - Foodbuy Group | Foodbuy Group |
 | Sun 20 Dec, 06:31 | M&A Associate - TMT | Robertson Wright |
-| Sun 20 Dec, 01:32 | Client Accountant (Client Finance - Birmingham) | BNP Paribas |
-| Sun 20 Dec, 01:09 | Management Accountant | Burman Recruitment |
-| Sun 20 Dec, 01:09 | Finance Analyst | Boots UK |
 
 </details>
