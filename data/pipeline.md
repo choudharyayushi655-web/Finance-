@@ -3068,5 +3068,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-ballymore-4498564908 | Ballymore | Financial Accountant | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/residential-client-accountant/57712245 | Trident | Residential Client Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671 | Boots.com | Finance Analyst - Purchase to Pay | Nottingham, Nottinghamshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127944863 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
