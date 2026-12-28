@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 23:25** (UK time) · **1819 open roles** at 848 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 01:20** (UK time) · **1820 open roles** at 850 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 23:21** · hourly scan · checked 204 boards · **1 new role**
+**Mon 28 Dec, 01:17** · hourly scan · checked 204 boards · **2 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
+| 2026-12-27 | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57713896) | Debbie Burbage Recruitment | Milton Keynes, Buckinghamshire | ❔ |
+| — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (136 matching)
+**Finance (FP&A) CV** (134 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 
-**Credit CV** (58 matching)
+**Credit CV** (55 matching)
 
 1. [Wholesale Credit Risk – EMEA Emerging Markets - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Credit Risk Analyst - Business Banking](https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328) · HSBC · Leeds, England, United Kingdom · posted 2026-12-22 · ✅
@@ -37,7 +38,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Equity Research Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544) · Rothschild & Co · London · posted 2026-12-17 · ✅
 2. [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-michael-page-4505179635) · Michael Page · City Of London, England, United Kingdom · posted 2026-12-22 · ✅
 
-**Investment (IB / PE) CV** (46 matching)
+**Investment (IB / PE) CV** (45 matching)
 
 1. [Analyst, Leveraged Finance Capital Markets](https://www.linkedin.com/jobs/view/analyst-leveraged-finance-capital-markets-at-wells-fargo-4501778628) · Wells Fargo · City Of London, England, United Kingdom · posted 2026-12-13 · ✅
 2. [Corporate Finance Graduate – ACA 2027](https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253) · Azets · Ipswich, England, United Kingdom · posted 2026-12-23 · ✅
@@ -47,7 +48,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Interim Corporate Strategy Associate (12 month FTC)](https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031) · Jupiter Asset Management · London Area, United Kingdom · posted 2026-12-26 · ✅
 2. [Strategy Associate Consultant, Generalist (M, F, D) – (Hybrid Arrangement)](https://www.linkedin.com/jobs/view/strategy-associate-consultant-generalist-m-f-d-%E2%80%93-hybrid-arrangement-at-l-e-k-consulting-4478950065) · L.E.K. Consulting · London Area, United Kingdom · posted 2026-12-08 · ✅
 
-**Real Estate CV** (12 matching)
+**Real Estate CV** (11 matching)
 
 1. [Portfolio Analyst Real Estate - PSD](https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070) · eFinancialCareers · London · posted 2026-12-17 · ✅
 2. [Business Risk Partner - Private Markets, Real Estate](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Business-Risk-Partner----Private-Markets--Real-Estate_R20998) · M&G · London · posted 2026-12-22 · ✅
@@ -60,6 +61,20 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
+
+### Monday 28 December
+
+<details>
+<summary><b>01:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57713896) | Debbie Burbage Recruitment | Milton Keynes, Buckinghamshire | ❔ |
+| — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
+
+</details>
 
 ### Sunday 27 December
 
@@ -1064,15 +1079,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1048)](#finance-fpa-cv-1048) · [Credit (227)](#credit-cv-227) · [Equity (76)](#equity-cv-76) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (211)](#other-fits-no-cv-closely-may-still-be-worth-a-look-211)
+Everything matched so far, newest first within each CV: [Finance (1050)](#finance-fpa-cv-1050) · [Credit (227)](#credit-cv-227) · [Equity (76)](#equity-cv-76) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (210)](#other-fits-no-cv-closely-may-still-be-worth-a-look-210)
 
-### Finance (FP&A) CV: 1048
+### Finance (FP&A) CV: 1050
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
 | — | [Finance Analyst - Purchase to Pay](https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671) | Boots.com | Nottingham, Nottinghamshire | ❔ |
 | 2026-12-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498) | William Scott Associates | Hertfordshire, England, United Kingdom | ❔ |
 | 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
+| 2026-12-27 | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57713896) | Debbie Burbage Recruitment | Milton Keynes, Buckinghamshire | ❔ |
 | — | [Residential Client Accountant](https://www.reed.co.uk/jobs/residential-client-accountant/57712245) | Trident | London | ✅ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
@@ -2709,7 +2726,7 @@ Everything matched so far, newest first within each CV: [Finance (1048)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 211
+### Other (fits no CV closely, may still be worth a look): 210
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2918,7 +2935,6 @@ Everything matched so far, newest first within each CV: [Finance (1048)](#financ
 | — | [Quantitative Researcher](https://cmcmarkets.wd3.myworkdayjobs.com/cmc_markets_careers/job/London/Quantitative-Analyst_CMC5585) | CMC Markets | London | ✅ |
 | — | [Modeling & Quant Analytics - AI & Agentic Model Validation](https://careers.moodys.com/en/job/london/modeling-and-quant-analytics-ai-and-agentic-model-validation/49841/100813569712) | Moody's | London, England | ✅ |
 | 2026-11-03 | [Quantitative Researcher – Market Impact Modeling](https://mlp.eightfold.ai/careers/job/755959590097) | Millennium | London, United Kingdom | ✅ |
-| 2026-11-02 | [2027 Quantitative Analytics Associate Graduate Programme London](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Quantitative-Analytics-Associate-Graduate-Programme-London_JR-0000129352) | Barclays | Canary Wharf, 1 Churchill Place | ✅ |
 | 2026-10-28 | [Product & Market Planning Graduate Programme (Risk Intelligence)](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/London-United-Kingdom/Product---Market-Planning-Graduate-Programme--Risk-Intelligence-_R0124725) | LSEG | London, United Kingdom | ✅ |
 | 2026-10-26 | [Quantitative Trading & Research – Fixed Income – Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210778053) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-22 | [Quant Trader - Quantitative Positional Trading (QPT)](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8268873) | Maven Securities | London | ✅ |
@@ -2928,10 +2944,11 @@ Everything matched so far, newest first within each CV: [Finance (1048)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>148 roles taken off the list because the firm closed the posting</summary>
+<summary>149 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 01:18 | 2027 Quantitative Analytics Associate Graduate Programme London | Barclays |
 | Sun 27 Dec, 23:23 | Portfolio Financing and Optimization Trader | Citi |
 | Sun 27 Dec, 23:22 | Project Accountant | Leonardo |
 | Sun 27 Dec, 20:54 | Management Accountant | TipTopJob |

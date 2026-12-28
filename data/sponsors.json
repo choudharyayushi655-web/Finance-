@@ -592,6 +592,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Atkins Clarke": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AtkinsClarke": {
    "licensed": false,
    "register_name": null,
@@ -1891,6 +1896,11 @@
    "licensed": true,
    "register_name": "DE BEERS UK LIMITED",
    "match": "exact"
+  },
+  "Debbie Burbage Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Debenhams Group": {
    "licensed": false,

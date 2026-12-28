@@ -3076,5 +3076,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121 | Impression Recruitment | Financial Controller | Harrogate, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/portfolio-pricing-valuations-analyst-global-hedge-fund-at-mondrian-alpha-4495423264 | Mondrian Alpha | Portfolio Pricing & Valuations Analyst [Global Hedge Fund] | London Area, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799 | Morson Edge | Financial Controller | Winfrith Newburgh, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57713896 | Debbie Burbage Recruitment | Assistant Accountant | Milton Keynes, Buckinghamshire | posted: 2026-12-27 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57713222 | Atkins Clarke | Financial Controller | Greater Manchester, Lancashire | note: via Reed
 
 ## Processed

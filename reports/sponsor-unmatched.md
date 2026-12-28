@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1424 firms checked, 653 matched, 771 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1426 firms checked, 653 matched, 773 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (771)
+## Not found (773)
 
 - 93 MGMT
 - AAA Global
@@ -78,6 +78,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Aston Martin F1 Team
 - Astute Recruitment Ltd
 - Atari
+- Atkins Clarke
 - AtkinsClarke
 - Atkinson Moss
 - Atlassian Williams F1 Team
@@ -221,6 +222,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - DataAnnotation
 - Datalink Recruitment
 - Davies North America
+- Debbie Burbage Recruitment
 - Debenhams Group
 - Deckers Brands
 - Destination Sport
