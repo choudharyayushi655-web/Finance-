@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:11:22.558Z",
+ "generated_at": "2026-12-28T23:09:27.550Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 136,
+   "matching": 135,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -1586,11 +1586,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-trainline-4489106536": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/group-management-accountant/57544816": {
    "id": "finance",
@@ -6652,11 +6647,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/qualified-management-accountant-at-ethos-4500544053": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.s1jobs.com/job/finance-business-partner-127877511": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9151,11 +9141,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/stock-management-accountant-at-jobssistant-4504267508": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.reed.co.uk/jobs/finance-business-partner/57710617": {
    "id": "finance",
