@@ -3086,5 +3086,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-mj-recruitment-4504790466 | MJ Recruitment | Corporate Finance Specialist | Northamptonshire, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847 | Circle Square | Associate 1-3 M&A - leading tech boutique London | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284 | Vecta | Graduate Finance Broker Programme | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/debt-advisory-associate-senior-associate-abl-at-alvarez-marsal-4499254341 | Alvarez & Marsal | Debt Advisory - Associate & Senior Associate - ABL | Manchester, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-kate-john-associates-4506828651 | Kate John Associates | Assistant Accountant | Coventry, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-escape-recruitment-services-4503778226 | Escape Recruitment Services | Assistant Accountant | Dunfermline, Scotland, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009 | Secret Escapes | Junior Group Accountant- Finalist | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792 | Secret Escapes | Junior Group Accountant | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57714446 | LHH Recruitment Solutions | Financial Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-127947253 | Ferguson Transport & Shipping | Accountant | Highland, Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-1-year-contract-part-time-127947242 | Ferguson Transport & Shipping | Management Accountant 1 Year Contract Part Time | Highland, Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/reporting-accountant-127947237 | Ferguson Transport & Shipping | Reporting Accountant | Highland, Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-127947234 | Ferguson Transport & Shipping | Management Accountant | Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/trainee-finance-assistant-graduate-127947228 | Ferguson Transport & Shipping | Trainee Finance Assistant Graduate | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178 | S1Jobs | Graduate Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-127947175 | S1Jobs | Accountant | Scotland | note: via S1Jobs
 
 ## Processed

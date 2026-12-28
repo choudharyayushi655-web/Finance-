@@ -2287,6 +2287,11 @@
    "register_name": "Fera Science Ltd",
    "match": "exact"
   },
+  "Ferguson Transport & Shipping": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Fidelity International": {
    "licensed": true,
    "register_name": "FIL Investment Management Limited",
@@ -3501,6 +3506,11 @@
    "licensed": true,
    "register_name": "Kainos Software Ltd",
    "match": "prefix"
+  },
+  "Kate John Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Kearney": {
    "licensed": false,
@@ -5691,6 +5701,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Secret Escapes": {
+   "licensed": true,
+   "register_name": "Secret Escapes LTD",
+   "match": "exact"
   },
   "Selby Jennings": {
    "licensed": false,

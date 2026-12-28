@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1431 firms checked, 654 matched, 777 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1434 firms checked, 655 matched, 779 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (777)
+## Not found (779)
 
 - 93 MGMT
 - AAA Global
@@ -269,6 +269,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - FT Recruitment Group
 - Farnell Global
 - Farrer Barnes Limited
+- Ferguson Transport & Shipping
 - Fin Search
 - Fin Search Ltd
 - Financial Divisions
@@ -408,6 +409,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - KDR Talent Solutions
 - KFM
 - KOS International Talent Group
+- Kate John Associates
 - Kearney
 - Keeler Recruitment
 - Keepmoat
