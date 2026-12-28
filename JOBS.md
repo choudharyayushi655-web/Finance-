@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 01:20** (UK time) · **1820 open roles** at 850 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 03:31** (UK time) · **1819 open roles** at 850 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 01:17** · hourly scan · checked 204 boards · **2 new roles**
+**Mon 28 Dec, 03:27** · hourly scan · checked 204 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
+### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-27 | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57713896) | Debbie Burbage Recruitment | Milton Keynes, Buckinghamshire | ❔ |
-| — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
+| 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -63,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>03:27</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>01:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1051,37 +1061,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:46</sub>
-
-<details>
-<summary><b>02:15</b> · hourly scan · <b>7 new</b> → Finance 6 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 6
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-buro-happold-4504549255) | Buro Happold | Bath, England, United Kingdom | ✅ |
-| 2026-12-20 | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57699324) | Precept Recruit | Derby, Derbyshire | ❔ |
-| 2026-12-21 | [Wholesale Finance Business Partner](https://www.linkedin.com/jobs/view/wholesale-finance-business-partner-at-morrisons-4502849006) | Morrisons | Bradford, England, United Kingdom | ✅ |
-| — | [Management Accountant - Part-time](https://www.reed.co.uk/jobs/management-accountant-part-time/57696664) | Morgan McKinley | Bristol, Avon | ✅ |
-| 2026-12-20 | [Management Accountant - ERP experience](https://www.reed.co.uk/jobs/management-accountant-erp-experience/57700063) | No1 Legal and Professional | Manchester, Lancashire | ❔ |
-| — | [Management Accountant - 6m Contract](https://www.reed.co.uk/jobs/management-accountant-6m-contract/57697546) | Marks Sattin | London | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Fund Controller - £10bn Pan-European Credit Fund - £95,000-£100,000 up to 50 bonus](https://www.reed.co.uk/jobs/fund-controller-10bn-pan-european-credit-fund-95000-100000-up-to-50-bonus/57698552) | eFinancialCareers | London | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1050)](#finance-fpa-cv-1050) · [Credit (227)](#credit-cv-227) · [Equity (76)](#equity-cv-76) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (210)](#other-fits-no-cv-closely-may-still-be-worth-a-look-210)
+Everything matched so far, newest first within each CV: [Finance (1048)](#finance-fpa-cv-1048) · [Credit (227)](#credit-cv-227) · [Equity (76)](#equity-cv-76) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (25)](#consulting-cv-25) · [Real Estate (27)](#real-estate-cv-27) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (211)](#other-fits-no-cv-closely-may-still-be-worth-a-look-211)
 
-### Finance (FP&A) CV: 1050
+### Finance (FP&A) CV: 1048
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1585,7 +1569,6 @@ Everything matched so far, newest first within each CV: [Finance (1050)](#financ
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57640345) | Agility | Salford, Lancashire | ❔ |
 | — | [Commercial Finance Business Partner](https://www.reed.co.uk/jobs/commercial-finance-business-partner/57642283) | Accountable Recruitment | Manchester, Lancashire | ❔ |
 | 2026-12-02 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lhh-4495189733) | LHH | Stoke-On-Trent, England, United Kingdom | ✅ |
-| 2026-12-02 | [Financial Analyst (Rebates & Channel Finance)](https://www.linkedin.com/jobs/view/financial-analyst-rebates-channel-finance-at-zebra-technologies-4495402548) | Zebra Technologies | Bourne End, England, United Kingdom | ✅ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57641856) | We Do Group | Woking, Surrey | ✅ |
 | 2026-12-02 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-atari-4497670195) | Atari | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57640888) | Tate Milton Keynes | Northampton, Northamptonshire | ❔ |
@@ -1701,7 +1684,6 @@ Everything matched so far, newest first within each CV: [Finance (1050)](#financ
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57616072) | Wade Macdonald | London | ❔ |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-creative-artists-agency-4495565238) | Creative Artists Agency | London, England, United Kingdom | ✅ |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-control-risks-4495284787) | Control Risks | Cardiff, Wales, United Kingdom | ✅ |
-| 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-4423004563) | Universal Music Group | London, England, United Kingdom | ✅ |
 | 2026-11-26 | [Solution Architect, Financial Planning](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Solution-Architect--Financial-Planning_R-00287460-2) | NatWest Group | London | ✅ |
 | 2026-11-26 | [Commercial Data & FP&A Analyst](https://www.linkedin.com/jobs/view/commercial-data-fp-a-analyst-at-succeed-recruitment-solutions-4495502119) | Succeed Recruitment Solutions | Birmingham, England, United Kingdom | ❔ |
 | 2026-11-26 | [Finance Business Partner](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Finance-Business-Partner_184014-3) | Vanguard | London, United Kingdom | ✅ |
@@ -2726,10 +2708,11 @@ Everything matched so far, newest first within each CV: [Finance (1050)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 210
+### Other (fits no CV closely, may still be worth a look): 211
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127944863) | S1Jobs | Scotland | ❔ |
 | — | [PhD/Postdoc Quantitative Researcher](https://www.reed.co.uk/jobs/phd-postdoc-quantitative-researcher/57709964) | eFinancialCareers | London | ✅ |
 | 2026-12-26 | [Graduate Inward Investment Officer](https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002) | targetjobs UK | Huddersfield, England, United Kingdom | ❔ |
@@ -2948,6 +2931,8 @@ Everything matched so far, newest first within each CV: [Finance (1050)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 03:30 | Management Accountant | Universal Music Group |
+| Mon 28 Dec, 03:29 | Financial Analyst (Rebates & Channel Finance) | Zebra Technologies |
 | Mon 28 Dec, 01:18 | 2027 Quantitative Analytics Associate Graduate Programme London | Barclays |
 | Sun 27 Dec, 23:23 | Portfolio Financing and Optimization Trader | Citi |
 | Sun 27 Dec, 23:22 | Project Accountant | Leonardo |
@@ -3095,7 +3080,5 @@ Everything matched so far, newest first within each CV: [Finance (1050)](#financ
 | Mon 21 Dec, 09:50 | Assistant Management Accountant | Alexander Daniels Finance Recruitment |
 | Mon 21 Dec, 09:04 | Investment Analyst or Associate | M&G |
 | Mon 21 Dec, 09:04 | Operational Risk Analyst | Simmons & Simmons |
-| Mon 21 Dec, 02:49 | Equity Research Analyst, Equity Long / Short Hedge Fund , London | Greenwich Partners |
-| Mon 21 Dec, 02:17 | Quantitative Risk Analyst -– Power & Gas | Summit Energy Europe |
 
 </details>

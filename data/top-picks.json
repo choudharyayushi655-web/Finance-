@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:20:03.681Z",
+ "generated_at": "2026-12-28T03:31:52.614Z",
  "order": [
   "finance",
   "credit",
@@ -4127,11 +4127,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-4423004563": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.reed.co.uk/jobs/financial-analyst/57614532": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4988,11 +4983,6 @@
    "score": 37
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lhh-4495189733": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-rebates-channel-finance-at-zebra-technologies-4495402548": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
@@ -9346,6 +9336,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
