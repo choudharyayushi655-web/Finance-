@@ -3079,5 +3079,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57713896 | Debbie Burbage Recruitment | Assistant Accountant | Milton Keynes, Buckinghamshire | posted: 2026-12-27 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57713222 | Atkins Clarke | Financial Controller | Greater Manchester, Lancashire | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237 | targetjobs UK | Graduate Investment Platform Analyst | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581 | Fin Search | Junior Commercial Finance Analyst | Bradford, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273 | AgileGrid Solutions | Risk Analyst | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442 | Dymon Asia Capital | Market Risk Equity Volatility | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186 | Jobgether | Junior Financial Controller | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed

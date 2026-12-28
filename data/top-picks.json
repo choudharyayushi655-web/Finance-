@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:31:52.614Z",
+ "generated_at": "2026-12-28T08:29:57.493Z",
  "order": [
   "finance",
   "credit",
@@ -372,20 +372,10 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210798397": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
-  },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210797802": {
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
-  },
-  "https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/London/Risk-Analyst_R0020743": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/London/FP-A-Analyst_R0020634": {
    "id": "finance",
@@ -5542,11 +5532,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-nhs-ayrshire-arran-4497569448": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-global-liquidity-management-at-bank-of-america-4482783154": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6886,11 +6871,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-fin-search-4499979953": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dfs-group-4500965571": {
    "id": "finance",
@@ -9341,6 +9321,26 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

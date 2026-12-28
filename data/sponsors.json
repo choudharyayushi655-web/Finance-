@@ -232,6 +232,11 @@
    "register_name": "Aggreko UK Limited",
    "match": "exact"
   },
+  "AgileGrid Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Agility": {
    "licensed": false,
    "register_name": null,
@@ -1997,6 +2002,11 @@
    "register_name": "Dyer Baade & Company Limited",
    "match": "exact"
   },
+  "Dymon Asia Capital": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Dŵr Cymru Welsh Water": {
    "licensed": false,
    "register_name": null,
@@ -3396,6 +3406,11 @@
    "licensed": true,
    "register_name": "Jefferies International Limited",
    "match": "exact"
+  },
+  "Jobgether": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Joblet-AI": {
    "licensed": false,

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1426 firms checked, 653 matched, 773 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1429 firms checked, 653 matched, 776 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (773)
+## Not found (776)
 
 - 93 MGMT
 - AAA Global
@@ -35,6 +35,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Acuity Associates
 - Addington Ball Recruitment Ltd
 - Adyen
+- AgileGrid Solutions
 - Agility
 - Agratas – A Tata Enterprise
 - Aila Recruitment
@@ -235,6 +236,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Dojo
 - Doncaster Racecourse and Exhibition Centre
 - Dot Partners
+- Dymon Asia Capital
 - Dŵr Cymru Welsh Water
 - EA First
 - EFG Private Banking
@@ -393,6 +395,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - James D Bilsland Ltd
 - Janus Henderson Investors
 - JasperRose
+- Jobgether
 - Joblet-AI
 - Jobs via eFinancialCareers
 - Jobssistant
