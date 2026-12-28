@@ -3083,5 +3083,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273 | AgileGrid Solutions | Risk Analyst | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442 | Dymon Asia Capital | Market Risk Equity Volatility | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186 | Jobgether | Junior Financial Controller | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-mj-recruitment-4504790466 | MJ Recruitment | Corporate Finance Specialist | Northamptonshire, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847 | Circle Square | Associate 1-3 M&A - leading tech boutique London | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284 | Vecta | Graduate Finance Broker Programme | Northampton, Northamptonshire | note: via Reed
 
 ## Processed

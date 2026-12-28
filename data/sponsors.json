@@ -1532,6 +1532,11 @@
    "register_name": "Circle",
    "match": "exact"
   },
+  "Circle Square": {
+   "licensed": true,
+   "register_name": "Circle Square Agency Ltd",
+   "match": "prefix"
+  },
   "Citi": {
    "licensed": true,
    "register_name": "Citi Group",
@@ -3918,6 +3923,11 @@
    "match": "alias"
   },
   "MFS Investment Management": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "MJ Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
