@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:09:27.550Z",
+ "generated_at": "2026-12-29T03:06:55.085Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 135,
+   "matching": 128,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 56,
+   "matching": 53,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 47,
+   "matching": 44,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -154,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 16,
+   "matching": 15,
    "picks": [
     {
      "title": "Interim Corporate Strategy Associate (12 month FTC)",
@@ -5936,11 +5936,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-acca-careers-4499867091": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-listers-group-4497453018": {
    "id": "finance",
