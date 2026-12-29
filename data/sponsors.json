@@ -802,6 +802,11 @@
    "register_name": "BP plc",
    "match": "alias"
   },
+  "BPA - British Pipeline Agency Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BRD Search Limited": {
    "licensed": false,
    "register_name": null,
@@ -2267,6 +2272,11 @@
    "register_name": "Fairbanks Environmental Limited",
    "match": "exact"
   },
+  "Fame Recruitment Consultants Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Farnell Global": {
    "licensed": false,
    "register_name": null,
@@ -2393,6 +2403,11 @@
    "match": "none"
   },
   "Foodbuy Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Fora": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3178,6 +3193,11 @@
    "match": "exact"
   },
   "IVC Evidensia": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Iconic Resourcing": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5797,6 +5817,11 @@
    "register_name": "Xbridge Limited T/A Simply Business",
    "match": "alias"
   },
+  "SitusAMC Europe": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sixth Street": {
    "licensed": true,
    "register_name": "Sixth Street Europe LLP",
@@ -7111,6 +7136,11 @@
    "licensed": true,
    "register_name": "eFinancialCareers Ltd",
    "match": "exact"
+  },
+  "easyJet": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "greenwellgleeson Ltd": {
    "licensed": false,

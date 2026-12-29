@@ -3111,5 +3111,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207 | Sheffield Teaching Hospitals NHS Foundation Trust | Assistant Research and Innovation Accountant | Sheffield, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475 | Vitae Financial Recruitment Limited | Commercial Finance Analyst | Luton, Bedfordshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57715589 | Recruiit | Finance Business Partner | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/fp-a-talent-community-at-easyjet-4490901421 | easyJet | FP&A Talent Community | Luton, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921 | BPA - British Pipeline Agency Limited | Financial Analyst - 18month FTC | Hemel Hempstead, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-loan-asset-management-commercial-real-estate-at-situsamc-europe-4473630843 | SitusAMC Europe | Associate- Loan Asset Management Commercial Real Estate | London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612 | Fora | Management Partnership Accountant | London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-iconic-resourcing-4503058584 | Iconic Resourcing | Assistant Management Accountant | North Lanarkshire, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57715794 | Fame Recruitment Consultants Ltd | Assistant Accountant | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127948414 | Right People Recruitment Solutions | Assistant Accountant | Aberdeen Area, Scotland | posted: 2026-12-28 | note: via S1Jobs
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:07:51.789Z",
+ "generated_at": "2026-12-29T19:01:30.825Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 46,
+   "matching": 45,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -1282,11 +1282,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-emea-m-a-diversified-industries-associate-london-at-jpmorganchase-4472245363": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 19
-  },
   "https://www.reed.co.uk/jobs/fp-a-analyst/57542536": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2011,11 +2006,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Belfast--United-Kingdom/Operations-Intermediate-Analyst---Cash-Management-Treasury-Operations_26988317": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-tech-services-at-baird-4445401702": {
    "id": "investment",
@@ -4303,11 +4293,6 @@
    "score": 9
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-finance-analyst-at-pilgrim-s-europe-4486970615": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-the-one-group-ltd-4494200587": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
@@ -7522,11 +7507,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 17
   },
-  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Investment-Banking-Associate---Financial-Sponsors--Financial---Strategic-Investors-Group-_261014960": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
-  },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57692894": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9426,6 +9406,41 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-talent-community-at-easyjet-4490901421": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/associate-loan-asset-management-commercial-real-estate-at-situsamc-europe-4473630843": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-iconic-resourcing-4503058584": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/assistant-accountant/57715794": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.s1jobs.com/job/assistant-accountant-127948414": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

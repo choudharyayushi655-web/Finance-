@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1436 firms checked, 657 matched, 779 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1442 firms checked, 657 matched, 785 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (779)
+## Not found (785)
 
 - 93 MGMT
 - AAA Global
@@ -100,6 +100,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BNP Paribas Personal Finance
 - BOC UK & Ireland
 - BOLDSCIENCE
+- BPA - British Pipeline Agency Limited
 - BRD Search Limited
 - BTG Recruitment
 - Baker Charles
@@ -267,6 +268,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - F5
 - FD Recruit
 - FT Recruitment Group
+- Fame Recruitment Consultants Ltd
 - Farnell Global
 - Farrer Barnes Limited
 - Ferguson Transport & Shipping
@@ -283,6 +285,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Flora Partners
 - Flynn and Chase
 - Foodbuy Group
+- Fora
 - Fordham Talent Partnership
 - Forge Talent
 - Found-U
@@ -371,6 +374,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - IN2 Consult
 - ISS Facility Services UK
 - IVC Evidensia
+- Iconic Resourcing
 - Impact Food Group
 - Impression Recruitment
 - In2 Consult
@@ -641,6 +645,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sheridan Maine
 - Sheridan Maine - Accounting, Audit & Tax Recruitment
 - Signet Resources
+- SitusAMC Europe
 - Societe Generale Corporate and Investment Banking - SGCIB
 - South West Water
 - Sowena Group
@@ -775,6 +780,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Zygo People
 - abrdn
 - deverellsmith
+- easyJet
 - greenwellgleeson Ltd
 - hireful.
 - iMultiply
