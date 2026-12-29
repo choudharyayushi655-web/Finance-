@@ -3106,5 +3106,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964 | International Beverage | Financial Analyst | Airdrie, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-ocado-group-4490699254 | Ocado Group | Finance Business Partner | Hatfield, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/accountant/57715379 | TN Recruits | Accountant | Sittingbourne, Kent | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-fin-search-4505088244 | Fin Search | Junior FP&A Analyst | Bradford, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-capital-markets-operations-analyst-at-funding-circle-uk-4507031645 | Funding Circle UK | Junior Capital Markets Operations Analyst | London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207 | Sheffield Teaching Hospitals NHS Foundation Trust | Assistant Research and Innovation Accountant | Sheffield, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475 | Vitae Financial Recruitment Limited | Commercial Finance Analyst | Luton, Bedfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57715589 | Recruiit | Finance Business Partner | Coventry, West Midlands (County) | note: via Reed
 
 ## Processed

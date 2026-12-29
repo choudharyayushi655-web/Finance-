@@ -5757,6 +5757,11 @@
    "register_name": "SHAWBROOK BANK LIMITED",
    "match": "alias"
   },
+  "Sheffield Teaching Hospitals NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "match": "exact"
+  },
   "Shell": {
    "licensed": true,
    "register_name": "Shell and Beyond Projects Ltd",
