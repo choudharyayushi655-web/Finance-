@@ -3100,4 +3100,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178 | S1Jobs | Graduate Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/accountant-127947175 | S1Jobs | Accountant | Scotland | note: via S1Jobs
 
+- [ ] https://jobs.ashbyhq.com/fundingcircle/eed8a398-c8c4-4102-859c-8aefebb22122 | Funding Circle | Junior Capital Markets Operations Analyst | London · United Kingdom | posted: 2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-virtus-data-centres-4505871291 | VIRTUS Data Centres | Investment Associate | London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-coo-at-janus-henderson-investors-4496869662 | Janus Henderson Investors | Finance Business Partner (COO) | London Area, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964 | International Beverage | Financial Analyst | Airdrie, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-ocado-group-4490699254 | Ocado Group | Finance Business Partner | Hatfield, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/accountant/57715379 | TN Recruits | Accountant | Sittingbourne, Kent | note: via Reed
+
 ## Processed

@@ -3287,6 +3287,11 @@
    "register_name": null,
    "match": "alias not on current register (interactive investor services ltd)"
   },
+  "International Beverage": {
+   "licensed": true,
+   "register_name": "Beverage Services Limited",
+   "match": "exact"
+  },
   "Interpath Advisory": {
    "licensed": true,
    "register_name": "Interpath Limited",
