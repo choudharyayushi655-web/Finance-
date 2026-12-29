@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 19:01** (UK time) · **1839 open roles** at 863 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 21:43** (UK time) · **1839 open roles** at 864 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 18:57** · hourly scan · checked 204 boards · **7 new roles**
+**Tue 29 Dec, 21:40** · hourly scan · checked 204 boards · **2 new roles**
 
-### Finance (FP&A) CV: 6
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-29 | [Financial Analyst - 18month FTC](https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921) | BPA - British Pipeline Agency Limited | Hemel Hempstead, England, United Kingdom | ❔ |
-| 2026-12-29 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-iconic-resourcing-4503058584) | Iconic Resourcing | North Lanarkshire, Scotland, United Kingdom | ❔ |
-| 2026-12-29 | [FP&A Talent Community](https://www.linkedin.com/jobs/view/fp-a-talent-community-at-easyjet-4490901421) | easyJet | Luton, England, United Kingdom | ❔ |
-| 2026-12-28 | [Assistant Accountant](https://www.s1jobs.com/job/assistant-accountant-127948414) | Right People Recruitment Solutions | Aberdeen Area, Scotland | ❔ |
-| 2026-12-29 | [Management Partnership Accountant](https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612) | Fora | London, England, United Kingdom | ❔ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57715794) | Fame Recruitment Consultants Ltd | London | ❔ |
-
-### Real Estate CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-29 | [Associate- Loan Asset Management Commercial Real Estate](https://www.linkedin.com/jobs/view/associate-loan-asset-management-commercial-real-estate-at-situsamc-europe-4473630843) | SitusAMC Europe | London, England, United Kingdom | ❔ |
+| 2026-12-29 | [Finance Analyst - Service Charges](https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481) | SNG | Basingstoke, England, United Kingdom | ❔ |
+| 2026-12-29 | [Financial Planning Assistant , Client Support Role , Wealth Management , Graduate](https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965) | JJ SEARCH LIMITED | Worcester, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -73,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>21:40</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Finance Analyst - Service Charges](https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481) | SNG | Basingstoke, England, United Kingdom | ❔ |
+| 2026-12-29 | [Financial Planning Assistant , Client Support Role , Wealth Management , Graduate](https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965) | JJ SEARCH LIMITED | Worcester, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>18:57</b> · hourly scan · <b>7 new</b> → Finance 6 · Real Estate 1</summary>
@@ -920,9 +922,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1061)](#finance-fpa-cv-1061) · [Credit (228)](#credit-cv-228) · [Equity (76)](#equity-cv-76) · [Investment (164)](#investment-ib--pe-cv-164) · [Consulting (25)](#consulting-cv-25) · [Real Estate (28)](#real-estate-cv-28) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (214)](#other-fits-no-cv-closely-may-still-be-worth-a-look-214)
+Everything matched so far, newest first within each CV: [Finance (1062)](#finance-fpa-cv-1062) · [Credit (227)](#credit-cv-227) · [Equity (76)](#equity-cv-76) · [Investment (164)](#investment-ib--pe-cv-164) · [Consulting (25)](#consulting-cv-25) · [Real Estate (28)](#real-estate-cv-28) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (214)](#other-fits-no-cv-closely-may-still-be-worth-a-look-214)
 
-### Finance (FP&A) CV: 1061
+### Finance (FP&A) CV: 1062
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -931,6 +933,8 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | 2026-12-29 | [Junior FP&A Analyst](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-fin-search-4505088244) | Fin Search | Bradford, England, United Kingdom | ❔ |
 | 2026-12-29 | [Financial Analyst - 18month FTC](https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921) | BPA - British Pipeline Agency Limited | Hemel Hempstead, England, United Kingdom | ❔ |
 | 2026-12-29 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-iconic-resourcing-4503058584) | Iconic Resourcing | North Lanarkshire, Scotland, United Kingdom | ❔ |
+| 2026-12-29 | [Finance Analyst - Service Charges](https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481) | SNG | Basingstoke, England, United Kingdom | ❔ |
+| 2026-12-29 | [Financial Planning Assistant , Client Support Role , Wealth Management , Graduate](https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965) | JJ SEARCH LIMITED | Worcester, England, United Kingdom | ❔ |
 | 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-ocado-group-4490699254) | Ocado Group | Hatfield, England, United Kingdom | ✅ |
 | 2026-12-29 | [Finance Business Partner (COO)](https://www.linkedin.com/jobs/view/finance-business-partner-coo-at-janus-henderson-investors-4496869662) | Janus Henderson Investors | London Area, United Kingdom | ❔ |
 | 2026-12-29 | [Assistant Research and Innovation Accountant](https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207) | Sheffield Teaching Hospitals NHS Foundation Trust | Sheffield, England, United Kingdom | ✅ |
@@ -1519,7 +1523,6 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | 2026-11-30 | [Finance Systems Accountant](https://scotjobsnet.co.uk/job/finance-systems-accountant/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 | 2026-11-30 | [Interim Group Financial Controller](https://www.s1jobs.com/job/interim-group-financial-controller-127819373) | Rutherford Cross | Glasgow Area, Scotland | ❔ |
 | 2026-11-29 | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57622274) | Cedar | London | ✅ |
-| 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4496066555) | Goodman Masson | London, England, United Kingdom | ✅ |
 | 2026-11-29 | [Logistics Management Accountant](https://scotjobsnet.co.uk/job/logistics-management-accountant/) | via ScotJobsNet | West Lothian, Scotland | ❔ |
 | 2026-11-29 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57621671) | Hays Specialist Recruitment Limited | Crawley, West Sussex | ❔ |
 | — | [Finance Accountant](https://www.reed.co.uk/jobs/finance-accountant/57615296) | Consula Group LTD | Greater Manchester, Lancashire | ❔ |
@@ -1988,7 +1991,7 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | 2026-10-22 | [Management Accountant - 12 month FTC](https://jobs.lever.co/octoenergy/edae3d41-b2d3-42b0-93e2-eb582e9aeeb2) | Octopus Energy | London (GB) | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 228
+### Credit CV: 227
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2216,7 +2219,6 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 | — | [UK Corporate Banking Graduate Programme 2027 Leeds](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Leeds-Park-Row/UK-Corporate-Banking-Graduate-Programme-2027-Leeds_JR-0000125015) | Barclays | Leeds, Park Row | ✅ |
 | 2026-11-03 | [Risk Analyst](https://job-boards.greenhouse.io/liberis/jobs/8349067) | Liberis | London | ✅ |
 | 2026-11-02 | [Credit Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Credit-Analyst_JR016652) | Rothschild & Co | London | ✅ |
-| 2026-11-02 | [Associate, Private Credit Portfolio Analytics & Reporting, PFS - Edinburgh](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Associate--Private-Credit-Portfolio-Analytics---Reporting--PFS---Edinburgh_R265410) | BlackRock | Edinburgh, Scotland | ✅ |
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 | 2026-10-27 | [Credit Risk Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Risk-Analyst_JR_10039785) | Ayvens | Bristol CEC | ✅ |
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
@@ -2804,10 +2806,12 @@ Everything matched so far, newest first within each CV: [Finance (1061)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>139 roles taken off the list because the firm closed the posting</summary>
+<summary>141 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 21:41 | Associate, Private Credit Portfolio Analytics & Reporting, PFS - Edinburgh | BlackRock |
+| Tue 29 Dec, 21:40 | Finance Business Partner | Goodman Masson |
 | Tue 29 Dec, 19:01 | Financial Analyst | The ONE Group Ltd |
 | Tue 29 Dec, 18:58 | Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group) | Citi |
 | Tue 29 Dec, 18:58 | Operations Intermediate Analyst - Cash Management Treasury Operations | Citi |

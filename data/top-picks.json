@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:01:30.825Z",
+ "generated_at": "2026-12-29T21:43:18.188Z",
  "order": [
   "finance",
   "credit",
@@ -266,11 +266,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 13
-  },
-  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Associate--Private-Credit-Portfolio-Analytics---Reporting--PFS---Edinburgh_R265410": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://mfs.wd1.myworkdayjobs.com/mfs-careers/job/London/EMEA-Rates-Trader_MFS-231851": {
    "id": "other",
@@ -4476,11 +4471,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4496066555": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://scotjobsnet.co.uk/job/r2r-accountant/": {
    "id": "finance",
@@ -9441,6 +9431,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

@@ -3118,5 +3118,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-iconic-resourcing-4503058584 | Iconic Resourcing | Assistant Management Accountant | North Lanarkshire, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57715794 | Fame Recruitment Consultants Ltd | Assistant Accountant | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/assistant-accountant-127948414 | Right People Recruitment Solutions | Assistant Accountant | Aberdeen Area, Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481 | SNG (Sovereign Network Group) | Finance Analyst - Service Charges | Basingstoke, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965 | JJ SEARCH LIMITED | Financial Planning Assistant , Client Support Role , Wealth Management , Graduate | Worcester, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed
