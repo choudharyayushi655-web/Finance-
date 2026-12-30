@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 02:24** (UK time) · **1839 open roles** at 865 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 08:05** (UK time) · **1838 open roles** at 863 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 02:20** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 30 Dec, 08:01** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 30 Dec, 00:48** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Business Finance Analyst](https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/) | Janus Henderson | London | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (120 matching)
+**Finance (FP&A) CV** (121 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-multiverse-4499185519) · Multiverse · London Area, United Kingdom · posted 2026-12-11 · ✅
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>08:01</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Business Finance Analyst](https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/) | Janus Henderson | London | ✅ |
+
+</details>
 
 <sub>Nothing new at: 02:20</sub>
 
@@ -888,34 +903,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:01</sub>
-
-<details>
-<summary><b>02:31</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-all-about-food-ltd-4504427679) | All About Food Ltd | Manchester, England, United Kingdom | ❔ |
-| 2026-12-22 | [Capital Accountant](https://www.reed.co.uk/jobs/capital-accountant/57702194) | Nigel Wright Group | Newcastle Upon Tyne, Tyne and Wear | ✅ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [Post-Trade Services & Risk Associate](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Belfast---Millennium-House/Post-Trade-Services---Risk-Associate_35148) | CME Group | Belfast - Millennium House | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1062)](#finance-fpa-cv-1062) · [Credit (227)](#credit-cv-227) · [Equity (76)](#equity-cv-76) · [Investment (164)](#investment-ib--pe-cv-164) · [Consulting (25)](#consulting-cv-25) · [Real Estate (28)](#real-estate-cv-28) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (214)](#other-fits-no-cv-closely-may-still-be-worth-a-look-214)
+Everything matched so far, newest first within each CV: [Finance (1062)](#finance-fpa-cv-1062) · [Credit (226)](#credit-cv-226) · [Equity (76)](#equity-cv-76) · [Investment (164)](#investment-ib--pe-cv-164) · [Consulting (25)](#consulting-cv-25) · [Real Estate (28)](#real-estate-cv-28) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (214)](#other-fits-no-cv-closely-may-still-be-worth-a-look-214)
 
 ### Finance (FP&A) CV: 1062
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Business Finance Analyst](https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/) | Janus Henderson | London | ✅ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475) | Vitae Financial Recruitment Limited | Luton, Bedfordshire | ❔ |
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964) | International Beverage | Airdrie, Scotland, United Kingdom | ✅ |
 | 2026-12-29 | [Junior FP&A Analyst](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-fin-search-4505088244) | Fin Search | Bradford, England, United Kingdom | ❔ |
@@ -1347,7 +1343,6 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57658768) | Robertson Bell | London | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57656812) | Michael Page Finance | South Croydon, Surrey | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57657900) | MTrec Recruitment | Sunderland, Tyne and Wear | ❔ |
-| 2026-12-07 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-parkside-recruitment-4499224836) | Parkside Recruitment | Uxbridge, England, United Kingdom | ❔ |
 | — | [Commercial Analyst - Finance](https://www.reed.co.uk/jobs/commercial-analyst-finance/57658197) | Atkinson Moss | Norwich, Norfolk | ❔ |
 | — | [Portfolio Pricing Analyst](https://www.reed.co.uk/jobs/portfolio-pricing-analyst/57657308) | Vermelo RPO | North East England | ❔ |
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
@@ -1979,7 +1974,7 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | 2026-10-22 | [Management Accountant - 12 month FTC](https://jobs.lever.co/octoenergy/edae3d41-b2d3-42b0-93e2-eb582e9aeeb2) | Octopus Energy | London (GB) | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 227
+### Credit CV: 226
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2136,7 +2131,6 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | 2026-11-21 | [Fund Controller - Private Credit Hybrid Working](https://www.reed.co.uk/jobs/fund-controller-private-credit-hybrid-working/57598600) | eFinancialCareers | London | ✅ |
 | 2026-11-21 | [Forward Deployed Investment Professional, Private Credit](https://www.linkedin.com/jobs/view/forward-deployed-investment-professional-private-credit-at-harvey-4485170415) | Harvey | London Area, United Kingdom | ✅ |
 | 2026-11-20 | [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-efg-private-banking-4492747249) | EFG Private Banking | London, England, United Kingdom | ❔ |
-| 2026-11-20 | [Fraud Risk Analyst](https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-zeller-4477423051) | Zeller | London Area, United Kingdom | ✅ |
 | 2026-11-20 | [Risk Analyst, Private Markets](https://scotjobsnet.co.uk/job/risk-analyst-private-markets/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 | 2026-11-19 | [Risk Analyst, Operations](https://scotjobsnet.co.uk/job/risk-analyst-operations/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 | 2026-11-19 | [Change BA - Market Risk / CCR FRTB, Python - CRISIL](https://www.reed.co.uk/jobs/change-ba-market-risk-ccr-frtb-python-crisil/57590182) | eFinancialCareers | London | ✅ |
@@ -2794,10 +2788,12 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>135 roles taken off the list because the firm closed the posting</summary>
+<summary>129 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 08:03 | Fraud Risk Analyst | Zeller |
+| Wed 30 Dec, 08:03 | Assistant Accountant | Parkside Recruitment |
 | Wed 30 Dec, 02:24 | Junior Commercial Finance Analyst | Fin Search |
 | Tue 29 Dec, 21:41 | Associate, Private Credit Portfolio Analytics & Reporting, PFS - Edinburgh | BlackRock |
 | Tue 29 Dec, 21:40 | Finance Business Partner | Goodman Masson |
@@ -2925,13 +2921,5 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | Wed 23 Dec, 17:28 | Customer Master Data and Credit Risk Analyst | Safran |
 | Wed 23 Dec, 11:04 | Entry Level Commercial Finance Analyst | Medpace |
 | Wed 23 Dec, 10:18 | Private Equity Associate (Mid-Market) | Pearse Partners |
-| Wed 23 Dec, 03:03 | Technology Risk Analyst | Vanguard |
-| Wed 23 Dec, 02:33 | Management Accountant / Junior Financial Controller | Cooper Parry Finance Recruitment |
-| Wed 23 Dec, 02:32 | Credit Data Commercial Specialist New Cardiff, London or Remote (UK) | Monzo9 |
-| Wed 23 Dec, 02:31 | Financial Analyst | Vanilla Recruitment |
-| Wed 23 Dec, 02:31 | Wealth Trainee- Portfolio Management | Rathbones |
-| Wed 23 Dec, 02:31 | Management Accountant | Via |
-| Wed 23 Dec, 02:31 | Pension Fund Accountant (4368) | Wade Macdonald |
-| Wed 23 Dec, 02:31 | M&A Associate | Sixth Street |
 
 </details>

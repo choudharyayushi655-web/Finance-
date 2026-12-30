@@ -3122,4 +3122,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965 | JJ SEARCH LIMITED | Financial Planning Assistant , Client Support Role , Wealth Management , Graduate | Worcester, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-stark-4506244851 | Stark | Management Accountant | Nottingham, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
+- [ ] https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/ | Janus Henderson | Business Finance Analyst | London
+
 ## Processed
