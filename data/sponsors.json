@@ -5967,6 +5967,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Stark": {
+   "licensed": true,
+   "register_name": "Stark Software International Ltd.",
+   "match": "prefix"
+  },
   "Starling Bank": {
    "licensed": true,
    "register_name": "Starling Bank Limited",

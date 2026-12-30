@@ -3120,5 +3120,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/assistant-accountant-127948414 | Right People Recruitment Solutions | Assistant Accountant | Aberdeen Area, Scotland | posted: 2026-12-28 | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481 | SNG (Sovereign Network Group) | Finance Analyst - Service Charges | Basingstoke, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965 | JJ SEARCH LIMITED | Financial Planning Assistant , Client Support Role , Wealth Management , Graduate | Worcester, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-stark-4506244851 | Stark | Management Accountant | Nottingham, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed
