@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:44:58.801Z",
+ "generated_at": "2026-12-30T18:15:04.742Z",
  "order": [
   "finance",
   "credit",
@@ -4500,35 +4500,15 @@
    "cv": "Investment (IB / PE) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/revenue-pricing-analyst-at-investigo-4496327771": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-camino-search-4494513954": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-monzo-4495924728": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/quantitative-risk-analyst-graduate-at-swiss-re-4495903436": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/private-equity-secondaries-2-3-years-at-pearse-partners-4495926675": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/wmam-fig-m-a-associate-at-alvarez-marsal-4494512877": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/group-management-accountant-at-fleximize-4494510898": {
    "id": "finance",
@@ -9479,6 +9459,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-sofina-foods-europe-4506553600": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
