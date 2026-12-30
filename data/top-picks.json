@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:52:03.003Z",
+ "generated_at": "2026-12-30T02:24:08.474Z",
  "order": [
   "finance",
   "credit",
@@ -9245,11 +9245,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 28
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273": {
    "id": "credit",
