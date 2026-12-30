@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:05:22.543Z",
+ "generated_at": "2026-12-30T10:03:10.854Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 46,
+   "matching": 45,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -154,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 12,
+   "matching": 13,
    "picks": [
     {
      "title": "Credit Risk Strategy Analyst",
@@ -185,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 11,
+   "matching": 10,
    "picks": [
     {
      "title": "Portfolio Analyst Real Estate - PSD",
@@ -375,11 +375,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate--Primary-Capital-Advisory_R3421-1": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate---Corporate-Finance--Business-Services-M-A-_R3635": {
    "id": "investment",
@@ -4366,11 +4361,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-b-braun-group-4495839655": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-balfour-beatty-plc-4494203887": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7011,11 +7001,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-the-green-recruitment-company-4501480167": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9435,6 +9420,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-mediq-uk-4500017103": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

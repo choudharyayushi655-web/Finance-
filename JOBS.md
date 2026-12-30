@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 08:05** (UK time) · **1838 open roles** at 863 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 10:03** (UK time) · **1837 open roles** at 862 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 08:01** · hourly scan · checked 204 boards · **1 new role**
+**Wed 30 Dec, 09:59** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Business Finance Analyst](https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/) | Janus Henderson | London | ✅ |
+| 2026-12-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mediq-uk-4500017103) | Mediq UK | Castle Donington, England, United Kingdom | ❔ |
+
+### Consulting CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Consultant junior en modélisation quantitative H/F](https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/) | EY |  | ✅ |
 
 ## Top picks for each CV
 
@@ -27,7 +33,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-multiverse-4499185519) · Multiverse · London Area, United Kingdom · posted 2026-12-11 · ✅
 
-**Credit CV** (46 matching)
+**Credit CV** (45 matching)
 
 1. [Wholesale Credit Risk – EMEA Emerging Markets - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Credit Risk Analyst - Business Banking](https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328) · HSBC · Leeds, England, United Kingdom · posted 2026-12-22 · ✅
@@ -42,12 +48,12 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Analyst, Leveraged Finance Capital Markets](https://www.linkedin.com/jobs/view/analyst-leveraged-finance-capital-markets-at-wells-fargo-4501778628) · Wells Fargo · City Of London, England, United Kingdom · posted 2026-12-13 · ✅
 2. [Associate 1-3 M&A - leading tech boutique London](https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847) · Circle Square · London Area, United Kingdom · posted 2026-12-28 · ✅
 
-**Consulting CV** (12 matching)
+**Consulting CV** (13 matching)
 
 1. [Credit Risk Strategy Analyst](https://www.linkedin.com/jobs/view/credit-risk-strategy-analyst-at-barclays-4499182424) · Barclays · London, England, United Kingdom · posted 2026-12-11 · ✅
 2. [Interim Corporate Strategy Associate (12 month FTC)](https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031) · Jupiter Asset Management · London Area, United Kingdom · posted 2026-12-26 · ✅
 
-**Real Estate CV** (11 matching)
+**Real Estate CV** (10 matching)
 
 1. [Portfolio Analyst Real Estate - PSD](https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070) · eFinancialCareers · London · posted 2026-12-17 · ✅
 2. [Business Risk Partner - Private Markets, Real Estate](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Business-Risk-Partner----Private-Markets--Real-Estate_R20998) · M&G · London · posted 2026-12-22 · ✅
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>09:59</b> · hourly scan · <b>2 new</b> → Finance 1 · Consulting 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mediq-uk-4500017103) | Mediq UK | Castle Donington, England, United Kingdom | ❔ |
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Consultant junior en modélisation quantitative H/F](https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/) | EY |  | ✅ |
+
+</details>
 
 <details>
 <summary><b>08:01</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -905,13 +928,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1062)](#finance-fpa-cv-1062) · [Credit (226)](#credit-cv-226) · [Equity (76)](#equity-cv-76) · [Investment (164)](#investment-ib--pe-cv-164) · [Consulting (25)](#consulting-cv-25) · [Real Estate (28)](#real-estate-cv-28) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (214)](#other-fits-no-cv-closely-may-still-be-worth-a-look-214)
+Everything matched so far, newest first within each CV: [Finance (1062)](#finance-fpa-cv-1062) · [Credit (225)](#credit-cv-225) · [Equity (76)](#equity-cv-76) · [Investment (163)](#investment-ib--pe-cv-163) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (214)](#other-fits-no-cv-closely-may-still-be-worth-a-look-214)
 
 ### Finance (FP&A) CV: 1062
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Business Finance Analyst](https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/) | Janus Henderson | London | ✅ |
+| 2026-12-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mediq-uk-4500017103) | Mediq UK | Castle Donington, England, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475) | Vitae Financial Recruitment Limited | Luton, Bedfordshire | ❔ |
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964) | International Beverage | Airdrie, Scotland, United Kingdom | ✅ |
 | 2026-12-29 | [Junior FP&A Analyst](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-fin-search-4505088244) | Fin Search | Bradford, England, United Kingdom | ❔ |
@@ -1522,7 +1546,6 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | 2026-11-27 | [Finance Analyst, Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-finance-analyst-at-pilgrim-s-europe-4486970615) | Pilgrim's Europe | Enniskillen, Northern Ireland, United Kingdom | ✅ |
 | — | [Finance Analyst - Development](https://www.reed.co.uk/jobs/finance-analyst-development/57621209) | SNG | Basingstoke, Hampshire | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57620400) | Connells Survey and Valuation | Milton Keynes, Buckinghamshire | ❔ |
-| 2026-11-27 | [Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-b-braun-group-4495839655) | B. Braun Group | Sheffield, England, United Kingdom | ✅ |
 | 2026-11-27 | [Business & Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-tvf-media-4495818008) | TVF Media | London Area, United Kingdom | ❔ |
 | 2026-11-27 | [Financial Analyst](https://scotjobsnet.co.uk/job/financial-analyst/) | via ScotJobsNet | Rutland, Scotland | ❔ |
 | — | [Financial Reporting Analyst](https://www.reed.co.uk/jobs/financial-reporting-analyst/57620006) | SGN | Horley, Surrey | ✅ |
@@ -1974,7 +1997,7 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | 2026-10-22 | [Management Accountant - 12 month FTC](https://jobs.lever.co/octoenergy/edae3d41-b2d3-42b0-93e2-eb582e9aeeb2) | Octopus Energy | London (GB) | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 226
+### Credit CV: 225
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2035,7 +2058,6 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | 2026-12-16 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-kbr-inc-4503006214) | KBR, Inc. | Leatherhead, England, United Kingdom | ❔ |
 | 2026-12-16 | [Credit Decisioning Analyst](https://www.linkedin.com/jobs/view/credit-decisioning-analyst-at-aldermore-bank-4501164680) | Aldermore Bank | Manchester, England, United Kingdom | ❔ |
 | 2026-12-16 | [Middle Office Specialist - Private Credit](https://www.linkedin.com/jobs/view/middle-office-specialist-private-credit-at-attribution-search-4503064072) | Attribution Search | London Area, United Kingdom | ❔ |
-| 2026-12-15 | [2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme](https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669) | Schroders | London, United Kingdom | ✅ |
 | 2026-12-15 | [Deckers Brands Credit Analyst 12 Month FTC (Maternity)](https://www.linkedin.com/jobs/view/deckers-brands-credit-analyst-12-month-ftc-maternity-at-bof-careers-4501409960) | BoF Careers | London, England, United Kingdom | ❔ |
 | 2026-12-15 | [Credit Research Analyst, Investment Grade](https://www.linkedin.com/jobs/view/credit-research-analyst-investment-grade-at-mason-blake-4501493763) | Mason Blake | London Area, United Kingdom | ❔ |
 | 2026-12-15 | [Structured Credit Associate](https://www.linkedin.com/jobs/view/structured-credit-associate-at-just-group-plc-4502676752) | Just Group plc | Greater London, England, United Kingdom | ✅ |
@@ -2286,7 +2308,7 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 164
+### Investment (IB / PE) CV: 163
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2449,16 +2471,16 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 | 2026-11-04 | [Investment Banking - UK Natural Resources - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210806807) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-04 | [Investment Banking – Benelux Financial Institutions Group (FIG) / FinTech – Associate – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210771123) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-04 | [Global Capital Markets – Analyst/Associate, Corporate Derivatives Group (London)](https://morganstanley.eightfold.ai/careers?pid=549800996444&domain=morganstanley.com) | Morgan Stanley | London, United Kingdom | ✅ |
-| 2026-11-03 | [Associate, Primary Capital Advisory](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate--Primary-Capital-Advisory_R3421-1) | Houlihan Lokey | London, UK | ✅ |
 | 2026-10-23 | [Investment Banking – Central & Eastern Europe Coverage – Analyst – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210775931) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-22 | [Investment Banking - EMEA Strategic Investors Group (SIG) – Associate – Family Investment Firms Coverage – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210790735) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-21 | [Associate - Corporate Finance (Business Services M&A)](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate---Corporate-Finance--Business-Services-M-A-_R3635) | Houlihan Lokey | London, UK | ✅ |
 | 2026-10-20 | [Investment Banking – France & Benelux Corp DCM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210801986) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Consulting CV: 25
+### Consulting CV: 26
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Consultant junior en modélisation quantitative H/F](https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/) | EY |  | ✅ |
 | 2026-12-26 | [Interim Corporate Strategy Associate (12 month FTC)](https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
 | 2026-12-26 | [Strategy Consultant (m/f/d)](https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417) | Altman Solon | London, England, United Kingdom | ✅ |
 | 2026-12-25 | [Risk Consulting Graduate Programme - Northern Ireland - September 2027 intake](https://www.linkedin.com/jobs/view/risk-consulting-graduate-programme%E2%80%AF-northern-ireland-september-2027-intake-at-ey-4474319125) | EY | Londonderry, Northern Ireland, United Kingdom | ✅ |
@@ -2788,10 +2810,13 @@ Everything matched so far, newest first within each CV: [Finance (1062)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>129 roles taken off the list because the firm closed the posting</summary>
+<summary>132 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 10:00 | Assistant Finance Business Partner | B. Braun Group |
+| Wed 30 Dec, 10:00 | Associate, Primary Capital Advisory | Houlihan Lokey |
+| Wed 30 Dec, 10:00 | 2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme | Schroders |
 | Wed 30 Dec, 08:03 | Fraud Risk Analyst | Zeller |
 | Wed 30 Dec, 08:03 | Assistant Accountant | Parkside Recruitment |
 | Wed 30 Dec, 02:24 | Junior Commercial Finance Analyst | Fin Search |

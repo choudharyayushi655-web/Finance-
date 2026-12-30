@@ -3124,4 +3124,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/ | Janus Henderson | Business Finance Analyst | London
 
+- [ ] https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/ | EY | Consultant junior en modélisation quantitative H/F
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mediq-uk-4500017103 | Mediq UK | Management Accountant | Castle Donington, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+
 ## Processed
