@@ -2307,6 +2307,11 @@
    "register_name": "FIL Investment Management Limited",
    "match": "alias"
   },
+  "Fiduciam": {
+   "licensed": true,
+   "register_name": "FIDUCIAM ADVISORY LIMITED",
+   "match": "prefix"
+  },
   "Filtronic": {
    "licensed": true,
    "register_name": "Filtronic plc",
@@ -2501,6 +2506,11 @@
    "licensed": true,
    "register_name": "FUNDING CIRCLE LTD",
    "match": "exact"
+  },
+  "Fushi": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Futures": {
    "licensed": false,
@@ -5231,6 +5241,11 @@
    "licensed": true,
    "register_name": "RBC Group",
    "match": "exact"
+  },
+  "RCQ Associates - Financial Markets Specialists": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "RD Financial Recruitment": {
    "licensed": false,

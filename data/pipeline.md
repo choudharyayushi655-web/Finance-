@@ -3126,5 +3126,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/ | EY | Consultant junior en modélisation quantitative H/F
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mediq-uk-4500017103 | Mediq UK | Management Accountant | Castle Donington, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-credit-analyst-german-speaking-at-iwoca-4507368079 | iwoca | Junior Credit Analyst - German Speaking | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862 | Fiduciam | Real Estate Finance Associate | Greater London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/abf-investment-associate-at-rcq-associates-financial-markets-specialists-4505365268 | RCQ Associates - Financial Markets Specialists | ABF Investment Associate | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-quant-researcher-hedge-fund-london-at-undisclosed-4507363363 | Undisclosed | Equity Quant Researcher | Hedge Fund, London | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-fushi-4505972467 | Fushi | Management Accountant | Greater London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-at-janus-henderson-investors-4505379202 | Janus Henderson Investors | Business Finance Analyst | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/operational-risk-associate/57721422 | WTW | Operational Risk Associate | Redhill, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/python-quantitative-researcher-fx-multi-asset-class-systematic-trading/57721881 | eFinancialCareers | Python Quantitative Researcher - FX- Multi-Asset Class Systematic Trading | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-family-office-investments-michael-page/57721880 | eFinancialCareers | Financial Accountant - Family Office / Investments - Michael Page | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-invenire-group/57721505 | eFinancialCareers | Financial Accountant - Invenire Group | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-management-accountant/57721932 | Marks Sattin | Group Management Accountant | Chester, Cheshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/management-accountant-127950227 | GLOBAL HIGHLAND LIMITED | Management Accountant | Highland, Scotland | posted: 2026-12-30 | note: via S1Jobs
 
 ## Processed
