@@ -1357,6 +1357,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Canopius Group": {
+   "licensed": true,
+   "register_name": "Canopius Services Limited",
+   "match": "exact"
+  },
   "Capgemini": {
    "licensed": true,
    "register_name": "Capgemini UK PLC",
@@ -3186,6 +3191,11 @@
    "licensed": true,
    "register_name": "IQ EQ (UK) Services Limited",
    "match": "exact"
+  },
+  "IRIS Software Group": {
+   "licensed": true,
+   "register_name": "iRiS Software Systems Ltd",
+   "match": "prefix"
   },
   "ISS Facility Services UK": {
    "licensed": false,
@@ -5885,6 +5895,11 @@
   "Softcat": {
    "licensed": true,
    "register_name": "Softcat plc",
+   "match": "exact"
+  },
+  "Solicitors Regulation Authority": {
+   "licensed": true,
+   "register_name": "Solicitors Regulation Authority Limited",
    "match": "exact"
   },
   "Solutions Driven": {

@@ -3139,5 +3139,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/group-management-accountant/57721932 | Marks Sattin | Group Management Accountant | Chester, Cheshire | note: via Reed
 - [ ] https://www.s1jobs.com/job/management-accountant-127950227 | GLOBAL HIGHLAND LIMITED | Management Accountant | Highland, Scotland | posted: 2026-12-30 | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-sofina-foods-europe-4506553600 | Sofina Foods Europe | Finance Analyst | Livingston, Scotland, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-risk-analyst-at-iris-software-group-4506553339 | IRIS Software Group | Group Risk Analyst | Slough, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-supervision-at-solicitors-regulation-authority-4505369477 | Solicitors Regulation Authority | Risk Analyst - Supervision | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-canopius-group-4507380177 | Canopius Group | Portfolio Management Analyst | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed
