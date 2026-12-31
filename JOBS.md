@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 02:55** (UK time) · **1846 open roles** at 869 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 07:35** (UK time) · **1847 open roles** at 869 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 02:50** · hourly scan · checked 204 boards · **1 new role**
+**Thu 31 Dec, 07:30** · hourly scan · checked 204 boards · **1 new role**
 
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-30 | [Investment Analyst, Long/Short Credit](https://www.linkedin.com/jobs/view/investment-analyst-long-short-credit-at-confidential-global-4507381510) | Confidential Global | London Area, United Kingdom | ❔ |
+| 2026-12-31 | [Finance Business Partner, Private Banking & Wealth Management](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2) | NatWest Group | London | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (118 matching)
+**Finance (FP&A) CV** (119 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-multiverse-4499185519) · Multiverse · London Area, United Kingdom · posted 2026-12-11 · ✅
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<details>
+<summary><b>07:30</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-31 | [Finance Business Partner, Private Banking & Wealth Management](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2) | NatWest Group | London | ✅ |
+
+</details>
 
 <details>
 <summary><b>02:50</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -843,27 +854,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>03:47</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Finance Graduate Scheme](https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518) | targetjobs UK | Bristol, England, United Kingdom | ❔ |
-
-</details>
-
-<sub>Nothing new at: 03:24</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1065)](#finance-fpa-cv-1065) · [Credit (228)](#credit-cv-228) · [Equity (76)](#equity-cv-76) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (217)](#other-fits-no-cv-closely-may-still-be-worth-a-look-217)
+Everything matched so far, newest first within each CV: [Finance (1066)](#finance-fpa-cv-1066) · [Credit (228)](#credit-cv-228) · [Equity (76)](#equity-cv-76) · [Investment (162)](#investment-ib--pe-cv-162) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (217)](#other-fits-no-cv-closely-may-still-be-worth-a-look-217)
 
-### Finance (FP&A) CV: 1065
+### Finance (FP&A) CV: 1066
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-31 | [Finance Business Partner, Private Banking & Wealth Management](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2) | NatWest Group | London | ✅ |
 | 2026-12-30 | [Business Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-janus-henderson-investors-4505379202) | Janus Henderson Investors | London Area, United Kingdom | ❔ |
 | — | [Business Finance Analyst](https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/) | Janus Henderson | London | ✅ |
 | 2026-12-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-sofina-foods-europe-4506553600) | Sofina Foods Europe | Livingston, Scotland, United Kingdom | ❔ |
@@ -2749,7 +2748,7 @@ Everything matched so far, newest first within each CV: [Finance (1065)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>121 roles taken off the list because the firm closed the posting</summary>
+<summary>116 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2869,10 +2868,5 @@ Everything matched so far, newest first within each CV: [Finance (1065)](#financ
 | Thu 24 Dec, 11:04 | Commercial Finance Analyst | Robert Half |
 | Thu 24 Dec, 11:02 | Accounting & Finance Graduate, Warwick | National Grid |
 | Thu 24 Dec, 11:02 | Finance Graduate | Tarmac |
-| Thu 24 Dec, 03:51 | Credit Analyst, High Yield | Mason Blake |
-| Thu 24 Dec, 03:49 | Finance Analyst | Your Golf Travel |
-| Thu 24 Dec, 03:47 | Financial Planning Graduate Trainee | targetjobs UK |
-| Thu 24 Dec, 03:47 | Credit Underwriter - Leveraged Finance | Bank of America |
-| Thu 24 Dec, 03:26 | Graduate Finance Broker Programme - London March 2027 | Vecta |
 
 </details>
