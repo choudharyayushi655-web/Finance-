@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:55:15.797Z",
+ "generated_at": "2026-12-31T18:57:15.504Z",
  "order": [
   "finance",
   "credit",
@@ -4110,11 +4110,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/graduate-finance-programme-at-molson-coors-beverage-company-4476490508": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.s1jobs.com/job/management-accountant-127807568": {
    "id": "finance",
