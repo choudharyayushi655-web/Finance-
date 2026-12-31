@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1451 firms checked, 663 matched, 788 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1453 firms checked, 665 matched, 788 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -795,7 +795,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (96)
+## Matched automatically by close name; worth a glance (97)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -852,6 +852,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - MediaKind → MediaKind Systems UK Limited (prefix)
 - Michael Page → Michael Page International Recruitment Ltd (prefix)
 - Moody's Corporation → Moody's Analytics UK Ltd (prefix)
+- Navan → Navan Labs UK Limited (prefix)
 - Network Rail → Network Rail Infrastructure (prefix)
 - Nigel Wright Group → Nigel Wright Consultancy Limited (prefix)
 - Nium → Nium Fintech Ltd (prefix)

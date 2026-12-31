@@ -1822,6 +1822,11 @@
    "register_name": "CROWE U.K. LLP",
    "match": "exact"
   },
+  "Cubico Sustainable Investments": {
+   "licensed": true,
+   "register_name": "Cubico Sustainable Investments Limited",
+   "match": "exact"
+  },
   "Culina": {
    "licensed": false,
    "register_name": null,
@@ -4551,6 +4556,11 @@
    "licensed": true,
    "register_name": "Natixis Investment Managers UK LImited",
    "match": "exact"
+  },
+  "Navan": {
+   "licensed": true,
+   "register_name": "Navan Labs UK Limited",
+   "match": "prefix"
   },
   "Network Plus": {
    "licensed": true,

@@ -3148,4 +3148,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2 | NatWest Group | Finance Business Partner, Private Banking & Wealth Management | London | posted: 2026-12-31
 
+- [ ] https://careers.ey.com/ey/job/Barcelona-Consultora-de-Riesgo-de-Cr%C3%A9dito-08017/1469956033/ | EY | Consultor/a de Riesgo de Crédito
+- [ ] https://www.linkedin.com/jobs/view/commercial-credit-risk-analyst-at-navan-4500292837 | Navan | Commercial Credit Risk Analyst | London, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-finance-analyst-at-radius-4507571965 | Radius | Junior Finance Analyst | Crewe, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-graduate-at-cubico-sustainable-investments-4507502048 | Cubico Sustainable Investments | Treasury Graduate | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+
 ## Processed
