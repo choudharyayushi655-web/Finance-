@@ -1502,6 +1502,11 @@
    "register_name": "Charles and Dean Limited",
    "match": "exact"
   },
+  "Chatham Financial": {
+   "licensed": true,
+   "register_name": "Chatham Financial Europe Ltd",
+   "match": "exact"
+  },
   "Chattertons Recruitment": {
    "licensed": false,
    "register_name": null,

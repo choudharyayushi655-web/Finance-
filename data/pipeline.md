@@ -3142,5 +3142,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/group-risk-analyst-at-iris-software-group-4506553339 | IRIS Software Group | Group Risk Analyst | Slough, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-supervision-at-solicitors-regulation-authority-4505369477 | Solicitors Regulation Authority | Risk Analyst - Supervision | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-canopius-group-4507380177 | Canopius Group | Portfolio Management Analyst | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-valuations-associate-at-chatham-financial-4499338890 | Chatham Financial | Associate, Valuations Associate | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57720097 | OCS | Management Accountant | Ipswich, Suffolk | posted: 2026-12-30 | note: via Reed
 
 ## Processed
