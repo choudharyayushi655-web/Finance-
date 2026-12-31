@@ -6522,6 +6522,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Tokio Marine Kiln": {
+   "licensed": true,
+   "register_name": "Tokio Marine Kiln Insurance Services Ltd",
+   "match": "prefix"
+  },
   "Tower Research Capital": {
    "licensed": true,
    "register_name": "Tower Research Capital Europe Limited",
@@ -7011,6 +7016,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Whitbread": {
+   "licensed": true,
+   "register_name": "Whitbread Group Plc",
+   "match": "exact"
   },
   "Wilkinson and Associates": {
    "licensed": false,

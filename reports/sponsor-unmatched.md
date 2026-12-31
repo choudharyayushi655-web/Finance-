@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1454 firms checked, 666 matched, 788 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1456 firms checked, 668 matched, 788 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -795,7 +795,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - twentyAI
 - via ScotJobsNet
 
-## Matched automatically by close name; worth a glance (97)
+## Matched automatically by close name; worth a glance (98)
 
 - AVEVA → AVEVA Solutions Ltd (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
@@ -886,6 +886,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Dune Group → Dune Advisors Limited (prefix)
 - The Hyde Group → Hyde Global Ltd (prefix)
 - The ONE Group Ltd → One Retail Group Limited (prefix)
+- Tokio Marine Kiln → Tokio Marine Kiln Insurance Services Ltd (prefix)
 - Triple Point → Triple Point Servco Limited (prefix)
 - United Infrastructure Ltd → United Infrastructure Management Limited (prefix)
 - Universal Music Group → Universal Music Operations Ltd (prefix)

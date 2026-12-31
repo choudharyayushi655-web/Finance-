@@ -3154,5 +3154,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-graduate-at-cubico-sustainable-investments-4507502048 | Cubico Sustainable Investments | Treasury Graduate | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-tracsis-4507595685 | Tracsis | Graduate FP&A Analyst | Leeds, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-crowe-uk-4498311198 | Crowe UK | Treasury Assistant | Cheltenham, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284 | Whitbread | Finance Analyst - Estates | Dunstable, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-tokio-marine-kiln-4491868827 | Tokio Marine Kiln | Third Party Risk Analyst | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-associate-%E2%80%93-pan-european-real-estate-private-equity-spanish-speaker-at-aviary-consulting-4507590891 | Aviary Consulting | Investment Analyst / Associate – Pan-European Real Estate Private Equity (Spanish Speaker) | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-samworth-brothers-4507801243 | Samworth Brothers | Assistant Management Accountant | Leicester, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed
