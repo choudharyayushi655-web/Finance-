@@ -3144,5 +3144,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-canopius-group-4507380177 | Canopius Group | Portfolio Management Analyst | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-valuations-associate-at-chatham-financial-4499338890 | Chatham Financial | Associate, Valuations Associate | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57720097 | OCS | Management Accountant | Ipswich, Suffolk | posted: 2026-12-30 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-long-short-credit-at-confidential-global-4507381510 | Confidential Global | Investment Analyst, Long/Short Credit | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed

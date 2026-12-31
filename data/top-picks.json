@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:15:37.045Z",
+ "generated_at": "2026-12-31T02:55:02.816Z",
  "order": [
   "finance",
   "credit",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 43,
+   "matching": 42,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -4420,11 +4420,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 1
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-eaton-4494247400": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-ivc-evidensia-4460981986": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4634,11 +4629,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/assistant-finance-analyst-at-vistry-group-4494561389": {
    "id": "finance",
@@ -9280,11 +9270,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://jobs.ashbyhq.com/fundingcircle/eed8a398-c8c4-4102-859c-8aefebb22122": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-coo-at-janus-henderson-investors-4496869662": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9484,6 +9469,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-long-short-credit-at-confidential-global-4507381510": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
   }
  }
 }
