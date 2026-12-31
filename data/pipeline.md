@@ -3152,5 +3152,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-credit-risk-analyst-at-navan-4500292837 | Navan | Commercial Credit Risk Analyst | London, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-finance-analyst-at-radius-4507571965 | Radius | Junior Finance Analyst | Crewe, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-graduate-at-cubico-sustainable-investments-4507502048 | Cubico Sustainable Investments | Treasury Graduate | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-tracsis-4507595685 | Tracsis | Graduate FP&A Analyst | Leeds, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-crowe-uk-4498311198 | Crowe UK | Treasury Assistant | Cheltenham, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed

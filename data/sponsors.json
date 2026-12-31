@@ -6537,6 +6537,11 @@
    "register_name": "Trace Group Limited",
    "match": "exact"
   },
+  "Tracsis": {
+   "licensed": true,
+   "register_name": "Tracsis PLC",
+   "match": "exact"
+  },
   "Trading 212": {
    "licensed": true,
    "register_name": "Trading 212 UK Ltd",
