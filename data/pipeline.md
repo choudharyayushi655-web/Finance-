@@ -3173,5 +3173,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-gadbrook-manufacturing-at-morrisons-4498762908 | Morrisons | Accountant - Gadbrook Manufacturing | Northwich, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-birmingham-women-s-and-children-s-hospital-and-charity-4507903052 | Birmingham Women's and Children's Hospital and Charity | Treasury Assistant | Birmingham, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127955943 | Blue Arrow Ltd. Glasgow | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-31 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/site-finance-business-partner-12-months-ftc-at-pepsico-4491643416 | PepsiCo | Site Finance Business Partner 12 Months FTC | Brigg, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trading-market-risk-advisor-emea-gas-at-exxonmobil-4421249679 | ExxonMobil | Trading Market Risk Advisor - EMEA Gas | London, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108 | Fanatics | Management Accountant | Manchester, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258 | eFinancialCareers | Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers | London | note: via Reed
 
 ## Processed
