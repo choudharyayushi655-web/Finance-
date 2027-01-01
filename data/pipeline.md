@@ -3162,4 +3162,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-accounting-oversight-specialist-%E2%80%93-private-markets-uk-at-m-g-4505762080 | M&G | Fund Accounting Oversight Specialist – Private Markets (UK) | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-hedge-fund-at-jss-4505739974 | JSS | Fund Accountant - Hedge Fund | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
+- [ ] https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437 | MS Amlin | Regulatory Reporting Accountant (6 month FTC) | London
+- [ ] https://www.reed.co.uk/jobs/delta-one-trader--buy-side-london-2-5-years-experience/57725896 | eFinancialCareers | Delta One Trader — Buy-Side London 2-5 Years’ Experience | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/group-financial-accountant/ | via ScotJobsNet | Group Financial Accountant | Aberdeenshire, Scotland | posted: 2027-01-01 | note: via ScotJobsNet
+
 ## Processed

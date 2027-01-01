@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 03:25** (UK time) · **1848 open roles** at 870 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 08:35** (UK time) · **1851 open roles** at 870 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 03:21** · hourly scan · checked 204 boards · **2 new roles**
+**Fri 1 Jan, 08:31** · hourly scan · checked 204 boards · **3 new roles**
 
-### Fund CV (written for India; tweak the header for UK roles): 2
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-31 | [Fund Accountant - Hedge Fund](https://www.linkedin.com/jobs/view/fund-accountant-hedge-fund-at-jss-4505739974) | JSS | London Area, United Kingdom | ❔ |
-| 2026-12-31 | [Fund Accounting Oversight Specialist – Private Markets (UK)](https://www.linkedin.com/jobs/view/fund-accounting-oversight-specialist-%E2%80%93-private-markets-uk-at-m-g-4505762080) | M&G | London Area, United Kingdom | ✅ |
+| — | [Regulatory Reporting Accountant (6 month FTC)](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437) | MS Amlin | London | ✅ |
+| 2027-01-01 | [Group Financial Accountant](https://scotjobsnet.co.uk/job/group-financial-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Delta One Trader — Buy-Side London 2-5 Years’ Experience](https://www.reed.co.uk/jobs/delta-one-trader--buy-side-london-2-5-years-experience/57725896) | eFinancialCareers | London | ✅ |
 
 ## Top picks for each CV
 
@@ -63,6 +69,24 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<details>
+<summary><b>08:31</b> · hourly scan · <b>3 new</b> → Finance 2 · Other 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Regulatory Reporting Accountant (6 month FTC)](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437) | MS Amlin | London | ✅ |
+| 2027-01-01 | [Group Financial Accountant](https://scotjobsnet.co.uk/job/group-financial-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Delta One Trader — Buy-Side London 2-5 Years’ Experience](https://www.reed.co.uk/jobs/delta-one-trader--buy-side-london-2-5-years-experience/57725896) | eFinancialCareers | London | ✅ |
+
+</details>
 
 <details>
 <summary><b>03:21</b> · hourly scan · <b>2 new</b> → Fund 2</summary>
@@ -787,52 +811,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>06:15</b> · hourly scan · <b>2 new</b> → Other 2</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Quantitative Analyst (VN3223)](https://www.linkedin.com/jobs/view/quantitative-analyst-vn3223-at-marex-4480989556) | Marex | London, England, United Kingdom | ✅ |
-| 2026-12-25 | [Graduate Finance Development Programme](https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>03:29</b> · hourly scan · <b>5 new</b> → Credit 3 · Real Estate 1 · Other 1</summary>
-
-#### Credit CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Leveraged Finance Credit Risk 2LoD - Michael Page](https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594) | eFinancialCareers | London | ✅ |
-| 2026-12-24 | [Corporate Banking Associate - Aviation - Citi](https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983) | eFinancialCareers | London | ✅ |
-| 2026-12-24 | [XVA Trader, Cross Asset - Citi](https://www.reed.co.uk/jobs/xva-trader-cross-asset-citi/57709985) | eFinancialCareers | London | ✅ |
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Quant Researcher, Asset Management, London - eFinancialCareers](https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013) | eFinancialCareers | London | ✅ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Quant Researcher - Macro; Futures / FX - Man Group plc](https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700) | eFinancialCareers | London | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1070)](#finance-fpa-cv-1070) · [Credit (225)](#credit-cv-225) · [Equity (76)](#equity-cv-76) · [Investment (160)](#investment-ib--pe-cv-160) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (217)](#other-fits-no-cv-closely-may-still-be-worth-a-look-217)
+Everything matched so far, newest first within each CV: [Finance (1072)](#finance-fpa-cv-1072) · [Credit (225)](#credit-cv-225) · [Equity (76)](#equity-cv-76) · [Investment (160)](#investment-ib--pe-cv-160) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (218)](#other-fits-no-cv-closely-may-still-be-worth-a-look-218)
 
-### Finance (FP&A) CV: 1070
+### Finance (FP&A) CV: 1072
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2027-01-01 | [Finance Analyst Trading](https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781) | Superdrug | Croydon, England, United Kingdom | ❔ |
+| 2027-01-01 | [Group Financial Accountant](https://scotjobsnet.co.uk/job/group-financial-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
 | 2026-12-31 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-radius-4507571965) | Radius | Crewe, England, United Kingdom | ✅ |
 | 2026-12-31 | [Graduate FP&A Analyst](https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-tracsis-4507595685) | Tracsis | Leeds, England, United Kingdom | ✅ |
 | 2026-12-31 | [Finance Analyst - Estates](https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284) | Whitbread | Dunstable, England, United Kingdom | ✅ |
@@ -1885,6 +1873,7 @@ Everything matched so far, newest first within each CV: [Finance (1070)](#financ
 | 2026-11-06 | [Interim Accountant – Local Government](https://scotjobsnet.co.uk/job/interim-accountant-local-government/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 | 2026-11-06 | [Accountant](https://scotjobsnet.co.uk/job/accountant-2/) | via ScotJobsNet | Scotland, Scotland | ❔ |
 | — | [Financial Analyst - Corporate Finance (Healthcare)](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Financial-Analyst---Corporate-Finance--Healthcare-_R3620) | Houlihan Lokey | London, UK | ✅ |
+| — | [Regulatory Reporting Accountant (6 month FTC)](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437) | MS Amlin | London | ✅ |
 | — | [Management Accountant](https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Management-Accountant_UMG-26262) | Universal Music UK | Kings Cross, London | ✅ |
 | — | [Experienced Financial Analyst, Portfolio Valuation and Fund Advisory (Structured Products) - London](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Experienced-Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory--Structured-Products----London_R3225) | Houlihan Lokey | London, UK | ✅ |
 | — | [Reinsurance Pricing Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Reinsurance-Pricing-Analyst_RQ14184) | MS Amlin | London | ✅ |
@@ -2494,10 +2483,11 @@ Everything matched so far, newest first within each CV: [Finance (1070)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 217
+### Other (fits no CV closely, may still be worth a look): 218
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Delta One Trader — Buy-Side London 2-5 Years’ Experience](https://www.reed.co.uk/jobs/delta-one-trader--buy-side-london-2-5-years-experience/57725896) | eFinancialCareers | London | ✅ |
 | — | [Consultor/a de Riesgo de Crédito](https://careers.ey.com/ey/job/Barcelona-Consultora-de-Riesgo-de-Cr%C3%A9dito-08017/1469956033/) | EY |  | ✅ |
 | — | [Python Quantitative Researcher - FX- Multi-Asset Class Systematic Trading](https://www.reed.co.uk/jobs/python-quantitative-researcher-fx-multi-asset-class-systematic-trading/57721881) | eFinancialCareers | London | ✅ |
 | 2026-12-30 | [Portfolio Management Analyst](https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-canopius-group-4507380177) | Canopius Group | London, England, United Kingdom | ✅ |
@@ -2719,7 +2709,7 @@ Everything matched so far, newest first within each CV: [Finance (1070)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>115 roles taken off the list because the firm closed the posting</summary>
+<summary>113 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2836,7 +2826,5 @@ Everything matched so far, newest first within each CV: [Finance (1070)](#financ
 | Fri 25 Dec, 13:59 | Graduate Finance Programme | targetjobs UK |
 | Fri 25 Dec, 13:59 | Management Accountant | Amey |
 | Fri 25 Dec, 11:14 | Finance Analyst | De Beers Group |
-| Fri 25 Dec, 06:17 | Interim Syndicate Accountant | Grant Thornton UK |
-| Fri 25 Dec, 03:31 | Management Accountant | Destination Sport |
 
 </details>

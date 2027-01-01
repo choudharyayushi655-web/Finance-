@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:25:13.845Z",
+ "generated_at": "2027-01-01T08:35:13.172Z",
  "order": [
   "finance",
   "credit",
@@ -9485,6 +9485,21 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
+  },
+  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.reed.co.uk/jobs/delta-one-trader--buy-side-london-2-5-years-experience/57725896": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://scotjobsnet.co.uk/job/group-financial-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
