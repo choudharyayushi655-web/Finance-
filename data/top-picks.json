@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:35:13.172Z",
+ "generated_at": "2027-01-01T12:00:29.807Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 123,
+   "matching": 124,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 44,
+   "matching": 45,
    "picks": [
     {
      "title": "Commercial Credit Risk Analyst",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 14,
+   "matching": 15,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -216,7 +216,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 9,
+   "matching": 11,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -231,14 +231,15 @@
      "sponsor": true
     },
     {
-     "title": "Trainee Fund Accountant",
-     "company": "Aztec Group",
-     "location": "Southampton",
-     "posted": "2026-12-16",
-     "url": "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146",
-     "score": 17,
+     "title": "Top Tier Debt Fund, Portfolio monitoring- Valuations - Eximius Finance",
+     "company": "eFinancialCareers",
+     "location": "London",
+     "posted": null,
+     "url": "https://www.reed.co.uk/jobs/top-tier-debt-fund-portfolio-monitoring-valuations-eximius-finance/57725892",
+     "score": 18,
      "why": [
-      "Fund Accountant"
+      "Portfolio Monitoring",
+      "Fund"
      ],
      "sponsor": true
     }
@@ -4541,16 +4542,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/associate-consumer-health-m-a-at-eaton-recruitment-4494541422": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-ivy-rock-partners-4496336474": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4704,72 +4695,72 @@
   "https://scotjobsnet.co.uk/job/construction-accountant/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 4
+   "score": 1
   },
   "https://jobs.royallondon.com/job/Cost-Accountant/15136-en_GB": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 7
+   "score": 4
   },
   "https://morganstanley.eightfold.ai/careers?pid=549801638468&domain=morganstanley.com": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 18
+   "score": 15
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-analyst-at-ncr-atleos-4496292344": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-inchcape-plc-4494864260": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 15
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-lagard%C3%A8re-travel-retail-4494840332": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 25
+   "score": 22
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-diversejobsmatter-4496754283": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 9
+   "score": 6
   },
   "https://www.linkedin.com/jobs/view/investment-analyst-at-lgps-central-4474286072": {
    "id": "equity",
    "cv": "Equity CV",
-   "score": 11
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679": {
    "id": "equity",
    "cv": "Equity CV",
-   "score": 15
+   "score": 12
   },
   "https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-asset-management-4496711930": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 8
+   "score": 5
   },
   "https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-4496767576": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 8
+   "score": 5
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-splendid-hospitality-group-4497024091": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 13
+   "score": 10
   },
   "https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-atg-auction-technology-group-4494885408": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 15
+   "score": 12
   },
   "https://www.linkedin.com/jobs/view/media-communications-investment-banking-analyst-ldn-global-advisory-at-rothschild-co-4496771720": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 18
+   "score": 15
   },
   "https://www.reed.co.uk/jobs/finance-analyst/57628701": {
    "id": "finance",
@@ -4834,7 +4825,7 @@
   "https://www.s1jobs.com/job/financial-planning-support-assistant-127821371": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 11
   },
   "https://www.s1jobs.com/job/assistant-quantity-surveyor-127821578": {
    "id": "other",
@@ -4854,7 +4845,7 @@
   "https://scotjobsnet.co.uk/job/snr-finance-analyst-2/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547": {
    "id": "finance",
@@ -4884,7 +4875,7 @@
   "https://www.linkedin.com/jobs/view/investment-associate-at-cloud-capital-4496649535": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 9
+   "score": 6
   },
   "https://www.linkedin.com/jobs/view/aim-research-analyst-at-quilter-cheviot-4487011380": {
    "id": "equity",
@@ -5114,7 +5105,7 @@
   "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Finance-Business-Partner---6-month-FTC_R1211": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413": {
    "id": "other",
@@ -5215,11 +5206,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/ds-coe-finance-analyst-at-pfizer-4498525398": {
    "id": "finance",
@@ -5910,11 +5896,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-corestone-talent-4499865898": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-frp-advisory-4497459146": {
    "id": "finance",
@@ -8704,17 +8685,17 @@
   "https://www.linkedin.com/jobs/view/finance-analyst-12-month-fixed-term-contract-at-screwfix-4496954110": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 16
+   "score": 14
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-consultant-at-grayce-4506157487": {
    "id": "consulting",
    "cv": "Consulting CV",
-   "score": 10
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/investment-banking-ceemea-ecm-analyst-london-at-jpmorganchase-4464960490": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 17
+   "score": 15
   },
   "https://www.s1jobs.com/job/advisory-accountant-127936417": {
    "id": "finance",
@@ -8734,12 +8715,12 @@
   "https://scotjobsnet.co.uk/job/financial-accountant-practice-accountant/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 6
+   "score": 4
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 9
+   "score": 7
   },
   "https://www.reed.co.uk/jobs/financial-controller/57712205": {
    "id": "finance",
@@ -8749,42 +8730,42 @@
   "https://www.linkedin.com/jobs/view/trainee-finance-business-partner-at-stellantis-4505212306": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 19
+   "score": 17
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-d%C5%B5r-cymru-welsh-water-4506300320": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 12
+   "score": 10
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-vintage-at-penguin-random-house-uk-4506179004": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 17
+   "score": 15
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-children-s-at-penguin-random-house-uk-4506149972": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 17
+   "score": 15
   },
   "https://www.linkedin.com/jobs/view/credit-strategy-analytics-talent-sme-lending-at-harnham-4506160780": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 17
+   "score": 15
   },
   "https://www.linkedin.com/jobs/view/credit-risk-officer-subscription-finance-emea-credit-at-deutsche-bank-4480529518": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 13
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-rwe-4497680733": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 10
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/pension-plan-accountant-at-hymans-robertson-4498135801": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 9
+   "score": 7
   },
   "https://www.linkedin.com/jobs/view/finance-graduate-programme-at-targetjobs-uk-4504992966": {
    "id": "other",
@@ -8794,7 +8775,7 @@
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-midland-heart-4504210416": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 16
+   "score": 14
   },
   "https://www.reed.co.uk/jobs/mt-f-in-business-market-risk-analyst-citi/57712628": {
    "id": "credit",
@@ -8804,12 +8785,12 @@
   "https://www.linkedin.com/jobs/view/analyst-private-capital-markets-at-financial-technology-partners-ft-partners-4485854361": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 11
+   "score": 9
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-imagination-4504215030": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 10
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/scuk-opex-accountant-at-santander-consumer-uk-plc-4505996247": {
    "id": "finance",
@@ -8819,22 +8800,22 @@
   "https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 17
+   "score": 15
   },
   "https://www.reed.co.uk/jobs/xva-trader-cross-asset-citi/57709985": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 10
+   "score": 8
   },
   "https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 20
+   "score": 18
   },
   "https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013": {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "score": 10
+   "score": 8
   },
   "https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700": {
    "id": "other",
@@ -8844,7 +8825,7 @@
   "https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 11
+   "score": 9
   },
   "https://www.linkedin.com/jobs/view/quantitative-analyst-vn3223-at-marex-4480989556": {
    "id": "other",
@@ -8859,22 +8840,22 @@
   "https://www.linkedin.com/jobs/view/treasury-analyst-at-jss-4504207385": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 11
+   "score": 9
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-methods-4504215113": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 12
+   "score": 10
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-kingston-and-richmond-nhs-foundation-trust-4506175652": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 15
+   "score": 13
   },
   "https://www.linkedin.com/jobs/view/global-banking-markets-credit-exotic-desk-strats-analyst-associate-london-at-goldman-sachs-4480487780": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 14
+   "score": 12
   },
   "https://www.s1jobs.com/job/quantity-surveyor-127939309": {
    "id": "other",
@@ -8894,7 +8875,7 @@
   "https://www.linkedin.com/jobs/view/financial-analyst-derivatives-and-capital-markets-req39993-at-ifc-international-finance-corporation-4506187878": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 17
+   "score": 15
   },
   "https://www.linkedin.com/jobs/view/management-accountant-mujv-at-alternative-networks-now-part-of-daisy-group-4506351800": {
    "id": "finance",
@@ -9214,17 +9195,17 @@
   "https://www.linkedin.com/jobs/view/finance-business-partner-coo-at-janus-henderson-investors-4496869662": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 15
+   "score": 13
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 21
+   "score": 19
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-ocado-group-4490699254": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 17
+   "score": 15
   },
   "https://www.reed.co.uk/jobs/accountant/57715379": {
    "id": "finance",
@@ -9234,17 +9215,17 @@
   "https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-fin-search-4505088244": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/junior-capital-markets-operations-analyst-at-funding-circle-uk-4507031645": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 16
+   "score": 14
   },
   "https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 15
+   "score": 13
   },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475": {
    "id": "finance",
@@ -9259,27 +9240,27 @@
   "https://www.linkedin.com/jobs/view/fp-a-talent-community-at-easyjet-4490901421": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 12
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/associate-loan-asset-management-commercial-real-estate-at-situsamc-europe-4473630843": {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "score": 20
+   "score": 18
   },
   "https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 9
+   "score": 7
   },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-iconic-resourcing-4503058584": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57715794": {
    "id": "finance",
@@ -9294,17 +9275,17 @@
   "https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-stark-4506244851": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 17
+   "score": 15
   },
   "https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/": {
    "id": "finance",
@@ -9497,6 +9478,26 @@
    "score": 0
   },
   "https://scotjobsnet.co.uk/job/group-financial-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-telford-at-kraft-heinz-4491857751": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/quantitative-research-analyst-mortgages-pimco/57725925": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/top-tier-debt-fund-portfolio-monitoring-valuations-eximius-finance/57725892": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/financial-controller-hedge-fund-invenire-group/57725967": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8

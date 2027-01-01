@@ -3165,5 +3165,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437 | MS Amlin | Regulatory Reporting Accountant (6 month FTC) | London
 - [ ] https://www.reed.co.uk/jobs/delta-one-trader--buy-side-london-2-5-years-experience/57725896 | eFinancialCareers | Delta One Trader — Buy-Side London 2-5 Years’ Experience | London | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/group-financial-accountant/ | via ScotJobsNet | Group Financial Accountant | Aberdeenshire, Scotland | posted: 2027-01-01 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-telford-at-kraft-heinz-4491857751 | Kraft Heinz | Finance Analyst (12-Month FTC) - Telford | Telford, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/quantitative-research-analyst-mortgages-pimco/57725925 | eFinancialCareers | Quantitative Research Analyst, Mortgages - PIMCO | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/top-tier-debt-fund-portfolio-monitoring-valuations-eximius-finance/57725892 | eFinancialCareers | Top Tier Debt Fund, Portfolio monitoring- Valuations - Eximius Finance | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller-hedge-fund-invenire-group/57725967 | eFinancialCareers | Financial Controller - Hedge Fund - Invenire Group | London | note: via Reed
 
 ## Processed
