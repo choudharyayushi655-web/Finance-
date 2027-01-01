@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:50:46.144Z",
+ "generated_at": "2027-01-01T03:25:13.845Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 40,
+   "matching": 41,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -216,7 +216,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 8,
+   "matching": 9,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -5811,11 +5811,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/corporate-finance-m-a-associate-at-headpoint-advisors-4499829508": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 21
-  },
   "https://www.linkedin.com/jobs/view/m-a-associate-at-carlsquare-4498491344": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -6451,11 +6446,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-acuity-associates-4501372025": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/trading-accountant/57678285": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6500,11 +6490,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/opportunistic-credit-investment-professional-london-at-confidential-global-4501392019": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/business-development-m-a-associate-at-ge-vernova-4500179541": {
    "id": "investment",
@@ -9490,6 +9475,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fund-accounting-oversight-specialist-%E2%80%93-private-markets-uk-at-m-g-4505762080": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/fund-accountant-hedge-fund-at-jss-4505739974": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
   }
  }
 }

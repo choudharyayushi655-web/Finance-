@@ -3159,5 +3159,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-associate-%E2%80%93-pan-european-real-estate-private-equity-spanish-speaker-at-aviary-consulting-4507590891 | Aviary Consulting | Investment Analyst / Associate – Pan-European Real Estate Private Equity (Spanish Speaker) | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-samworth-brothers-4507801243 | Samworth Brothers | Assistant Management Accountant | Leicester, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781 | Superdrug | Finance Analyst Trading | Croydon, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-oversight-specialist-%E2%80%93-private-markets-uk-at-m-g-4505762080 | M&G | Fund Accounting Oversight Specialist – Private Markets (UK) | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-hedge-fund-at-jss-4505739974 | JSS | Fund Accountant - Hedge Fund | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed
