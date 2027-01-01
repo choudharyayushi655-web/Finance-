@@ -982,6 +982,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Birmingham Women's and Children's Hospital and Charity": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Bis Henderson": {
    "licensed": false,
    "register_name": null,
@@ -1038,6 +1043,11 @@
    "match": "exact"
   },
   "Blue Arrow Ltd. Edinburgh": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Blue Arrow Ltd. Glasgow": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6486,6 +6496,11 @@
    "licensed": true,
    "register_name": "The University of Manchester",
    "match": "exact"
+  },
+  "Thermo Fisher Scientific": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "ThinkMarkets": {
    "licensed": false,

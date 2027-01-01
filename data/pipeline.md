@@ -3169,5 +3169,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/quantitative-research-analyst-mortgages-pimco/57725925 | eFinancialCareers | Quantitative Research Analyst, Mortgages - PIMCO | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/top-tier-debt-fund-portfolio-monitoring-valuations-eximius-finance/57725892 | eFinancialCareers | Top Tier Debt Fund, Portfolio monitoring- Valuations - Eximius Finance | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-controller-hedge-fund-invenire-group/57725967 | eFinancialCareers | Financial Controller - Hedge Fund - Invenire Group | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/credit-collections-representative-german-speaker-at-thermo-fisher-scientific-4506006065 | Thermo Fisher Scientific | Credit & Collections Representative (German Speaker) | Paisley, Scotland, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-gadbrook-manufacturing-at-morrisons-4498762908 | Morrisons | Accountant - Gadbrook Manufacturing | Northwich, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-birmingham-women-s-and-children-s-hospital-and-charity-4507903052 | Birmingham Women's and Children's Hospital and Charity | Treasury Assistant | Birmingham, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127955943 | Blue Arrow Ltd. Glasgow | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-31 | note: via S1Jobs
 
 ## Processed
