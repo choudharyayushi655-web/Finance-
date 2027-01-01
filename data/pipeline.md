@@ -3177,5 +3177,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/trading-market-risk-advisor-emea-gas-at-exxonmobil-4421249679 | ExxonMobil | Trading Market Risk Advisor - EMEA Gas | London, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108 | Fanatics | Management Accountant | Manchester, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258 | eFinancialCareers | Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/quantitative-finance-forecasting-analyst-at-alignerr-4507874031 | Alignerr | Quantitative Finance Forecasting Analyst | United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-babcock-international-group-4498753740 | Babcock International Group | Finance Business Partner | Bristol, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed

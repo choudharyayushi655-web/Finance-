@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 20:40** (UK time) · **1855 open roles** at 871 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 23:53** (UK time) · **1856 open roles** at 873 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,32 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 20:36** · hourly scan · checked 204 boards · **4 new roles**
+**Fri 1 Jan, 23:48** · hourly scan · checked 204 boards · **2 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2027-01-01 | [Site Finance Business Partner 12 Months FTC](https://www.linkedin.com/jobs/view/site-finance-business-partner-12-months-ftc-at-pepsico-4491643416) | PepsiCo | Brigg, England, United Kingdom | ✅ |
-| 2027-01-01 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108) | Fanatics | Manchester, England, United Kingdom | ✅ |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2027-01-01 | [Trading Market Risk Advisor - EMEA Gas](https://www.linkedin.com/jobs/view/trading-market-risk-advisor-emea-gas-at-exxonmobil-4421249679) | ExxonMobil | London, England, United Kingdom | ❔ |
+| 2027-01-01 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-babcock-international-group-4498753740) | Babcock International Group | Bristol, England, United Kingdom | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 1
+### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers](https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258) | eFinancialCareers | London | ✅ |
+| 2027-01-01 | [Quantitative Finance Forecasting Analyst](https://www.linkedin.com/jobs/view/quantitative-finance-forecasting-analyst-at-alignerr-4507874031) | Alignerr | United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (127 matching)
+**Finance (FP&A) CV** (128 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-multiverse-4499185519) · Multiverse · London Area, United Kingdom · posted 2026-12-11 · ✅
@@ -75,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<details>
+<summary><b>23:48</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2027-01-01 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-babcock-international-group-4498753740) | Babcock International Group | Bristol, England, United Kingdom | ✅ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2027-01-01 | [Quantitative Finance Forecasting Analyst](https://www.linkedin.com/jobs/view/quantitative-finance-forecasting-analyst-at-alignerr-4507874031) | Alignerr | United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>20:36</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Fund 1</summary>
@@ -786,15 +796,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Friday 25 December
-
-<sub>Nothing new at: 23:16</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1074)](#finance-fpa-cv-1074) · [Credit (226)](#credit-cv-226) · [Equity (77)](#equity-cv-77) · [Investment (159)](#investment-ib--pe-cv-159) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (219)](#other-fits-no-cv-closely-may-still-be-worth-a-look-219)
+Everything matched so far, newest first within each CV: [Finance (1075)](#finance-fpa-cv-1075) · [Credit (226)](#credit-cv-226) · [Equity (77)](#equity-cv-77) · [Investment (159)](#investment-ib--pe-cv-159) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (220)](#other-fits-no-cv-closely-may-still-be-worth-a-look-220)
 
-### Finance (FP&A) CV: 1074
+### Finance (FP&A) CV: 1075
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -802,6 +808,7 @@ Everything matched so far, newest first within each CV: [Finance (1074)](#financ
 | 2027-01-01 | [Finance Analyst (12-Month FTC) - Telford](https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-telford-at-kraft-heinz-4491857751) | Kraft Heinz | Telford, England, United Kingdom | ❔ |
 | 2027-01-01 | [Site Finance Business Partner 12 Months FTC](https://www.linkedin.com/jobs/view/site-finance-business-partner-12-months-ftc-at-pepsico-4491643416) | PepsiCo | Brigg, England, United Kingdom | ✅ |
 | 2027-01-01 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108) | Fanatics | Manchester, England, United Kingdom | ✅ |
+| 2027-01-01 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-babcock-international-group-4498753740) | Babcock International Group | Bristol, England, United Kingdom | ✅ |
 | 2027-01-01 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-birmingham-women-s-and-children-s-hospital-and-charity-4507903052) | Birmingham Women's and Children's Hospital and Charity | Birmingham, England, United Kingdom | ❔ |
 | 2027-01-01 | [Accountant - Gadbrook Manufacturing](https://www.linkedin.com/jobs/view/accountant-gadbrook-manufacturing-at-morrisons-4498762908) | Morrisons | Northwich, England, United Kingdom | ✅ |
 | 2027-01-01 | [Group Financial Accountant](https://scotjobsnet.co.uk/job/group-financial-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
@@ -2414,7 +2421,7 @@ Everything matched so far, newest first within each CV: [Finance (1074)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 46
+### Fund CV (written for India; tweak the header for UK roles): 45
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2446,7 +2453,6 @@ Everything matched so far, newest first within each CV: [Finance (1074)](#financ
 | 2026-11-26 | [EMEA Product Administration - NAV & Valuation Oversight - Associate](https://www.linkedin.com/jobs/view/emea-product-administration-nav-valuation-oversight-associate-at-jpmorganchase-4487505275) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | — | [Fund Accountant](https://www.reed.co.uk/jobs/fund-accountant/57616180) | Reed | London | ❔ |
 | — | [Pension Fund Accountant](https://www.reed.co.uk/jobs/pension-fund-accountant/57616116) | Front Row Recruitment Ltd | Berkshire | ❔ |
-| 2026-11-25 | [Trainee Fund Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1176) | Aztec Group | Southampton | ✅ |
 | — | [Fund Accountant](https://www.reed.co.uk/jobs/fund-accountant/57610649) | Wade Macdonald | Basingstoke, Hampshire | ❔ |
 | 2026-11-23 | [Fund Accountant / Fund Control - Alternatives and/or Private Credit - Premier Hedge Fund - CassonX](https://www.reed.co.uk/jobs/fund-accountant-fund-control-alternatives-and-or-private-credit-premier-hedge-fund-cassonx/57603395) | eFinancialCareers | London | ✅ |
 | 2026-11-20 | [Fund Accountant](https://scotjobsnet.co.uk/job/fund-accountant/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
@@ -2465,11 +2471,12 @@ Everything matched so far, newest first within each CV: [Finance (1074)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 219
+### Other (fits no CV closely, may still be worth a look): 220
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Delta One Trader — Buy-Side London 2-5 Years’ Experience](https://www.reed.co.uk/jobs/delta-one-trader--buy-side-london-2-5-years-experience/57725896) | eFinancialCareers | London | ✅ |
+| 2027-01-01 | [Quantitative Finance Forecasting Analyst](https://www.linkedin.com/jobs/view/quantitative-finance-forecasting-analyst-at-alignerr-4507874031) | Alignerr | United Kingdom | ❔ |
 | — | [Consultor/a de Riesgo de Crédito](https://careers.ey.com/ey/job/Barcelona-Consultora-de-Riesgo-de-Cr%C3%A9dito-08017/1469956033/) | EY |  | ✅ |
 | 2026-12-31 | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127955943) | Blue Arrow Ltd. Glasgow | Glasgow Area, Scotland | ❔ |
 | — | [Python Quantitative Researcher - FX- Multi-Asset Class Systematic Trading](https://www.reed.co.uk/jobs/python-quantitative-researcher-fx-multi-asset-class-systematic-trading/57721881) | eFinancialCareers | London | ✅ |
@@ -2692,10 +2699,11 @@ Everything matched so far, newest first within each CV: [Finance (1074)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>111 roles taken off the list because the firm closed the posting</summary>
+<summary>105 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 23:50 | Trainee Fund Accountant | Aztec Group |
 | Fri 1 Jan, 20:36 | Financial Control, Accountant | ClearBank |
 | Fri 1 Jan, 17:36 | Fund Accountant, Macro Hedge Fund | OCR Alpha |
 | Fri 1 Jan, 17:35 | Investment Grade Credit Analyst - European/Global Corporates | Berkeley Croft |
@@ -2800,12 +2808,5 @@ Everything matched so far, newest first within each CV: [Finance (1074)](#financ
 | Sat 26 Dec, 06:04 | Prime Finance Trader | Citi |
 | Sat 26 Dec, 06:03 | Junior Commercial Analyst | Booker |
 | Sat 26 Dec, 00:11 | Credit Risk Modeller - Permanent | Collective.work |
-| Fri 25 Dec, 23:20 | Portfolio Financing and Optimization Trader | Citi |
-| Fri 25 Dec, 23:20 | Finance Business Partner | Believ |
-| Fri 25 Dec, 23:19 | 2027 Graduate Talent Program - Global Banking DCM - London | UBS |
-| Fri 25 Dec, 23:18 | Fund Accountant | Saltgate |
-| Fri 25 Dec, 23:18 | Assistant Fund Accountant | Langham Hall |
-| Fri 25 Dec, 23:18 | Financial Planning & Analysis Accountant | Knights |
-| Fri 25 Dec, 23:18 | FP&A Analyst | s1jobs |
 
 </details>
