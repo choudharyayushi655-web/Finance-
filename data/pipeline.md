@@ -3158,5 +3158,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-tokio-marine-kiln-4491868827 | Tokio Marine Kiln | Third Party Risk Analyst | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-associate-%E2%80%93-pan-european-real-estate-private-equity-spanish-speaker-at-aviary-consulting-4507590891 | Aviary Consulting | Investment Analyst / Associate – Pan-European Real Estate Private Equity (Spanish Speaker) | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-samworth-brothers-4507801243 | Samworth Brothers | Assistant Management Accountant | Leicester, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781 | Superdrug | Finance Analyst Trading | Croydon, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed

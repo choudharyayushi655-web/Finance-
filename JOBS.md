@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 22:25** (UK time) · **1848 open roles** at 871 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 00:50** (UK time) · **1849 open roles** at 872 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,52 +10,39 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 22:21** · hourly scan · checked 204 boards · **4 new roles**
+**Fri 1 Jan, 00:47** · hourly scan · checked 204 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Finance Analyst - Estates](https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284) | Whitbread | Dunstable, England, United Kingdom | ✅ |
-| 2026-12-31 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-samworth-brothers-4507801243) | Samworth Brothers | Leicester, England, United Kingdom | ❔ |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-31 | [Third Party Risk Analyst](https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-tokio-marine-kiln-4491868827) | Tokio Marine Kiln | London Area, United Kingdom | ✅ |
-
-### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Investment Analyst / Associate – Pan-European Real Estate Private Equity (Spanish Speaker)](https://www.linkedin.com/jobs/view/investment-analyst-associate-%E2%80%93-pan-european-real-estate-private-equity-spanish-speaker-at-aviary-consulting-4507590891) | Aviary Consulting | London Area, United Kingdom | ❔ |
+| 2027-01-01 | [Finance Analyst Trading](https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781) | Superdrug | Croydon, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (124 matching)
+**Finance (FP&A) CV** (123 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-multiverse-4499185519) · Multiverse · London Area, United Kingdom · posted 2026-12-11 · ✅
 
-**Credit CV** (45 matching)
+**Credit CV** (44 matching)
 
 1. [Commercial Credit Risk Analyst](https://www.linkedin.com/jobs/view/commercial-credit-risk-analyst-at-navan-4500292837) · Navan · London, England, United Kingdom · posted 2026-12-31 · ✅
 2. [Wholesale Credit Risk – EMEA Emerging Markets - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-12-18 · ✅
 
-**Equity CV** (16 matching)
+**Equity CV** (14 matching)
 
 1. [Equity Research Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544) · Rothschild & Co · London · posted 2026-12-17 · ✅
 2. [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-michael-page-4505179635) · Michael Page · City Of London, England, United Kingdom · posted 2026-12-22 · ✅
 
-**Investment (IB / PE) CV** (42 matching)
+**Investment (IB / PE) CV** (40 matching)
 
 1. [Analyst, Leveraged Finance Capital Markets](https://www.linkedin.com/jobs/view/analyst-leveraged-finance-capital-markets-at-wells-fargo-4501778628) · Wells Fargo · City Of London, England, United Kingdom · posted 2026-12-13 · ✅
 2. [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864) · Houlihan Lokey · London, UK · posted 2026-12-18 · ✅
 
-**Consulting CV** (13 matching)
+**Consulting CV** (12 matching)
 
 1. [Credit Risk Strategy Analyst](https://www.linkedin.com/jobs/view/credit-risk-strategy-analyst-at-barclays-4499182424) · Barclays · London, England, United Kingdom · posted 2026-12-11 · ✅
 2. [Interim Corporate Strategy Associate (12 month FTC)](https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031) · Jupiter Asset Management · London Area, United Kingdom · posted 2026-12-26 · ✅
@@ -65,7 +52,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Real Estate Finance Associate](https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862) · Fiduciam · Greater London, England, United Kingdom · posted 2026-12-30 · ✅
 2. [Portfolio Analyst Real Estate - PSD](https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070) · eFinancialCareers · London · posted 2026-12-17 · ✅
 
-**Fund CV (written for India; tweak the header for UK roles)** (9 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (8 matching)
 
 1. [Finance Analyst – Portfolio Monitoring & Valuations](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680) · Goodman Masson · London Area, United Kingdom · posted 2026-12-15 · ✅
 2. [Trainee Fund Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146) · Aztec Group · Southampton · posted 2026-12-16 · ✅
@@ -73,6 +60,19 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
+
+### Friday 1 January
+
+<details>
+<summary><b>00:47</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2027-01-01 | [Finance Analyst Trading](https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781) | Superdrug | Croydon, England, United Kingdom | ❔ |
+
+</details>
 
 ### Thursday 31 December
 
@@ -811,31 +811,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Thursday 24 December
-
-<sub>Nothing new at: 23:33</sub>
-
-<details>
-<summary><b>23:20</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Investment Executive, Leading Mid-Market Private Equity, London, UK](https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351) | PER | London, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1070)](#finance-fpa-cv-1070) · [Credit (226)](#credit-cv-226) · [Equity (76)](#equity-cv-76) · [Investment (161)](#investment-ib--pe-cv-161) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (217)](#other-fits-no-cv-closely-may-still-be-worth-a-look-217)
+Everything matched so far, newest first within each CV: [Finance (1071)](#finance-fpa-cv-1071) · [Credit (226)](#credit-cv-226) · [Equity (76)](#equity-cv-76) · [Investment (161)](#investment-ib--pe-cv-161) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (217)](#other-fits-no-cv-closely-may-still-be-worth-a-look-217)
 
-### Finance (FP&A) CV: 1070
+### Finance (FP&A) CV: 1071
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2027-01-01 | [Finance Analyst Trading](https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781) | Superdrug | Croydon, England, United Kingdom | ❔ |
 | 2026-12-31 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-radius-4507571965) | Radius | Crewe, England, United Kingdom | ✅ |
 | 2026-12-31 | [Graduate FP&A Analyst](https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-tracsis-4507595685) | Tracsis | Leeds, England, United Kingdom | ✅ |
 | 2026-12-31 | [Finance Analyst - Estates](https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284) | Whitbread | Dunstable, England, United Kingdom | ✅ |
@@ -2723,7 +2707,7 @@ Everything matched so far, newest first within each CV: [Finance (1070)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>117 roles taken off the list because the firm closed the posting</summary>
+<summary>112 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2839,10 +2823,5 @@ Everything matched so far, newest first within each CV: [Finance (1070)](#financ
 | Fri 25 Dec, 11:14 | Finance Analyst | De Beers Group |
 | Fri 25 Dec, 06:17 | Interim Syndicate Accountant | Grant Thornton UK |
 | Fri 25 Dec, 03:31 | Management Accountant | Destination Sport |
-| Thu 24 Dec, 23:37 | Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required) | Rothschild & Co |
-| Thu 24 Dec, 23:36 | European Graduate Programme - Finance United Kingdom | BOC UK & Ireland |
-| Thu 24 Dec, 23:33 | Commercial Finance Analyst - Global Travel Retail | William Grant & Sons |
-| Thu 24 Dec, 23:33 | Financial Planning Analyst | BNP Paribas Personal Finance |
-| Thu 24 Dec, 23:22 | Financial Reporting Associate | BHP, Chartered Accountants |
 
 </details>

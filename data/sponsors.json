@@ -6117,6 +6117,11 @@
    "register_name": "Super Payments Ltd",
    "match": "exact"
   },
+  "Superdrug": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Surrey County Council": {
    "licensed": true,
    "register_name": "Surrey County Council",
