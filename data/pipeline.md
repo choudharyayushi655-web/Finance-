@@ -3189,5 +3189,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/french-speaking-investment-banking-m-a-generalist-analyst-associate/57725698 | eFinancialCareers | French speaking Investment Banking M&A Generalist Analyst & Associate | London | posted: 2027-01-01 | note: via Reed
 - [ ] https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700 | S1Jobs | Web Survey Associate Equity Research | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127959213 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-change-recruitment-4506026997 | Change Recruitment | Financial Analyst | Edinburgh, Scotland, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321 | Knight Frank | Client Accountant | Leeds | Greater Leeds Area | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-change-recruitment-4506048129 | Change Recruitment | Accountant | Edinburgh, Scotland, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57727871 | Robert Half | Assistant Management Accountant | Bristol, Avon | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127960315 | Office Angels Limited | Assistant Accountant | Aberdeen Area, Scotland | posted: 2026-12-31 | note: via S1Jobs
 
 ## Processed
