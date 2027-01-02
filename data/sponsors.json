@@ -5427,6 +5427,11 @@
    "register_name": "INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED",
    "match": "exact"
   },
+  "RecruitmentService.uk": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Reed": {
    "licensed": false,
    "register_name": null,

@@ -3197,5 +3197,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-at-neuberger-4507150043 | Neuberger | Portfolio Analyst | London Area, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/2027-banking-lending-trading-within-wealth-management-graduate-programme-at-targetjobs-uk-4507143615 | targetjobs UK | 2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme | London Area, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-remote-at-crossing-hurdles-4492145807 | Crossing Hurdles | Investment Analyst | Remote | United Kingdom | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-s1jobs-4507983884 | s1jobs | Treasury Assistant | Inverurie, Scotland, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/part-qualified-accountant-acca-cima-aca/57727927 | RecruitmentService.uk | Part-Qualified Accountant (ACCA / CIMA / ACA) | London | note: via Reed
 
 ## Processed

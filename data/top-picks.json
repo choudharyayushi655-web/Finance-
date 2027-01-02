@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:59:49.842Z",
+ "generated_at": "2027-01-02T20:12:53.004Z",
  "order": [
   "finance",
   "credit",
@@ -5753,11 +5753,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/real-time-risk-analyst-in-play-at-entain-4499873105": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/m-a-associate-at-carlsquare-4498491344": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -6967,11 +6962,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/restructuring-analyst-investment-banking-at-eaton-recruitment-4500725786": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-treasury-at-heathrow-4500737967": {
    "id": "finance",
@@ -9592,6 +9582,16 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/treasury-assistant-at-s1jobs-4507983884": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/part-qualified-accountant-acca-cima-aca/57727927": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
   }
  }
 }

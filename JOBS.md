@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 15:59** (UK time) · **1869 open roles** at 879 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 20:12** (UK time) · **1869 open roles** at 879 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 15:56** · hourly scan · checked 204 boards · **2 new roles**
+**Sat 2 Jan, 20:08** · hourly scan · checked 204 boards · **2 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2027-01-02 | [2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme](https://www.linkedin.com/jobs/view/2027-banking-lending-trading-within-wealth-management-graduate-programme-at-targetjobs-uk-4507143615) | targetjobs UK | London Area, United Kingdom | ❔ |
-
-### Equity CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2027-01-02 | [Portfolio Analyst](https://www.linkedin.com/jobs/view/portfolio-analyst-at-neuberger-4507150043) | Neuberger | London Area, United Kingdom | ❔ |
+| 2027-01-02 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-s1jobs-4507983884) | s1jobs | Inverurie, Scotland, United Kingdom | ❔ |
+| — | [Part-Qualified Accountant (ACCA / CIMA / ACA)](https://www.reed.co.uk/jobs/part-qualified-accountant-acca-cima-aca/57727927) | RecruitmentService.uk | London | ❔ |
 
 ## Top picks for each CV
 
@@ -68,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<details>
+<summary><b>20:08</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2027-01-02 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-s1jobs-4507983884) | s1jobs | Inverurie, Scotland, United Kingdom | ❔ |
+| — | [Part-Qualified Accountant (ACCA / CIMA / ACA)](https://www.reed.co.uk/jobs/part-qualified-accountant-acca-cima-aca/57727927) | RecruitmentService.uk | London | ❔ |
+
+</details>
 
 <details>
 <summary><b>15:56</b> · hourly scan · <b>2 new</b> → Credit 1 · Equity 1</summary>
@@ -787,51 +794,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 21:59, 20:33</sub>
 
-<details>
-<summary><b>18:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ballymore-4498564908) | Ballymore | London, England, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>16:44</b> · hourly scan · <b>3 new</b> → Finance 1 · Consulting 1 · Fund 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Interim Corporate Strategy Associate (12 month FTC)](https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [MSFS Fund Accountant – Analyst](https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1083)](#finance-fpa-cv-1083) · [Credit (227)](#credit-cv-227) · [Equity (79)](#equity-cv-79) · [Investment (161)](#investment-ib--pe-cv-161) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (220)](#other-fits-no-cv-closely-may-still-be-worth-a-look-220)
+Everything matched so far, newest first within each CV: [Finance (1085)](#finance-fpa-cv-1085) · [Credit (226)](#credit-cv-226) · [Equity (79)](#equity-cv-79) · [Investment (160)](#investment-ib--pe-cv-160) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (220)](#other-fits-no-cv-closely-may-still-be-worth-a-look-220)
 
-### Finance (FP&A) CV: 1083
+### Finance (FP&A) CV: 1085
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2027-01-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-change-recruitment-4506026997) | Change Recruitment | Edinburgh, Scotland, United Kingdom | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57727871) | Robert Half | Bristol, Avon | ✅ |
+| 2027-01-02 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-s1jobs-4507983884) | s1jobs | Inverurie, Scotland, United Kingdom | ❔ |
 | 2027-01-02 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-change-recruitment-4506048129) | Change Recruitment | Edinburgh, Scotland, United Kingdom | ❔ |
+| — | [Part-Qualified Accountant (ACCA / CIMA / ACA)](https://www.reed.co.uk/jobs/part-qualified-accountant-acca-cima-aca/57727927) | RecruitmentService.uk | London | ❔ |
 | — | [Practice trained Accountant opening with successful independent firm](https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037) | Reed | Ipswich, Suffolk | ❔ |
 | 2027-01-01 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873) | Realise HR | Carlisle, England, United Kingdom | ❔ |
 | 2027-01-01 | [Finance Analyst Trading](https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781) | Superdrug | Croydon, England, United Kingdom | ❔ |
@@ -1913,7 +1888,7 @@ Everything matched so far, newest first within each CV: [Finance (1083)](#financ
 | 2026-10-22 | [Management Accountant - 12 month FTC](https://jobs.lever.co/octoenergy/edae3d41-b2d3-42b0-93e2-eb582e9aeeb2) | Octopus Energy | London (GB) | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 227
+### Credit CV: 226
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2008,7 +1983,6 @@ Everything matched so far, newest first within each CV: [Finance (1083)](#financ
 | 2026-12-09 | [Credit Support Specialist](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Support-Specialist_JR_10042682-1) | Ayvens | Bristol CEC | ✅ |
 | — | [Credit Research Analyst - Commodities Sector - Hedge Fund - eFinancialCareers](https://www.reed.co.uk/jobs/credit-research-analyst-commodities-sector-hedge-fund-efinancialcareers/57659767) | eFinancialCareers | London | ✅ |
 | 2026-12-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345) | ICE | London, England, United Kingdom | ✅ |
-| 2026-12-08 | [Real time Risk Analyst - In Play](https://www.linkedin.com/jobs/view/real-time-risk-analyst-in-play-at-entain-4499873105) | Entain | London, England, United Kingdom | ❔ |
 | — | [Corporate Banking Associate - Technology, Media & Telecommunications - Citi](https://www.reed.co.uk/jobs/corporate-banking-associate-technology-media-telecommunications-citi/57661099) | eFinancialCareers | London | ✅ |
 | 2026-12-08 | [Credit Officer (Western Europe/NAM Public Sector)](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Western-Europe-NAM-Public-Sector-Credit-Officer---VP_261011320) | Citi | London United Kingdom | ✅ |
 | — | [Credit Officer Western Europe/NAM Public Sector - Citi](https://www.reed.co.uk/jobs/credit-officer-western-europe-nam-public-sector-citi/57663171) | eFinancialCareers | London | ✅ |
@@ -2229,7 +2203,7 @@ Everything matched so far, newest first within each CV: [Finance (1083)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 161
+### Investment (IB / PE) CV: 160
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2275,7 +2249,6 @@ Everything matched so far, newest first within each CV: [Finance (1083)](#financ
 | 2026-12-16 | [Investment Associate - Tier 1 Growth & Private Equity](https://www.linkedin.com/jobs/view/investment-associate-tier-1-growth-private-equity-at-brock-decker-4503206207) | Brock & Decker | London Area, United Kingdom | ❔ |
 | — | [Investment Banking Associate - Financial Sponsors Financial & Strategic Investors Group - Citi](https://www.reed.co.uk/jobs/investment-banking-associate-financial-sponsors-financial-strategic-investors-group-citi/57690859) | eFinancialCareers | London | ✅ |
 | 2026-12-16 | [Associate, Capital Markets Risk](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/London-Greater-London/Associate--Capital-Markets-Risk_R267540) | BlackRock | London, Greater London | ✅ |
-| 2026-12-15 | [Restructuring Analyst - Investment Banking](https://www.linkedin.com/jobs/view/restructuring-analyst-investment-banking-at-eaton-recruitment-4500725786) | Eaton Recruitment | London Area, United Kingdom | ❔ |
 | 2026-12-15 | [Investment Banking Associate I - Chemicals](https://www.linkedin.com/jobs/view/investment-banking-associate-i-chemicals-at-raymond-james-4502703454) | Raymond James | London Area, United Kingdom | ✅ |
 | 2026-12-15 | [M&A AI Analyst (Recent Graduates)](https://www.linkedin.com/jobs/view/m-a-ai-analyst-recent-graduates-at-vela-software-4502748084) | Vela Software | City Of Bristol, England, United Kingdom | ❔ |
 | 2026-12-15 | [M&A Healthcare](https://www.linkedin.com/jobs/view/m-a-healthcare-at-cmc-consulting-ltd-4500705405) | CMC Consulting Ltd | London Area, United Kingdom | ❔ |
@@ -2737,10 +2710,12 @@ Everything matched so far, newest first within each CV: [Finance (1083)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>100 roles taken off the list because the firm closed the posting</summary>
+<summary>97 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 20:12 | Real time Risk Analyst - In Play | Entain |
+| Sat 2 Jan, 20:09 | Restructuring Analyst - Investment Banking | Eaton Recruitment |
 | Sat 2 Jan, 15:59 | Junior Group Accountant- Finalist | Secret Escapes |
 | Sat 2 Jan, 15:58 | Assistant Accountant (12 month FTC) | MS Amlin |
 | Sat 2 Jan, 15:57 | Finance Analyst | ACCA Careers |
@@ -2836,10 +2811,5 @@ Everything matched so far, newest first within each CV: [Finance (1083)](#financ
 | Sun 27 Dec, 00:13 | Valuations Analyst (Graduate Scheme) ACA | targetjobs UK |
 | Sat 26 Dec, 22:01 | Commercial Analyst | Perigus Energy |
 | Sat 26 Dec, 21:59 | Portfolio Management Analyst - Graduate | targetjobs UK |
-| Sat 26 Dec, 18:16 | Financial Controller (12 Months Fixed Term Contract) | BNP Paribas Asset Management |
-| Sat 26 Dec, 18:16 | Reporting Accountant | CBRE |
-| Sat 26 Dec, 18:15 | Investment Operations Analyst | Barclays |
-| Sat 26 Dec, 16:47 | Management Accountant | Wolseley Group |
-| Sat 26 Dec, 16:47 | Financial Control Accountant | ACCA Careers |
 
 </details>
