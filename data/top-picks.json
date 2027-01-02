@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:55:53.638Z",
+ "generated_at": "2027-01-02T06:39:31.691Z",
  "order": [
   "finance",
   "credit",
@@ -9551,6 +9551,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 24
   }
  }
 }

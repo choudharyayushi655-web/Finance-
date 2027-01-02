@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1464 firms checked, 669 matched, 795 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1465 firms checked, 669 matched, 796 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (795)
+## Not found (796)
 
 - 93 MGMT
 - AAA Global
@@ -594,6 +594,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
 - Reading Industrial Pertemps
+- Realise HR
 - Reckitt
 - Recruiit
 - RecruitME

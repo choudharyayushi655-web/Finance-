@@ -3185,5 +3185,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/system-accountant-autorek-at-gallagher-4501356480 | Gallagher | System Accountant-Autorek | Glasgow, Scotland, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-systems-accountant-at-jss-4505791780 | JSS | Finance Systems Accountant | London Area, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037 | Reed | Practice trained Accountant opening with successful independent firm | Ipswich, Suffolk | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873 | Realise HR | Commercial Finance Business Partner | Carlisle, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed

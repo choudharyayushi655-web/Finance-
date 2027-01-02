@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 01:55** (UK time) · **1861 open roles** at 875 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 06:39** (UK time) · **1862 open roles** at 876 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,23 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 01:53** · hourly scan · checked 204 boards · **6 new roles**
+**Sat 2 Jan, 06:35** · hourly scan · checked 204 boards · **1 new role**
 
-### Finance (FP&A) CV: 5
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2027-01-01 | [Finance Business Partner - RMS](https://www.linkedin.com/jobs/view/finance-business-partner-rms-at-senceive-4492048163) | Senceive | Milton Keynes, England, United Kingdom | ❔ |
-| 2027-01-01 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-at-savills-4499726016) | Savills | Manchester, England, United Kingdom | ✅ |
-| 2027-01-01 | [Finance Systems Accountant](https://www.linkedin.com/jobs/view/finance-systems-accountant-at-jss-4505791780) | JSS | London Area, United Kingdom | ❔ |
-| 2027-01-01 | [System Accountant-Autorek](https://www.linkedin.com/jobs/view/system-accountant-autorek-at-gallagher-4501356480) | Gallagher | Glasgow, Scotland, United Kingdom | ❔ |
-| — | [Practice trained Accountant opening with successful independent firm](https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037) | Reed | Ipswich, Suffolk | ❔ |
-
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2027-01-01 | [Mergers & Acquisitions (M&A) & Financial Analyst (Remote)](https://www.linkedin.com/jobs/view/mergers-acquisitions-m-a-financial-analyst-remote-at-lsa-london-success-academy-4507893706) | LSA : London Success Academy | United Kingdom | ❔ |
+| 2027-01-01 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873) | Realise HR | Carlisle, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -72,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<details>
+<summary><b>06:35</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2027-01-01 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873) | Realise HR | Carlisle, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>01:53</b> · hourly scan · <b>6 new</b> → Finance 5 · Investment 1</summary>
@@ -791,17 +792,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 06:03, 03:28</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1080)](#finance-fpa-cv-1080) · [Credit (226)](#credit-cv-226) · [Equity (77)](#equity-cv-77) · [Investment (160)](#investment-ib--pe-cv-160) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (219)](#other-fits-no-cv-closely-may-still-be-worth-a-look-219)
+Everything matched so far, newest first within each CV: [Finance (1081)](#finance-fpa-cv-1081) · [Credit (226)](#credit-cv-226) · [Equity (77)](#equity-cv-77) · [Investment (160)](#investment-ib--pe-cv-160) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (219)](#other-fits-no-cv-closely-may-still-be-worth-a-look-219)
 
-### Finance (FP&A) CV: 1080
+### Finance (FP&A) CV: 1081
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Practice trained Accountant opening with successful independent firm](https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037) | Reed | Ipswich, Suffolk | ❔ |
+| 2027-01-01 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873) | Realise HR | Carlisle, England, United Kingdom | ❔ |
 | 2027-01-01 | [Finance Analyst Trading](https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781) | Superdrug | Croydon, England, United Kingdom | ❔ |
 | 2027-01-01 | [Finance Analyst (12-Month FTC) - Telford](https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-telford-at-kraft-heinz-4491857751) | Kraft Heinz | Telford, England, United Kingdom | ❔ |
 | 2027-01-01 | [Site Finance Business Partner 12 Months FTC](https://www.linkedin.com/jobs/view/site-finance-business-partner-12-months-ftc-at-pepsico-4491643416) | PepsiCo | Brigg, England, United Kingdom | ✅ |
@@ -2701,7 +2701,7 @@ Everything matched so far, newest first within each CV: [Finance (1080)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>105 roles taken off the list because the firm closed the posting</summary>
+<summary>102 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2807,8 +2807,5 @@ Everything matched so far, newest first within each CV: [Finance (1080)](#financ
 | Sat 26 Dec, 13:19 | Financial Reporting and Analysis Analyst | Gowling WLG |
 | Sat 26 Dec, 13:19 | Global Graduate Programme 2027: Finance | BAT |
 | Sat 26 Dec, 10:45 | Finance Analyst / Specialist | NHS National Services Scotland |
-| Sat 26 Dec, 06:05 | Management Accountant | Debenhams Group |
-| Sat 26 Dec, 06:04 | Prime Finance Trader | Citi |
-| Sat 26 Dec, 06:03 | Junior Commercial Analyst | Booker |
 
 </details>
