@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:42:39.118Z",
+ "generated_at": "2027-01-02T15:59:49.842Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 127,
+   "matching": 126,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -399,11 +399,6 @@
    "score": 15
   },
   "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Reinsurance-Pricing-Analyst_RQ14184": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Assistant-Accountant--12-month-FTC-_RQ14025": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
@@ -4307,11 +4302,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-acca-careers-4496022637": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-balfour-beatty-plc-4494203887": {
    "id": "finance",
@@ -9113,11 +9103,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9597,6 +9582,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-analyst-at-neuberger-4507150043": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/2027-banking-lending-trading-within-wealth-management-graduate-programme-at-targetjobs-uk-4507143615": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
   }
  }
 }

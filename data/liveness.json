@@ -371,7 +371,7 @@
  },
  "https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate---Corporate-Finance--Business-Services-M-A-_R3635": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:08Z"
+  "checked_at": "2027-01-02T15:57:12Z"
  },
  "https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate---Corporate-Finance--Healthcare-_R3638": {
   "status": "closed",
@@ -387,7 +387,7 @@
  },
  "https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Financial-Analyst---Corporate-Finance--Healthcare-_R3620": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:25Z"
+  "checked_at": "2027-01-02T15:57:29Z"
  },
  "https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Senior-Associate---Corporate-Finance--Technology-M-A-_R3381": {
   "status": "closed",
@@ -415,31 +415,33 @@
  },
  "https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate--Portfolio-Valuation-and-Fund-Advisory--Structured-Products----London_R3216": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:25Z"
+  "checked_at": "2027-01-02T15:57:29Z"
  },
  "https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Experienced-Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory--Structured-Products----London_R3225": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:25Z"
+  "checked_at": "2027-01-02T15:57:29Z"
  },
  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:05Z"
+  "checked_at": "2027-01-02T15:58:12Z"
  },
  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Reinsurance-Pricing-Analyst_RQ14184": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:08Z"
+  "checked_at": "2027-01-02T15:58:15Z"
  },
  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Assistant-Accountant--12-month-FTC-_RQ14025": {
-  "status": "live",
-  "checked_at": "2027-01-01T00:49:08Z"
+  "status": "closed",
+  "checked_at": "2027-01-02T15:58:16Z",
+  "closed_at": "2027-01-02T15:58:16Z",
+  "reason": "Workday CXS answers 403 S22 — posting withdrawn"
  },
  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Investment-Analyst_RQ13445": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:15Z"
+  "checked_at": "2027-01-02T15:58:22Z"
  },
  "https://pwc.wd3.myworkdayjobs.com/global_campus_careers/job/Associate---Advisory-Deals---Transaction-Services_552862WD": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:22Z"
+  "checked_at": "2027-01-02T15:58:29Z"
  },
  "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Derby/Quantum-Computational-Science-Specialist_JR6155409-1": {
   "status": "closed",
@@ -1507,7 +1509,7 @@
  },
  "https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:40Z"
+  "checked_at": "2027-01-02T15:57:47Z"
  },
  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Single-Stock-Trader_261009084-1": {
   "status": "closed",
@@ -1517,15 +1519,15 @@
  },
  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210616021": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:43Z"
+  "checked_at": "2027-01-02T15:57:48Z"
  },
  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808268": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:43Z"
+  "checked_at": "2027-01-02T15:57:48Z"
  },
  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808312": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:44Z"
+  "checked_at": "2027-01-02T15:57:50Z"
  },
  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-gleeson-recruitment-group-4489454826": {
   "status": "closed",
@@ -2355,7 +2357,7 @@
  },
  "https://www.linkedin.com/jobs/view/equities-quantitative-researcher-at-point-one-hedge-fund-talent-4467720194": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:48:43Z"
+  "checked_at": "2027-01-02T15:57:50Z"
  },
  "https://www.linkedin.com/jobs/view/investment-banking-m-a-fig-analyst-entry-level-at-selby-jennings-4490734348": {
   "status": "closed",
@@ -2645,11 +2647,11 @@
  },
  "https://www.linkedin.com/jobs/view/investment-banking-division-fig-benelux-associate-at-morgan-stanley-4437562989": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:00Z"
+  "checked_at": "2027-01-02T15:58:08Z"
  },
  "https://www.linkedin.com/jobs/view/project-cost-accountant-project-controls-energy-projects-at-turner-townsend-4438324549": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:04Z"
+  "checked_at": "2027-01-02T15:58:11Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-tala-4489392620": {
   "status": "closed",
@@ -3229,11 +3231,11 @@
  },
  "https://job-boards.greenhouse.io/drweng/jobs/8392316": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:04Z"
+  "checked_at": "2027-01-02T15:58:11Z"
  },
  "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/United-Kingdom---Sunbury/M-A-Partner_RQ116396-2": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:49:04Z"
+  "checked_at": "2027-01-02T15:58:12Z"
  },
  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400097174": {
   "status": "closed",
@@ -3249,7 +3251,7 @@
  },
  "https://www.linkedin.com/jobs/view/financial-analyst-at-jss-4490889361": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:07Z"
+  "checked_at": "2027-01-02T15:58:15Z"
  },
  "https://www.linkedin.com/jobs/view/financial-analyst-at-culina-4492009624": {
   "status": "closed",
@@ -3259,7 +3261,7 @@
  },
  "https://www.linkedin.com/jobs/view/analyst-associate-real-estate-debt-at-gic-4481890972": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:11Z"
+  "checked_at": "2027-01-02T15:58:18Z"
  },
  "https://www.linkedin.com/jobs/view/credit-analyst-at-octus-4474602560": {
   "status": "closed",
@@ -3275,7 +3277,7 @@
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-fixed-income-at-lgps-central-4491831487": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:14Z"
+  "checked_at": "2027-01-02T15:58:22Z"
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-at-alexander-chapman-4492041100": {
   "status": "closed",
@@ -4001,7 +4003,7 @@
  },
  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-giacom-4492802795": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:18Z"
+  "checked_at": "2027-01-02T15:58:25Z"
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-m-a-skillset-wanted-for-real-estate-pe-fund-at-caravel-4491945947": {
   "status": "closed",
@@ -4017,7 +4019,7 @@
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-imultiply-4483435628": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:21Z"
+  "checked_at": "2027-01-02T15:58:29Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-junior-financial-controller-at-cooper-parry-finance-recruitment-4492950018": {
   "status": "closed",
@@ -4033,7 +4035,7 @@
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-vertu-motors-plc-4492819352": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:25Z"
+  "checked_at": "2027-01-02T15:58:32Z"
  },
  "https://www.linkedin.com/jobs/view/group-international-fp-a-analyst-at-pret-a-manger-4492839726": {
   "status": "live",
@@ -4155,7 +4157,7 @@
  },
  "https://landsecurities.wd3.myworkdayjobs.com/landseccareers/job/London/Finance-Analyst---Leasing--Retail-_R0003893": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:49:25Z"
+  "checked_at": "2027-01-02T15:58:33Z"
  },
  "https://www.linkedin.com/jobs/view/operations-risk-analyst-at-goodlord-4492848742": {
   "status": "closed",
@@ -5231,7 +5233,7 @@
  },
  "https://www.linkedin.com/jobs/view/finance-uk-europe-financial-accountant-based-in-london-at-nuveen-a-tiaa-company-4486500562": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:08Z"
+  "checked_at": "2027-01-02T15:57:15Z"
  },
  "https://www.linkedin.com/jobs/view/operations-accountant-at-mackie-myers-4493833531": {
   "status": "closed",
@@ -5247,7 +5249,7 @@
  },
  "https://www.linkedin.com/jobs/view/management-accountant-thg-fulfil-at-thg-ingenuity-4476465784": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:36Z"
+  "checked_at": "2027-01-02T15:57:43Z"
  },
  "https://www.linkedin.com/jobs/view/commercial-operations-accountant-at-hw-finance-4493810493": {
   "status": "closed",
@@ -5269,7 +5271,7 @@
  },
  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Finance-Business-Partner_184014-3": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:49:21Z"
+  "checked_at": "2027-01-02T15:58:29Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-hsl-compliance-4495061100": {
   "status": "closed",
@@ -5444,8 +5446,10 @@
   "reason": "LinkedIn shows \"No longer accepting applications\" and no apply control"
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-at-acca-careers-4496022637": {
-  "status": "live",
-  "checked_at": "2027-01-01T00:48:11Z"
+  "status": "closed",
+  "checked_at": "2027-01-02T15:57:19Z",
+  "closed_at": "2027-01-02T15:57:19Z",
+  "reason": "LinkedIn shows \"No longer accepting applications\" and no apply control"
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-acca-careers-4496029436": {
   "status": "closed",
@@ -5467,11 +5471,11 @@
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-balfour-beatty-plc-4494203887": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:29Z"
+  "checked_at": "2027-01-02T15:57:36Z"
  },
  "https://www.linkedin.com/jobs/view/corporate-credit-research-analyst-at-bank-of-america-4488008532": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:32Z"
+  "checked_at": "2027-01-02T15:57:40Z"
  },
  "https://www.linkedin.com/jobs/view/trainee-accountant-at-gen-ii-fund-services-4486224795": {
   "status": "closed",
@@ -5481,7 +5485,7 @@
  },
  "https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-vml-4495819858": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:35Z"
+  "checked_at": "2027-01-02T15:58:43Z"
  },
  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918": {
   "status": "closed",
@@ -6129,7 +6133,7 @@
  },
  "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Finance-Business-Partner---6-month-FTC_R1211": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:48:44Z"
+  "checked_at": "2027-01-02T15:57:51Z"
  },
  "https://www.linkedin.com/jobs/view/junior-finance-analyst-at-bauer-media-group-4495407662": {
   "status": "closed",
@@ -6139,7 +6143,7 @@
  },
  "https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:46Z"
+  "checked_at": "2027-01-02T15:57:54Z"
  },
  "https://www.linkedin.com/jobs/view/m-a-associate-tmt-at-robertson-wright-4498234734": {
   "status": "closed",
@@ -6149,11 +6153,11 @@
  },
  "https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:50Z"
+  "checked_at": "2027-01-02T15:57:57Z"
  },
  "https://www.linkedin.com/jobs/view/fund-accounting-specialist-at-deutsche-asset-management-4498156085": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:53Z"
+  "checked_at": "2027-01-02T15:58:01Z"
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-at-west-of-england-mayoral-combined-authority-4498272147": {
   "status": "live",
@@ -6435,7 +6439,7 @@
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-north-4498916463": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:39Z"
+  "checked_at": "2027-01-02T15:57:47Z"
  },
  "https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-booker-4494367989": {
   "status": "closed",
@@ -6657,7 +6661,7 @@
  },
  "https://www.linkedin.com/jobs/view/the-finance-pathway-of-impact-cipfa-trainee-accountant-at-buckinghamshire-council-4498497257": {
   "status": "live",
-  "checked_at": "2027-01-01T00:47:36Z"
+  "checked_at": "2027-01-02T15:56:44Z"
  },
  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-vni-finance-4499864051": {
   "status": "live",
@@ -7083,15 +7087,15 @@
  },
  "https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622": {
   "status": "live",
-  "checked_at": "2027-01-01T00:47:57Z"
+  "checked_at": "2027-01-02T15:57:05Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-accountant-hedge-fund-london-uk-at-vennbridge-4500839497": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:01Z"
+  "checked_at": "2027-01-02T15:57:08Z"
  },
  "https://www.linkedin.com/jobs/view/treasury-assistant-at-brewdog-4500132104": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:05Z"
+  "checked_at": "2027-01-02T15:57:12Z"
  },
  "https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-targetjobs-uk-4500152552": {
   "status": "closed",
@@ -7101,11 +7105,11 @@
  },
  "https://www.linkedin.com/jobs/view/financial-reporting-analysis-analyst-at-gowling-wlg-4501364956": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:39Z"
+  "checked_at": "2027-01-02T15:58:46Z"
  },
  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-multiverse-4499185519": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:42Z"
+  "checked_at": "2027-01-02T15:58:50Z"
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-at-filtronic-4501337987": {
   "status": "live",
@@ -7409,7 +7413,7 @@
  },
  "https://jobs.ashbyhq.com/allica-bank/a1d32b7a-9b62-4c37-b2c4-08e2c4365bc1": {
   "status": "live",
-  "checked_at": "2027-01-01T00:47:36Z"
+  "checked_at": "2027-01-02T15:56:44Z"
  },
  "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669": {
   "status": "closed",
@@ -7419,15 +7423,15 @@
  },
  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-the-green-recruitment-company-4501480167": {
   "status": "live",
-  "checked_at": "2027-01-01T00:47:40Z"
+  "checked_at": "2027-01-02T15:56:47Z"
  },
  "https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-softcat-4501466446": {
   "status": "live",
-  "checked_at": "2027-01-01T00:47:43Z"
+  "checked_at": "2027-01-02T15:56:51Z"
  },
  "https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-uk-4502629831": {
   "status": "live",
-  "checked_at": "2027-01-01T00:47:47Z"
+  "checked_at": "2027-01-02T15:56:54Z"
  },
  "https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-4502643173": {
   "status": "closed",
@@ -7443,11 +7447,11 @@
  },
  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-cooper-parry-finance-recruitment-4502653521": {
   "status": "live",
-  "checked_at": "2027-01-01T00:47:50Z"
+  "checked_at": "2027-01-02T15:56:58Z"
  },
  "https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-targetjobs-uk-4501426065": {
   "status": "live",
-  "checked_at": "2027-01-01T00:47:54Z"
+  "checked_at": "2027-01-02T15:57:01Z"
  },
  "https://www.linkedin.com/jobs/view/wealth-trainee-portfolio-management-at-rathbones-4500703939": {
   "status": "closed",
@@ -7463,43 +7467,43 @@
  },
  "https://www.linkedin.com/jobs/view/financial-analyst-at-lockheed-martin-4500719827": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:46Z"
+  "checked_at": "2027-01-02T15:58:53Z"
  },
  "https://www.linkedin.com/jobs/view/commercial-analyst-at-investigo-4502670601": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:53Z"
+  "checked_at": "2027-01-02T15:59:00Z"
  },
  "https://www.linkedin.com/jobs/view/credit-research-analyst-investment-grade-at-mason-blake-4501493763": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:56Z"
+  "checked_at": "2027-01-02T15:59:04Z"
  },
  "https://www.linkedin.com/jobs/view/structured-credit-associate-at-just-group-plc-4502676752": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:00Z"
+  "checked_at": "2027-01-02T15:59:07Z"
  },
  "https://www.linkedin.com/jobs/view/risk-analyst-at-kbr-inc-4503006214": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:03Z"
+  "checked_at": "2027-01-02T15:59:11Z"
  },
  "https://www.linkedin.com/jobs/view/automated-profiling-risk-analyst-at-entain-4502727691": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:07Z"
+  "checked_at": "2027-01-02T15:59:14Z"
  },
  "https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:10Z"
+  "checked_at": "2027-01-02T15:59:18Z"
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-real-estate-at-metis-search-4500743782": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:14Z"
+  "checked_at": "2027-01-02T15:59:21Z"
  },
  "https://www.linkedin.com/jobs/view/m-a-ai-analyst-recent-graduates-at-vela-software-4502748084": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:18Z"
+  "checked_at": "2027-01-02T15:59:25Z"
  },
  "https://www.linkedin.com/jobs/view/m-a-healthcare-at-cmc-consulting-ltd-4500705405": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:38Z"
+  "checked_at": "2027-01-02T15:59:46Z"
  },
  "https://www.linkedin.com/jobs/view/restructuring-analyst-investment-banking-at-eaton-recruitment-4500725786": {
   "status": "live",
@@ -7753,15 +7757,15 @@
  },
  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Corporate-Strategy-Consultant--Specialist_184674": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:26Z"
+  "checked_at": "2027-01-02T15:58:33Z"
  },
  "https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-llc-4502449794": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:28Z"
+  "checked_at": "2027-01-02T15:58:36Z"
  },
  "https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-uk-4502447970": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:32Z"
+  "checked_at": "2027-01-02T15:58:39Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-kingdom-services-group-ltd-4502421562": {
   "status": "live",
@@ -7903,7 +7907,7 @@
  },
  "https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-consultant%C2%A0-at-kainos-4504302004": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:25Z"
+  "checked_at": "2027-01-02T15:57:33Z"
  },
  "https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948": {
   "status": "live",
@@ -8075,15 +8079,15 @@
  },
  "https://www.linkedin.com/jobs/view/r2r-accountant-at-sse-plc-4504561556": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:15Z"
+  "checked_at": "2027-01-02T15:57:22Z"
  },
  "https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:18Z"
+  "checked_at": "2027-01-02T15:57:26Z"
  },
  "https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-boots-4504568233": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:22Z"
+  "checked_at": "2027-01-02T15:57:29Z"
  },
  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-x4-technology-4502857800": {
   "status": "unknown",
@@ -8311,11 +8315,11 @@
  },
  "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Belfast---Millennium-House/Post-Trade-Services---Risk-Associate_35148": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:49:46Z"
+  "checked_at": "2027-01-02T15:58:53Z"
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-all-about-food-ltd-4504427679": {
   "status": "live",
-  "checked_at": "2027-01-01T00:49:49Z"
+  "checked_at": "2027-01-02T15:58:57Z"
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714": {
   "status": "live",
@@ -8485,7 +8489,7 @@
  },
  "https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333": {
   "status": "live",
-  "checked_at": "2027-01-01T00:48:57Z"
+  "checked_at": "2027-01-02T15:58:04Z"
  },
  "https://www.linkedin.com/jobs/view/trainee-finance-business-partner-at-stellantis-4505212306": {
   "status": "live",
@@ -8731,23 +8735,25 @@
  },
  "https://www.linkedin.com/jobs/view/debt-advisory-associate-senior-associate-abl-at-alvarez-marsal-4499254341": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:21Z"
+  "checked_at": "2027-01-02T15:59:28Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-accountant-at-kate-john-associates-4506828651": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:24Z"
+  "checked_at": "2027-01-02T15:59:32Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-accountant-at-escape-recruitment-services-4503778226": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:28Z"
+  "checked_at": "2027-01-02T15:59:35Z"
  },
  "https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009": {
-  "status": "live",
-  "checked_at": "2027-01-01T00:50:31Z"
+  "status": "closed",
+  "checked_at": "2027-01-02T15:59:39Z",
+  "closed_at": "2027-01-02T15:59:39Z",
+  "reason": "LinkedIn shows \"No longer accepting applications\" and no apply control"
  },
  "https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792": {
   "status": "live",
-  "checked_at": "2027-01-01T00:50:35Z"
+  "checked_at": "2027-01-02T15:59:42Z"
  },
  "https://jobs.ashbyhq.com/fundingcircle/eed8a398-c8c4-4102-859c-8aefebb22122": {
   "status": "closed",
@@ -8819,7 +8825,7 @@
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-mediq-uk-4500017103": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:50:42Z"
+  "checked_at": "2027-01-02T15:59:49Z"
  },
  "https://www.linkedin.com/jobs/view/junior-credit-analyst-german-speaking-at-iwoca-4507368079": {
   "status": "unknown",
@@ -8903,11 +8909,11 @@
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-associate-%E2%80%93-pan-european-real-estate-private-equity-spanish-speaker-at-aviary-consulting-4507590891": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:47:29Z"
+  "checked_at": "2027-01-02T15:56:37Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-samworth-brothers-4507801243": {
   "status": "unknown",
-  "checked_at": "2027-01-01T00:47:33Z"
+  "checked_at": "2027-01-02T15:56:40Z"
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781": {
   "status": "live",
@@ -8984,5 +8990,17 @@
  "https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873": {
   "status": "unknown",
   "checked_at": "2027-01-02T08:37:18Z"
+ },
+ "https://www.linkedin.com/jobs/view/financial-analyst-at-change-recruitment-4506026997": {
+  "status": "unknown",
+  "checked_at": "2027-01-02T15:56:26Z"
+ },
+ "https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321": {
+  "status": "live",
+  "checked_at": "2027-01-02T15:56:30Z"
+ },
+ "https://www.linkedin.com/jobs/view/accountant-at-change-recruitment-4506048129": {
+  "status": "unknown",
+  "checked_at": "2027-01-02T15:56:33Z"
  }
 }

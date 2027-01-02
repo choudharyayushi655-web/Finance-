@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1466 firms checked, 669 matched, 797 not found.
+Register: downloaded 2026-12-27 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 1467 firms checked, 669 matched, 798 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (797)
+## Not found (798)
 
 - 93 MGMT
 - AAA Global
@@ -516,6 +516,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - NCR Atleos
 - NFP People Limited
 - Natixis Corporate & Investment Banking
+- Neuberger
 - New Avenues
 - Newlon Housing Trust
 - Next Best Move

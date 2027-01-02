@@ -3194,5 +3194,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-change-recruitment-4506048129 | Change Recruitment | Accountant | Edinburgh, Scotland, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57727871 | Robert Half | Assistant Management Accountant | Bristol, Avon | note: via Reed
 - [ ] https://www.s1jobs.com/job/assistant-accountant-127960315 | Office Angels Limited | Assistant Accountant | Aberdeen Area, Scotland | posted: 2026-12-31 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-at-neuberger-4507150043 | Neuberger | Portfolio Analyst | London Area, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2027-banking-lending-trading-within-wealth-management-graduate-programme-at-targetjobs-uk-4507143615 | targetjobs UK | 2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme | London Area, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-remote-at-crossing-hurdles-4492145807 | Crossing Hurdles | Investment Analyst | Remote | United Kingdom | posted: 2027-01-02 | note: via LinkedIn
 
 ## Processed

@@ -4602,6 +4602,11 @@
    "register_name": "Network Rail Infrastructure",
    "match": "prefix"
   },
+  "Neuberger": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "New Avenues": {
    "licensed": false,
    "register_name": null,
