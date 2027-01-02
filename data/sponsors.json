@@ -2632,6 +2632,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Gallagher": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Galliford Try": {
    "licensed": true,
    "register_name": "Galliford Try Plc",
@@ -3736,6 +3741,11 @@
    "licensed": true,
    "register_name": "LMAX Limited",
    "match": "exact"
+  },
+  "LSA : London Success Academy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "LSEG": {
    "licensed": true,
@@ -5798,6 +5808,11 @@
    "match": "none"
   },
   "Sellick Partnership": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Senceive": {
    "licensed": false,
    "register_name": null,
    "match": "none"

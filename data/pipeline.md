@@ -3179,5 +3179,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258 | eFinancialCareers | Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/quantitative-finance-forecasting-analyst-at-alignerr-4507874031 | Alignerr | Quantitative Finance Forecasting Analyst | United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-babcock-international-group-4498753740 | Babcock International Group | Finance Business Partner | Bristol, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-rms-at-senceive-4492048163 | Senceive | Finance Business Partner - RMS | Milton Keynes, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mergers-acquisitions-m-a-financial-analyst-remote-at-lsa-london-success-academy-4507893706 | LSA : London Success Academy | Mergers & Acquisitions (M&A) & Financial Analyst (Remote) | United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/client-accountant-at-savills-4499726016 | Savills | Client Accountant | Manchester, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/system-accountant-autorek-at-gallagher-4501356480 | Gallagher | System Accountant-Autorek | Glasgow, Scotland, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-systems-accountant-at-jss-4505791780 | JSS | Finance Systems Accountant | London Area, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037 | Reed | Practice trained Accountant opening with successful independent firm | Ipswich, Suffolk | note: via Reed
 
 ## Processed
