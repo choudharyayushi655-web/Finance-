@@ -3186,5 +3186,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-systems-accountant-at-jss-4505791780 | JSS | Finance Systems Accountant | London Area, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037 | Reed | Practice trained Accountant opening with successful independent firm | Ipswich, Suffolk | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873 | Realise HR | Commercial Finance Business Partner | Carlisle, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/french-speaking-investment-banking-m-a-generalist-analyst-associate/57725698 | eFinancialCareers | French speaking Investment Banking M&A Generalist Analyst & Associate | London | posted: 2027-01-01 | note: via Reed
+- [ ] https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700 | S1Jobs | Web Survey Associate Equity Research | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127959213 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:39:31.691Z",
+ "generated_at": "2027-01-02T08:41:12.912Z",
  "order": [
   "finance",
   "credit",
@@ -122,8 +122,21 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 36,
+   "matching": 37,
    "picks": [
+    {
+     "title": "French speaking Investment Banking M&A Generalist Analyst & Associate",
+     "company": "eFinancialCareers",
+     "location": "London",
+     "posted": "2027-01-01",
+     "url": "https://www.reed.co.uk/jobs/french-speaking-investment-banking-m-a-generalist-analyst-associate/57725698",
+     "score": 32,
+     "why": [
+      "Investment Banking",
+      "M&A"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
      "company": "Wells Fargo",
@@ -134,18 +147,6 @@
      "why": [
       "Leveraged Finance",
       "Capital Markets"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
-     "company": "Houlihan Lokey",
-     "location": "London, UK",
-     "posted": "2026-12-18",
-     "url": "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864",
-     "score": 18,
-     "why": [
-      "Valuation"
      ],
      "sponsor": true
     }
@@ -9556,6 +9557,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
+  },
+  "https://www.reed.co.uk/jobs/french-speaking-investment-banking-m-a-generalist-analyst-associate/57725698": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 32
+  },
+  "https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 11
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127959213": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
